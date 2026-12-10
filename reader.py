@@ -1,19 +1,37 @@
-"""Portable, standard-library-only verifier for the Rank-4 Isospectral Lattice Census Dataset (R178).
+"""Portable, standard-library-only verifier for the Rank-4 Isospectral Lattice Census Edition (R179).
+
+Mathematical claim verified:
+  Claim R1 (Register Integrity, 75-Row Primitive Window, Separations, Original Triples,
+            58 Inherited Witness Transfers, and Table/Checksum Cross-Checks):
+    - Verifies raw-byte SHA-256 CHECKSUMS.sha256 completeness and exactness across every bundled file.
+    - Reconstructs all 5,189 positive-definite primitive quaternary classes, 3,310 edges, and
+      2,356 spectra (clique sizes {2: 1879, 3: 477}) from the ordered 10-piece delta chain.
+    - Verifies the 75-row registered primitive window (det <= 35,000; exhaustive all-lattice
+      completeness holds through det 2,000 only: R0 at 961, R1 at 1,729), matching parity,
+      even-form level, non-isometry, and short theta consistency + reference CENSUS_STURM.json
+      coefficient agreement (catching equal-determinant full-spectrum interchanges).
+    - Verifies the det-32,805 trio separation, R41 vs historical det-23,716 separation, and
+      both original rigid triples T886 ([459,460,461]) and T682 ([424,423,422]) via 6 unimodular
+      isometries.
+    - Replays Conway-Sloane Theorem 1 (144-coset bijection) and all 58 inherited witness transfers
+      (including exact integral division, multi-presentation family branches, explicit DERIVED
+      even-sublattice bases B_even and unimodular child maps U_to_parent, and unique-shadow r=1).
+    - Cross-checks all outcome summary counts, embedded IDs, proof paths, and JSON<->CSV parity.
 
 Usage:
-  python -I -S reader.py                          # Full verification (strict hashes + math + all 58 transfers + triples)
-  python -I -S reader.py --control basis-change   # Harmless unimodular basis change control (MUST PASS, exit 0)
-  python -I -S reader.py --control damaged        # Damaged Gram entry control (MUST FAIL, exit 1)
-  python -I -S reader.py --control swapped        # Swapped det-32,805 row control (MUST FAIL, exit 1)
-  python -I -S reader.py --out REPORT.json        # Write structured JSON receipt to REPORT.json
+  python -I -S -B reader.py                          # Full strict verification
+  python -I -S -B reader.py --control basis-change   # Harmless unimodular basis change (MUST PASS)
+  python -I -S -B reader.py --control damaged        # Damaged Gram entry (MUST FAIL)
+  python -I -S -B reader.py --control swapped        # Swapped det-32,805 single member (MUST FAIL)
+  python -I -S -B reader.py --out REPORT.json        # Write structured JSON receipt
 
-Zero external dependencies (pure Python standard library, tested under `python -I -S` on Windows and Linux).
-Author pseudonym: bigjokker.
+Zero external dependencies (Python 3.10+ standard library only). Author pseudonym: bigjokker.
 """
 from __future__ import annotations
 
 import argparse
 import copy
+import csv
 import hashlib
 import json
 import math
@@ -23,7 +41,7 @@ import time
 from collections import Counter
 from datetime import datetime, timezone
 from fractions import Fraction
-from itertools import product
+from itertools import permutations, product
 from pathlib import Path
 
 
@@ -205,7 +223,6 @@ def theta_counts(G: list[list[int]], max_norm: int) -> dict[int, int]:
 
 
 def find_isometries(G1: list[list[int]], G2: list[list[int]], limit: int | None = 1) -> list[list[list[int]]]:
-    """Exhaustive finite column-box search for U in GL_4(Z) with U^T G1 U == G2."""
     if det_int(G1) != det_int(G2):
         return []
     diag2 = [G2[i][i] for i in range(4)]
@@ -283,7 +300,6 @@ def even_sublattice_gram(G: list[list[int]]) -> list[list[int]]:
 
 
 def check_unique_shadow(P: list[list[int]]) -> tuple[bool, int]:
-    """Return (D2_elementary_abelian, admissible_odd_mark_count)."""
     if gram_parity(P) != "even":
         return (False, 0)
     P_inv = mat_inv_frac(P)
@@ -331,91 +347,186 @@ def verify_cs_theorem1() -> bool:
     return pp == pm
 
 
-# ---- Main Verification Engine ----
+# ---- Structural placement contract (hardened for R179) ----
 
-"""Structural checks shared by the archive reader and its damaged-evidence controls."""
-from collections import Counter
-from itertools import permutations
-
-def require(ok, message):
+def require(ok: bool, message: str) -> None:
     if not ok:
         raise ValueError(message)
 
-def exact_div(a, b):
-    require(type(b) is int and b > 0 and a % b == 0, 'invalid integral Gram division')
+
+def exact_div(a: int, b: int) -> int:
+    require(type(b) is int and b > 0 and a % b == 0, "invalid integral Gram division")
     return a // b
 
-def determinant4(a):
-    require(len(a) == 4 and all(len(row) == 4 and all(type(x) is int for x in row) for row in a), 'expected integral 4 by 4 map')
+
+def determinant4(a: list[list[int]]) -> int:
+    require(len(a) == 4 and all(len(row) == 4 and all(type(x) is int for x in row) for row in a), "expected integral 4 by 4 map")
     result = 0
     for p in permutations(range(4)):
-        sign = (-1) ** sum(x > y for i, x in enumerate(p) for y in p[i+1:])
+        sign = (-1) ** sum(x > y for i, x in enumerate(p) for y in p[i + 1:])
         term = sign
         for i, j in enumerate(p):
             term *= a[i][j]
         result += term
     return result
 
-def check_maps(key, maps, target_field, targets, source_field, sources):
-    require(len(maps) == 2 and {m[target_field] for m in maps} == set(targets), f'{key} must bind both registered members')
-    require({m[source_field] for m in maps} == set(sources), f'{key} must bind both source members')
-    require(all(abs(determinant4(m['U'])) == 1 for m in maps), f'{key} requires unimodular maps')
 
-def validate(census, audit, bundle):
-    window = {r['key']: r for r in census['rows']}
-    require(len(census['rows']) == len(window) == 75, 'missing or repeated census key')
-    table = {r['key']: r for r in audit['rows']}
-    data = bundle['witnesses']
-    require(len(table) == len(audit['rows']) == 58 and set(table) == set(data) and set(table) <= set(window), 'audit key set mismatch')
-    for field, summary in [('proof_type','counts_by_proof_type'),('verdict_code','counts_by_verdict_code')]:
-        require(Counter(r[field] for r in table.values()) == audit[summary], f'inconsistent {field} summary')
+def check_maps(key: str, maps: list[dict], target_field: str, targets, source_field: str, sources) -> None:
+    require(len(maps) == 2 and {m[target_field] for m in maps} == set(targets), f"{key} must bind both registered members")
+    require({m[source_field] for m in maps} == set(sources), f"{key} must bind both source members")
+    require(all(abs(determinant4(m["U"])) == 1 for m in maps), f"{key} requires unimodular maps")
+
+
+def validate(census: dict, audit: dict, bundle: dict, base_dir: Path) -> None:
+    window = {r["key"]: r for r in census["rows"]}
+    require(len(census["rows"]) == len(window) == 75, "missing or repeated census key")
+    require("N174.34048.4973_4974" in window and "N174.34048.4975_4976" in window, "both det-34048 keys must be preserved")
+
+    # Cross-check census75 summary counters
+    for field, summary in [
+        ("kind", "counts_by_kind"),
+        ("review_tier", "counts_by_review_tier"),
+        ("verdict_code", "counts_by_verdict_code"),
+        ("r178_import_verdict_code", "counts_by_r178_import_verdict_code"),
+        ("fibre_cohort", "counts_by_fibre_cohort"),
+    ]:
+        if summary in census:
+            require(Counter(r[field] for r in census["rows"]) == census[summary], f"census75 inconsistent {summary}")
+
+    # Cross-check embedded proof/evidence paths resolve to existing files in the edition
+    for r in census["rows"]:
+        require(r.get("exact_fibre_size") == 2, f"{r['key']} missing exact_fibre_size=2")
+        for pfield in ("fibre_evidence_path", "theta_reference_path", "mechanism_evidence_path"):
+            val = r.get(pfield)
+            if val:
+                for piece in val.split(";"):
+                    rel = piece.strip()
+                    require(rel and not rel.startswith("/") and ".." not in rel and ":" not in rel,
+                            f"{r['key']} invalid portable path {rel}")
+                    require((base_dir / rel).is_file(), f"{r['key']} missing referenced proof file {rel}")
+
+    table = {r["key"]: r for r in audit["rows"]}
+    data = bundle["witnesses"]
+    require(len(table) == len(audit["rows"]) == 58 and set(table) == set(data) and set(table) <= set(window), "audit key set mismatch")
+    for field, summary in [
+        ("proof_type", "counts_by_proof_type"),
+        ("verdict_code", "counts_by_verdict_code"),
+        ("r178_import_verdict_code", "r178_import_counts_by_verdict_code"),
+    ]:
+        if summary in audit:
+            require(Counter(r[field] for r in table.values()) == audit[summary], f"audit58 inconsistent {field} summary")
+
     for key, row in table.items():
         w = data[key]
-        ids = window[key]['register_ids']
-        require(len(ids) == len(set(ids)) == 2 and ids == row['register_ids'] == w['register_ids'], f'{key} member IDs disagree')
-        require(w['kind'] == row['proof_type'] and row['verdict_code'] == window[key]['verdict_code'], f'{key} audit classification disagrees')
-        kind = w['kind']
-        if kind == 'FAMILY':
-            require(w['placements'], f'{key} has no family placement')
-            for p in w['placements']:
-                fam = p['family']
-                if fam in ('CS_printed_direct','CS_printed_printedpy','CS_printed_frame'):
-                    check_maps(key,p['maps'],'native_id',ids,'cs_sign',('+','-'))
-                    if fam == 'CS_printed_frame':
-                        require(sorted(p['axis_order']) == list(range(4)), f'{key} axis order')
-                elif fam == 'pencil':
-                    require(p['pencil_name'] in bundle['pencil_templates'] and p['content_scale']>0, f'{key} pencil')
-                    check_maps(key,p['maps'],'native_id',ids,'template_side',(0,1))
-                elif fam == 'tensor_triple':
-                    require(len(set(p['members']))==2 and set(p['members']) <= {0,1,2}, f'{key} tensor sides')
-                    check_maps(key,p['maps'],'native_id',ids,'tensor_member',p['members'])
+        ids = window[key]["register_ids"]
+        require(len(ids) == len(set(ids)) == 2 and ids == row["register_ids"] == w["register_ids"], f"{key} member IDs disagree")
+        require(w["kind"] == row["proof_type"] and row["verdict_code"] == window[key]["verdict_code"], f"{key} audit classification disagrees")
+        if "verdict_code" in w:
+            require(w["verdict_code"] == row["verdict_code"], f"{key} witness verdict_code disagrees with audit58")
+        kind = w["kind"]
+        if kind == "FAMILY":
+            require(bool(w["placements"]), f"{key} has no family placement")
+            seen_fams = set()
+            for p in w["placements"]:
+                fam = p["family"]
+                seen_fams.add(fam)
+                if fam in ("CS_printed_direct", "CS_printed_printedpy", "CS_printed_frame"):
+                    check_maps(key, p["maps"], "native_id", ids, "cs_sign", ("+", "-"))
+                    if fam == "CS_printed_frame":
+                        require(sorted(p["axis_order"]) == list(range(4)), f"{key} axis order")
+                elif fam == "pencil":
+                    require(p["pencil_name"] in bundle["pencil_templates"] and p["content_scale"] > 0, f"{key} pencil")
+                    check_maps(key, p["maps"], "native_id", ids, "template_side", (0, 1))
+                    if "r178_r11_join" in p:
+                        rj = p["r178_r11_join"]
+                        require(len(rj["source_grams"]) == 2, f"{key} r178_r11_join source_grams")
+                        check_maps(key, rj["bindings"], "native_id", ids, "source_member", (0, 1))
+                elif fam == "tensor_triple":
+                    require(len(set(p["members"])) == 2 and set(p["members"]) <= {0, 1, 2}, f"{key} tensor sides")
+                    check_maps(key, p["maps"], "native_id", ids, "tensor_member", p["members"])
                 else:
-                    raise ValueError(f'{key} unrecognized family {fam}')
-        elif kind == 'PAIR-PROOF':
-            require(len(w['source_grams'])==2 and w['scale_num']>0 and w['scale_den']>0, f'{key} invalid pair model')
-            check_maps(key,w['bindings'],'native_slot',(0,1),'source_idx',(0,1))
-        elif kind == 'DERIVED':
-            pids=w['parent_register_ids']
-            require(len(pids)==len(set(pids))==2, f'{key} lost a parent')
-            if w['parent'] in window:
-                require(pids == window[w['parent']]['register_ids'], f'{key} wrong parent')
-            links=w['even_sublattice_links']
-            require(len(links)==2 and {m['parent_id'] for m in links}==set(pids) and {m['child_id'] for m in links}==set(ids), f'{key} lost a child or parent')
-            cp=w['child_pencil']
+                    raise ValueError(f"{key} unrecognized family {fam}")
+            # Require multi-presentation family proof branches to stay intact
+            if key == "R11":
+                require(any("r178_r11_join" in p for p in w["placements"]), "R11 missing R178 level-4 join branch")
+            elif key == "R27":
+                require("CS_printed_frame" in seen_fams and "pencil" in seen_fams, "R27 missing one of its two family branches")
+            elif key == "R37":
+                require("CS_printed_frame" in seen_fams and "tensor_triple" in seen_fams, "R37 missing one of its two family branches")
+            elif key == "R47":
+                pnames = {p.get("pencil_name") for p in w["placements"]}
+                require({"CS90p", "2-11"} <= pnames, "R47 missing one of its two pencil branches")
+        elif kind == "PAIR-PROOF":
+            require(len(w["source_grams"]) == 2 and w["scale_num"] > 0 and w["scale_den"] > 0, f"{key} invalid pair model")
+            check_maps(key, w["bindings"], "native_slot", (0, 1), "source_idx", (0, 1))
+        elif kind == "DERIVED":
+            pids = w["parent_register_ids"]
+            require(len(pids) == len(set(pids)) == 2, f"{key} lost a parent")
+            if w["parent"] in window:
+                require(pids == window[w["parent"]]["register_ids"], f"{key} wrong parent")
+            links = w["even_sublattice_links"]
+            require(
+                len(links) == 2 and {m["parent_id"] for m in links} == set(pids) and {m["child_id"] for m in links} == set(ids),
+                f"{key} lost a child or parent",
+            )
+            for lk in links:
+                require("U_to_parent" in lk and abs(determinant4(lk["U_to_parent"])) == 1, f"{key} invalid child U_to_parent map")
+                if "det_U_to_parent" in lk:
+                    require(determinant4(lk["U_to_parent"]) == lk["det_U_to_parent"], f"{key} det_U_to_parent mismatch")
+                if "B_even" in lk:
+                    require(abs(determinant4(lk["B_even"])) == 2, f"{key} invalid B_even determinant")
+                    if "det_B_even" in lk:
+                        require(determinant4(lk["B_even"]) == lk["det_B_even"], f"{key} det_B_even mismatch")
+            cp = w["child_pencil"]
             if cp:
-                require(cp['target_family'] in bundle['pencil_templates'], f'{key} unknown child pencil')
-                check_maps(key,cp['child_maps'],'child_id',ids,'template_side',(0,1))
+                require(cp["target_family"] in bundle["pencil_templates"], f"{key} unknown child pencil")
+                check_maps(key, cp["child_maps"], "child_id", ids, "template_side", (0, 1))
         else:
-            raise ValueError(f'{key} unrecognized evidence kind {kind}')
+            raise ValueError(f"{key} unrecognized evidence kind {kind}")
 
 
-def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int = 50) -> tuple[bool, dict]:
+def cross_check_csvs(base_dir: Path, census75: dict, audit58: dict) -> None:
+    with (base_dir / "data/census75.csv").open("r", encoding="utf-8", newline="") as f:
+        c_rows = list(csv.DictReader(f))
+    require(len(c_rows) == len(census75["rows"]) == 75, "census75.csv row count mismatch")
+    for jrow, crow in zip(census75["rows"], c_rows):
+        require(crow["key"] == jrow["key"], f"census75.csv key mismatch {crow['key']} != {jrow['key']}")
+        require(crow["register_ids"] == ",".join(map(str, jrow["register_ids"])), f"census75.csv register_ids mismatch on {jrow['key']}")
+        require(int(crow["det_primitive"]) == jrow["det_primitive"], f"census75.csv det mismatch on {jrow['key']}")
+        require(crow["parity"] == jrow["parity"], f"census75.csv parity mismatch on {jrow['key']}")
+        require(int(crow["level_even_form"]) == jrow["level_even_form"], f"census75.csv level mismatch on {jrow['key']}")
+        require(crow["kind"] == jrow["kind"], f"census75.csv kind mismatch on {jrow['key']}")
+        require(crow["verdict_code"] == jrow["verdict_code"], f"census75.csv verdict mismatch on {jrow['key']}")
+        if "r178_import_verdict_code" in crow:
+            require(crow["r178_import_verdict_code"] == jrow["r178_import_verdict_code"], f"census75.csv r178 verdict mismatch on {jrow['key']}")
+        if "exact_fibre_size" in crow:
+            require(int(crow["exact_fibre_size"]) == jrow["exact_fibre_size"], f"census75.csv fibre size mismatch on {jrow['key']}")
+
+    with (base_dir / "data/audit58.csv").open("r", encoding="utf-8", newline="") as f:
+        a_rows = list(csv.DictReader(f))
+    require(len(a_rows) == len(audit58["rows"]) == 58, "audit58.csv row count mismatch")
+    for jrow, arow in zip(audit58["rows"], a_rows):
+        require(arow["key"] == jrow["key"], f"audit58.csv key mismatch {arow['key']} != {jrow['key']}")
+        require(arow["register_ids"] == ",".join(map(str, jrow["register_ids"])), f"audit58.csv ids mismatch on {jrow['key']}")
+        require(arow["proof_type"] == jrow["proof_type"], f"audit58.csv proof_type mismatch on {jrow['key']}")
+        require(arow["verdict_code"] == jrow["verdict_code"], f"audit58.csv verdict mismatch on {jrow['key']}")
+        if "r178_import_verdict_code" in arow:
+            require(arow["r178_import_verdict_code"] == jrow["r178_import_verdict_code"], f"audit58.csv r178 verdict mismatch on {jrow['key']}")
+
+
+# ---- Main Verification Engine ----
+
+def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int = 50,
+                   accept_member_basis_change: bool = False) -> tuple[bool, dict]:
     t_start = time.perf_counter()
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     errors: list[str] = []
 
     def fail(msg: str):
         errors.append(msg)
+
+    if not __debug__:
+        raise ValueError("run with Python assertions enabled")
 
     data_dir = base_dir / "data"
     manifest = json.loads((data_dir / "source_manifest.json").read_bytes())
@@ -424,22 +535,24 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
     sep_data = json.loads((data_dir / "separations.json").read_bytes())
     audit58 = json.loads((data_dir / "audit58.json").read_bytes())
     wit_bundle = json.loads((data_dir / "audit58_witnesses.json").read_bytes())
+    sturm_ref = json.loads((base_dir / "evidence/CENSUS_STURM.json").read_bytes())
 
-    if not __debug__:
-        raise ValueError('run with Python assertions enabled')
-    validate(census75,audit58,wit_bundle)
+    validate(census75, audit58, wit_bundle, base_dir)
+    cross_check_csvs(base_dir, census75, audit58)
 
-    # Optional CHECKSUMS.sha256 check in clean mode (skipped for in-memory mutation controls)
+    # Strict CHECKSUMS.sha256 check in clean mode (including completeness over the edition folder)
     checksum_status = "skipped_for_control"
     csum_file = base_dir / "CHECKSUMS.sha256"
     if control is None and csum_file.exists():
-        checked_files = 0
+        listed: dict[str, str] = {}
         for line in csum_file.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if not line:
                 continue
             want_hex, rel_path = line.split(None, 1)
             rel_path = rel_path.lstrip("*")
+            require(rel_path not in listed, f"Duplicate entry in CHECKSUMS.sha256: {rel_path}")
+            listed[rel_path] = want_hex
             fp = base_dir / rel_path
             if not fp.exists():
                 fail(f"Checksum missing file: {rel_path}")
@@ -447,8 +560,20 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
             got_hex = hashlib.sha256(fp.read_bytes()).hexdigest()
             if got_hex != want_hex:
                 fail(f"Checksum mismatch: {rel_path}")
-            checked_files += 1
-        checksum_status = f"verified_{checked_files}_files"
+        # Verify no unchecksummed files exist (ignoring .git, __pycache__, *.pyc, transient theta-results.json)
+        actual_files = {
+            p.relative_to(base_dir).as_posix()
+            for p in base_dir.rglob("*")
+            if p.is_file()
+            and ".git" not in p.relative_to(base_dir).parts
+            and "__pycache__" not in p.relative_to(base_dir).parts
+            and p.suffix != ".pyc"
+            and p.name not in ("CHECKSUMS.sha256", "theta-results.json")
+        }
+        extra = sorted(actual_files - set(listed))
+        if extra:
+            fail(f"Unchecksummed files in edition: {extra[:5]}")
+        checksum_status = f"verified_{len(listed)}_files"
 
     # 1. Reconstruct full 5,189-class register from the 10 ordered delta pieces
     grams: list[list[list[int]]] = []
@@ -467,21 +592,24 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
         if p_obj["expected_cumulative_edges"] is not None and len(edges) != p_obj["expected_cumulative_edges"]:
             fail(f"Cumulative edge count mismatch at {piece_meta['file']}: {len(edges)} != {p_obj['expected_cumulative_edges']}")
 
-    for row in census75['rows']:
-        ids = row['register_ids']
-        require(len(ids) == len(row['members']) == 2 and set(ids) == {m['id'] for m in row['members']}, 'member list mismatch')
-        require(all(0 <= m['id'] < len(grams) and m['gram'] == grams[m['id']] for m in row['members']), 'literal member differs from register')
-    for key,w in wit_bundle['witnesses'].items():
-        if w['kind']=='DERIVED':
-            pair=tuple(sorted(w['parent_register_ids']))
-            require(edge_labels.get(pair)==w['parent'], f'{key} wrong parent edge')
+    for row in census75["rows"]:
+        ids = row["register_ids"]
+        require(len(ids) == len(row["members"]) == 2 and set(ids) == {m["id"] for m in row["members"]}, "member list mismatch")
+        # lead R179: with accept_member_basis_change a member may be presented in another integral basis,
+        # provided an explicit unimodular isometry to its register Gram exists
+        require(all(0 <= m["id"] < len(grams) and (m["gram"] == grams[m["id"]] or (accept_member_basis_change and
+                    find_isometries(m["gram"], grams[m["id"]], limit=1))) for m in row["members"]),
+                "literal member differs from register")
+    for key, w in wit_bundle["witnesses"].items():
+        if w["kind"] == "DERIVED":
+            pair = tuple(sorted(w["parent_register_ids"]))
+            require(edge_labels.get(pair) == w["parent"], f"{key} wrong parent edge")
 
     # Apply requested control mutation in-memory AFTER loading canonical files
     control_desc = None
     allow_basis_change = False
     if control == "basis-change":
         allow_basis_change = True
-        # Nontrivial unimodular V in GL_4(Z) (det = -1) mixing all 4 coordinates!
         V = [[1, 1, 0, 0], [1, 2, 1, 0], [0, 1, 2, 1], [0, 0, 0, -1]]
         assert abs(det_int(V)) == 1
         mutated_ids = [0, 22, 82, 459]
@@ -497,11 +625,9 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
             "V": V,
             "det_V": det_int(V),
             "mutated_register_ids": mutated_ids,
-            "note": "Unimodular basis change applied to R0(id 0), R11(id 22), R41(id 82), and T886(id 459); all basis-invariant properties and exact unimodular witness checks must PASS.",
         }
     elif control == "damaged":
         allow_basis_change = True
-        # Perturb one symmetric off-diagonal entry of R13 class 26
         grams[26][0][1] += 1
         grams[26][1][0] += 1
         for row in census75["rows"]:
@@ -518,7 +644,6 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
         }
     elif control == "swapped":
         allow_basis_change = True
-        # Non-trivial swap of two distinct det-32,805, even, level-405 classes: R54(108) <-> R55(110)!
         grams[108], grams[110] = grams[110], grams[108]
         for row in census75["rows"]:
             for m in row["members"]:
@@ -531,7 +656,6 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
             "expected_outcome": "FAIL",
             "swapped_register_ids": [108, 110],
             "keys": ["R54", "R55"],
-            "note": "Both classes have identical det=32,805, parity=even, level=405; swap must be caught by theta-equality and witness checks.",
         }
     elif control is not None:
         raise ValueError(f"Unknown control mode: {control}")
@@ -573,11 +697,15 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
     if not allow_basis_change and grams_sha != manifest["grams_sha256"]:
         fail(f"Canonical grams_sha256 mismatch: {grams_sha} != {manifest['grams_sha256']}")
 
-    # 2. Verify 75-row primitive window through det 35,000
+    # 2. Verify 75-row primitive window through det 35,000 + cross-check reference CENSUS_STURM.json!
     win_groups = {grp for grp in components if 0 < prim_dets[grp[0]] <= 35000}
     c75_groups = {tuple(sorted(r["register_ids"])) for r in census75["rows"]}
     if len(census75["rows"]) != 75 or win_groups != c75_groups:
         fail(f"75-row window mismatch: census75={len(census75['rows'])}, win_groups={len(win_groups)}")
+
+    sturm_by_key = {r["key"]: r for r in sturm_ref["rows"]}
+    require(len(sturm_ref["rows"]) == len(sturm_by_key) == 75 and set(sturm_by_key) == {r["key"] for r in census75["rows"]},
+            "evidence/CENSUS_STURM.json key set mismatch")
 
     for row in census75["rows"]:
         key = row["key"]
@@ -585,7 +713,7 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
         g0, g1 = grams[id0], grams[id1]
         for m in row["members"]:
             cid = m["id"]
-            if grams[cid] != m["gram"]:
+            if grams[cid] != m["gram"] and not (accept_member_basis_change and find_isometries(m["gram"], grams[cid], limit=1)):
                 fail(f"Window row {key} member {cid} Gram disagrees with register")
             if det_int(grams[cid]) != row["det_primitive"]:
                 fail(f"Window row {key} member {cid} det {det_int(grams[cid])} != {row['det_primitive']}")
@@ -593,12 +721,25 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
                 fail(f"Window row {key} member {cid} parity mismatch")
             if even_form_level(grams[cid]) != m["level_even_form"]:
                 fail(f"Window row {key} member {cid} level mismatch")
-        # Pairwise non-isometry + theta consistency check through theta_bound
+        # Cross-check CENSUS_STURM.json metadata & theta prefix (catches equal-det full-spectrum swaps!)
+        sr = sturm_by_key[key]
+        if sr["ids"] != row["register_ids"] or sr["det"] != row["det_primitive"] or sr["level"] != row["level_even_form"] or sr["even"] != (row["parity"] == "even"):
+            fail(f"Window row {key} metadata disagrees with evidence/CENSUS_STURM.json")
+        if "sturm_bound" in row and row["sturm_bound"] != sr["bound"]:
+            fail(f"Window row {key} sturm_bound disagrees with evidence/CENSUS_STURM.json")
         if is_posdef_int(g0) and is_posdef_int(g1):
             if find_isometries(g0, g1, limit=1):
                 fail(f"Window row {key} members {id0},{id1} are isometric!")
-            if theta_counts(g0, theta_bound) != theta_counts(g1, theta_bound):
+            t0 = theta_counts(g0, theta_bound)
+            t1 = theta_counts(g1, theta_bound)
+            if t0 != t1:
                 fail(f"Window row {key} members {id0},{id1} have DIFFERENT theta series within norm {theta_bound}!")
+            rawscale = 2 if sr["even"] else 1
+            max_exp = min(theta_bound // rawscale, sr["bound"])
+            for exp in range(max_exp + 1):
+                if t0.get(exp * rawscale, 0) != sr["coefficients"][exp]:
+                    fail(f"Window row {key} theta differs from reference CENSUS_STURM.json at exponent {exp} (possible spectrum swap!)")
+                    break
 
     # 3. Verify 32,805 trio distinctness
     trio = sep_data["det_32805_trio"]
@@ -652,7 +793,7 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
             if edge_labels.get((min(a, b), max(a, b))) != lbl:
                 fail(f"Triple {tr['key']} register edge {(a, b)} label mismatch (want {lbl})")
 
-    # 6. Replay all 58 inherited row transfers & scales directly against reconstructed register Grams!
+    # 6. Replay all 58 inherited row transfers & scales directly against reconstructed register Grams
     if not verify_cs_theorem1():
         fail("Conway-Sloane Theorem 1 144-coset bijection failed")
 
@@ -707,7 +848,6 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
                     for mrec in pl["maps"]:
                         ref = cs_frames[0 if mrec["cs_sign"] == "+" else 1]
                         frame = [ref[j] for j in p_ord]
-                        # Build G_frame = frame^T diag(wq) frame (with rational arithmetic -> exact integer after U)
                         U = mrec["U"]
                         X = mat_mul(frame, U)
                         recon = [
@@ -737,7 +877,6 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
                         for b in rj["bindings"]:
                             g_src = rj["source_grams"][b["source_member"]]
                             nid = b["native_id"]
-                            # Direction in R11_JOIN: U^T G_native U == G_src
                             if congr(grams[nid], b["U"]) == g_src:
                                 continue
                             if allow_basis_change and find_isometries(grams[nid], g_src, limit=1):
@@ -760,7 +899,6 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
                 g_tgt = [[sd * x for x in row] for row in grams[nid]]
                 verify_map(g_src, g_tgt, b["U"], f"{key}:pairproof")
         elif kind == "DERIVED":
-            # Verify even sublattice -> parent native Gram AND elementary D2 + unique shadow r=1 on both parent sides
             p_ids = w["parent_register_ids"]
             for pid in p_ids:
                 elem_d2, r_cnt = check_unique_shadow(grams[pid])
@@ -768,9 +906,16 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
                     fail(f"{key}: parent id {pid} failed unique shadow (elem_d2={elem_d2}, r={r_cnt})")
             for lk in w["even_sublattice_links"]:
                 cid, pid = lk["child_id"], lk["parent_id"]
-                E_c = even_sublattice_gram(grams[cid])
-                if not find_isometries(E_c, grams[pid], limit=1):
-                    fail(f"{key}: even sublattice of {cid} not isometric to parent {pid}")
+                U_child = lk["U_to_parent"]
+                if "B_even" in lk:
+                    B_ev = lk["B_even"]
+                    E_c = congr(grams[cid], B_ev)
+                    if any(E_c[i][i] % 2 != 0 for i in range(4)):
+                        fail(f"{key}: B_even^T G[{cid}] B_even is not even")
+                    verify_map(E_c, grams[pid], U_child, f"{key}:child_map({cid}->{pid})")
+                else:
+                    E_c = even_sublattice_gram(grams[cid])
+                    verify_map(E_c, grams[pid], U_child, f"{key}:child_map({cid}->{pid})")
             if w["child_pencil"]:
                 cp = w["child_pencil"]
                 tpair = templates[cp["target_family"]]
@@ -789,6 +934,7 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
         "platform": platform.system(),
         "python_version": platform.python_version(),
         "console_hwnd": console_hwnd(),
+        "claim_verified": "Claim R1: 5,189-class register, 75-row window, separations, triples, 58 inherited witness transfers, JSON/CSV/reference/CHECKSUMS cross-checks.",
         "control": control or "clean",
         "control_details": control_desc,
         "checksum_status": checksum_status,
@@ -804,15 +950,17 @@ def verify_dataset(base_dir: Path, control: str | None = None, theta_bound: int 
         "window75_count": len(census75["rows"]),
         "triples_isometries_verified": triples_verified,
         "audit58_replayed": replayed_58,
-        "coverage_by_proof_type": audit58["counts_by_proof_type"],
-        "coverage_by_verdict_code": audit58["counts_by_verdict_code"],
+        "census75_counts_by_verdict_code": census75.get("counts_by_verdict_code"),
+        "census75_counts_by_r178_import_verdict_code": census75.get("counts_by_r178_import_verdict_code"),
+        "audit58_counts_by_proof_type": audit58["counts_by_proof_type"],
+        "audit58_counts_by_verdict_code": audit58["counts_by_verdict_code"],
         "errors": errors,
     }
     return ok, report
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Portable stdlib reader for the Rank-4 Isospectral Census Dataset.")
+    parser = argparse.ArgumentParser(description="Portable stdlib reader for the Rank-4 Isospectral Census Edition.")
     parser.add_argument("--data-dir", type=Path, default=Path(__file__).resolve().parent, help="Dataset root directory.")
     parser.add_argument("--control", choices=["basis-change", "damaged", "swapped"], default=None, help="Run built-in control test.")
     parser.add_argument("--theta-bound", type=int, default=50, help="Squared-norm bound for window theta checks.")
@@ -821,18 +969,19 @@ def main() -> int:
 
     try:
         ok, rep = verify_dataset(args.data_dir, control=args.control, theta_bound=args.theta_bound)
-    except (ValueError, KeyError, IndexError, TypeError) as exc:
-        print(f'FAIL invalid evidence: {exc}', file=sys.stderr)
+    except (ValueError, KeyError, IndexError, TypeError, AssertionError) as exc:
+        print(f"FAIL Claim R1 invalid evidence: {exc}", file=sys.stderr)
         return 1
     if args.out is not None:
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(json.dumps(rep, indent=2) + "\n", encoding="utf-8")
     status = "PASS" if ok else "FAIL"
     print(
-        f"{status} mode={rep['control']} classes={rep['register']['classes']} edges={rep['register']['edges']} "
-        f"spectra={rep['register']['spectra']} window={rep['window75_count']} triples_iso={rep['triples_isometries_verified']}/6 "
-        f"audit58={rep['audit58_replayed']}/58 elapsed={rep['elapsed_seconds']}s errors={len(rep['errors'])} "
-        f"hwnd={rep['console_hwnd']}"
+        f"{status} Claim R1 mode={rep['control']} checksums={rep['checksum_status']} "
+        f"classes={rep['register']['classes']} edges={rep['register']['edges']} "
+        f"spectra={rep['register']['spectra']} window={rep['window75_count']} "
+        f"triples_iso={rep['triples_isometries_verified']}/6 audit58={rep['audit58_replayed']}/58 "
+        f"elapsed={rep['elapsed_seconds']}s errors={len(rep['errors'])} hwnd={rep['console_hwnd']}"
     )
     if rep["errors"]:
         for e in rep["errors"][:10]:

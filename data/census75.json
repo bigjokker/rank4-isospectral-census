@@ -1,5 +1,5 @@
 {
-  "schema_version": "r178-census75-v1",
+  "schema_version": "r179-census75-v2",
   "author": "bigjokker",
   "scope": {
     "full_register_classes": 5189,
@@ -21,7 +21,16 @@
       "T886",
       "T682"
     ],
-    "completeness_caveat": "The 75 rows are all registered primitive spectra of determinant <= 35,000 in the 5,189-class register. Exhaustive all-lattice census coverage (no other quaternary isospectral pair or larger fibre exists anywhere) is established ONLY through determinant 2,000 (R0 at 961 and R1 at 1,729). Register clique sizes (1,879 pairs, 477 triples) record registered multiplicities, not global completeness beyond 2,000; each of the 68 R169 spectra has per-spectrum fibre multiplicity 2 (R159/R166)."
+    "completeness_caveat": "The 75 rows are all registered primitive spectra of determinant <= 35,000 in the 5,189-class register (68 from the R169 ledger plus 7 R174 additions, preserving both determinant-34,048 keys). For EVERY ONE of the 75 named spectra, the full ordinary integral isometry fibre has exact size 2, verified independently of pairwise theta equality by single-member blind Minkowski-prefix enumeration (evidence/FIBRE_EVIDENCE_75.json; for the 7 R174 additions, evidence/SEVEN_FIBRES.json additionally binds both independent R174 traversals \u2014 133 Astra leaves and 43 Lead W4096 candidates from FIBRES174_LEAD_W4096.json \u2014 to the literal census members). Exhaustive determinant-by-determinant all-lattice completeness (proving no other primitive quaternary isospectral pair or larger fibre exists anywhere at that determinant) is established ONLY through determinant 2,000 (R0 at 961 and R1 at 1,729). Register clique sizes (1,879 pairs, 477 triples) across the full 5,189-class register record registered multiplicities, not global completeness beyond 2,000.",
+    "exact_fibre_size_all_75": 2,
+    "exact_fibre_cohorts": {
+      "R159_R166_68": 68,
+      "R174_7": 7
+    },
+    "det_34048_keys_preserved": [
+      "N174.34048.4973_4974",
+      "N174.34048.4975_4976"
+    ]
   },
   "counts_by_kind": {
     "FAMILY": 49,
@@ -35,9 +44,8 @@
     "R175_REF_ACCEPTED": 1
   },
   "counts_by_verdict_code": {
-    "VERIFIED": 68,
-    "VERIFIED_WITH_NOTE": 3,
-    "PARTIAL": 4
+    "VERIFIED": 72,
+    "VERIFIED_WITH_NOTE": 3
   },
   "rows": [
     {
@@ -63,7 +71,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[11, -1] (scale 1) composed directly to native ids 0, 1; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 0,
@@ -131,7 +139,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 32,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 2,
@@ -156,7 +172,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 19) (scale 1/12) and composed unimodular transfer to native ids 2, 3 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 2,
@@ -224,7 +240,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 373,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 3,
@@ -249,7 +273,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS90p map st=[25, -6] replayed AND independently proved as R158 unique-shadow (r=1) odd extension of Astra-reviewed CS90([14, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 4,
@@ -317,7 +341,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 54,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 4,
@@ -342,7 +374,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 31) (scale 1/12) and composed unimodular transfer to native ids 6, 7 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 6,
@@ -410,7 +442,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 3584,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 5,
@@ -435,7 +475,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 25) (scale 1/12) and composed unimodular transfer to native ids 8, 9 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 8,
@@ -503,7 +543,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 4800,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 6,
@@ -528,7 +576,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (all-degree Brandt daughter spectral + R125 graph-scope proof replayed; cross-team genus/note corroborated; scaled source 1/2 + unimodular map verified)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 10,
@@ -596,7 +644,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 60,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 7,
@@ -621,7 +677,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[88, -13] (scale 1/396) composed directly to native ids 12, 13; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 12,
@@ -689,7 +745,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 10,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 8,
@@ -714,7 +778,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS90p map st=[20, -3] replayed AND independently proved as exact unique even sublattice of Astra-reviewed odd CS90([11, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 14,
@@ -782,7 +846,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 16,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 9,
@@ -807,7 +879,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 43) (scale 1/12) and composed unimodular transfer to native ids 16, 17 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 16,
@@ -875,7 +947,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 821,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 10,
@@ -900,7 +980,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 4, 7, 10) (scale 1/6) and composed unimodular transfer to native ids 18, 19 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 18,
@@ -968,7 +1048,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 1536,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 11,
@@ -993,7 +1081,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 37) (scale 1/12) and composed unimodular transfer to native ids 20, 21 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 20,
@@ -1061,7 +1149,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 1013,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 12,
@@ -1086,7 +1182,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement replayed AND R178 level-4 join (R11_JOIN.json + CHARACTER105.json) replayed at scale 1 directly to native ids 22, 23; non-isometry verified.",
       "r178_note": "R178 supplement (R11_JOIN.json + CHARACTER105.json): direct scale-1 unimodular join from the level-4 105-pencil model to native register classes 22, 23 (in addition to R148 105-pencil placement).",
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 22,
@@ -1154,7 +1250,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 12,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 13,
@@ -1179,7 +1283,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 25, 31) (scale 1/12) and composed unimodular transfer to native ids 24, 25 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 24,
@@ -1247,7 +1351,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 1280,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 14,
@@ -1272,7 +1384,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (self-contained literal quaternion switching certificate CERT_19_r2.json V1-V5 replayed in exact stdlib arithmetic; scale 1 + unimodular transfer to native ids 26, 27; note R81/R83 prose hand notes remain unread, not needed for literal certificate equality)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 26,
@@ -1340,7 +1452,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 20,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 15,
@@ -1365,7 +1485,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[154, 29] (scale 1/396) composed directly to native ids 28, 29; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 28,
@@ -1433,7 +1553,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 13,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 16,
@@ -1458,7 +1586,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[21, -2] (scale 1) composed directly to native ids 30, 31; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 30,
@@ -1526,7 +1654,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 108,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 17,
@@ -1551,7 +1687,7 @@
       "verdict_code": "VERIFIED_WITH_NOTE",
       "review_verdict": "VERIFIED-WITH-NOTE: R148 CS90p transport st=[35, -9] (scale 1/15) and PENCIL_EXCHANGE.json replayed; relies on Astra-accepted Theorems A & B of MOVES-METHOD-CRITERION.md applied to hull O_E in claude/HULLS-VS-PRINTED-20261024.md, which still bears header 'Unreviewed' (even sublattice CS90([16, -1]) has r=3 odd marks, so unique-shadow bypass does not apply).",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 32,
@@ -1619,7 +1755,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED_WITH_NOTE",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 84,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 18,
@@ -1644,7 +1788,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 91) (scale 1/12) and composed unimodular transfer to native ids 34, 35 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 34,
@@ -1712,7 +1856,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 18,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 19,
@@ -1737,7 +1889,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 1] (scale 1/4) composed directly to native ids 36, 37; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 36,
@@ -1805,7 +1957,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 16,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 20,
@@ -1830,7 +1990,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: cross-team reviewed conductor-13 four-corner proof (81-state F_3^4 check replayed) AND R148 transport st=[6, 1] (scale 1/13) replayed directly to native ids 38, 39; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 38,
@@ -1898,7 +2058,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 84,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 21,
@@ -1923,7 +2091,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (R168 dual-referee ACCEPT by L-Claude & L-Fable; r20_cert L1-L4 & P1-P5 replayed in pure stdlib; direct literal + unimodular vertex-Gram match)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 40,
@@ -1991,7 +2159,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 24,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 22,
@@ -2016,7 +2192,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 13] (scale 1/4) composed directly to native ids 42, 43; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 42,
@@ -2084,7 +2260,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 17,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 23,
@@ -2109,7 +2293,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[14, -1] (scale 1) composed directly to native ids 44, 45; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 44,
@@ -2177,7 +2361,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 27,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 24,
@@ -2202,7 +2394,7 @@
       "verdict_code": "VERIFIED_WITH_NOTE",
       "review_verdict": "VERIFIED-WITH-NOTE: R148 CS90p transport st=[25, -3] (scale 1/15) and PENCIL_EXCHANGE.json replayed; relies on Astra-accepted Theorems A & B of MOVES-METHOD-CRITERION.md applied to hull O_E in claude/HULLS-VS-PRINTED-20261024.md, which still bears header 'Unreviewed' (even sublattice CS90([32, -3]) has r=3 odd marks, so unique-shadow bypass does not apply).",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 46,
@@ -2270,7 +2462,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED_WITH_NOTE",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 108,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 25,
@@ -2295,7 +2495,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R169 referee by regular L-Fable (REFEREE_R169.md sections 3-4) and R170 decision (GRAPH_REVIEW.md); binding plane 59 -> ID 49, plane 62 -> ID 48 (both reports agree). Equality proof dates to R118 (Opus Sturm 36; R118 lead eta dissection / level-432 Sturm 144).",
       "r178_note": "Opus discovered the level-108 pair in Round 118 and proved its theta equality by the weight-two Sturm bound 36. Claude, the Round 118 lead, gave the structural eta dissection and proved its weight-two identity at level 432 through the Sturm bound 144. The weight-one identity in those Round 118 source files was checked numerically. In Round 169, Lattice Astra supplied the level-144, character chi_-4, Sturm-24 certificate for the weight-one step and the native plane-to-member binding. Regular L-Fable independently reconstructed both, completing the referee check. The two reports agree on plane 59 mapping to ID 49 and plane 62 to ID 48. Cite both records. L-Fable also proposed the separate degree-two Brandt operator used subsequently for a one-operator proof. The Round 170 decision credits her weight-one character check and that proposal. This resolves J6 for the dataset. The proof of equality dates to Round 118; the later certificate completes one step of the structural explanation.",
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 48,
@@ -2363,7 +2563,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 36,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 26,
@@ -2388,7 +2596,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[88, 5] (scale 1/396) composed directly to native ids 50, 51; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 50,
@@ -2456,7 +2664,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 18,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 27,
@@ -2481,7 +2697,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (three-lineage all-degree proof replayed in pure stdlib: 81-residue identity on S18 M/3M + all 8 isotropic hyperplanes unimodularly bound to Opus odd_37_3 + exact B_4 commutator span + R112 H=[T,K] + scale-1 unimodular transfer to native ids 52, 53)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 52,
@@ -2549,7 +2765,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 76,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 28,
@@ -2574,7 +2798,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: double-proved (Astra-reviewed 105 pencil st=[1, 6] AND CS Theorem 1 weights (1, 4, 7, 28)) replayed directly to native ids 54, 55; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 54,
@@ -2642,7 +2866,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 32,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 29,
@@ -2667,7 +2899,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 56,
@@ -2735,7 +2967,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 19,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 30,
@@ -2760,7 +3000,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 5] (scale 1/4) composed directly to native ids 58, 59; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 58,
@@ -2828,7 +3068,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 24,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 31,
@@ -2853,7 +3101,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS90p map st=[15, -4] replayed AND independently proved as R158 unique-shadow (r=1) odd extension of Astra-reviewed CS90([18, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 60,
@@ -2921,7 +3169,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 168,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 32,
@@ -2946,7 +3202,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[55, -7] (scale 1/198) composed directly to native ids 62, 63; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 62,
@@ -3014,7 +3270,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 30,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 33,
@@ -3039,7 +3303,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[110, 13] (scale 1/396) composed directly to native ids 64, 65; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 64,
@@ -3107,7 +3371,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 21,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 34,
@@ -3132,7 +3404,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (three-lineage all-degree proof replayed in pure stdlib: 81-residue identity on S18 M/3M + all 8 isotropic hyperplanes unimodularly bound to Opus odd_43_3 + exact B_7 commutator span + R112 H=[T,K] + scale-1 unimodular transfer to native ids 66, 67)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 66,
@@ -3200,7 +3472,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 88,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 35,
@@ -3223,9 +3503,9 @@
       "binding": null,
       "review_tier": "R178_AUDITED_INHERITED",
       "verdict_code": "VERIFIED_WITH_NOTE",
-      "review_verdict": "VERIFIED-WITH-NOTE (CERT131.json all-degree T3+deck spectral proof & 561-Gram reconstruction replayed in exact stdlib; scaled source 1/2 + unimodular map to native ids 68, 69 verified; genus targets independently from Fable R124 genus_131.json; note daughter ideal-basis generation itself is single-lineage Astra Sage cert131.py using R124-reviewed mechanism)",
+      "review_verdict": "VERIFIED-WITH-NOTE (CERT131.json all-degree T3+deck spectral proof & 561-Gram reconstruction replayed in exact stdlib; scaled source 1/2 + unimodular map to native ids 68, 69 verified; genus targets independently from Fable R124 genus_131.json; note daughter ideal-basis generation itself is single-lineage Astra Sage cert131.py using R124-reviewed mechanism; optional R179 raw multiplier order disc 524 in evidence/ORDERS.json reached a different order not realizing both members)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 68,
@@ -3293,7 +3573,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED_WITH_NOTE",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 132,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 36,
@@ -3318,7 +3606,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: cyclotomic-11 14,641-state F_11^4 residue proof AND R148 transport st=[1, 0] (scale 1) replayed directly to native ids 70, 71; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 70,
@@ -3386,7 +3674,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 60,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 37,
@@ -3411,7 +3707,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 133) (scale 1/12) and composed unimodular transfer to native ids 72, 73 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 72,
@@ -3479,7 +3775,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 26,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 38,
@@ -3504,7 +3808,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: double-proved (both tensor-triple M=[[2, 1], [1, 3]] content 1 AND CS Theorem 1 weights (1, 3, 5, 15) scale 1/4) replayed to native ids 74, 75; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 74,
@@ -3572,7 +3876,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 36,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 39,
@@ -3597,7 +3909,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 76,
@@ -3665,7 +3977,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 23,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 40,
@@ -3690,7 +4010,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 78,
@@ -3758,7 +4078,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 30,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 41,
@@ -3783,7 +4111,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[154, -25] (scale 1/396) composed directly to native ids 80, 81; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 80,
@@ -3851,7 +4179,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 25,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 42,
@@ -3870,13 +4206,13 @@
       "parent": null,
       "parent_out_of_window_det": null,
       "mechanism": "154^2 sporadic pair: Brandt good-operator forcing with the full normalizer in the Eichler order (7,22) (R154, retrospective); quaternion connecting ideals. Not the historical det-23716 example",
-      "witness": "bot_work/round154/astra/ARCHIVE_OPERATORS.json + NATIVE_7_22.json + ARITHMETIC.md; claude/brandt/data-7-22.json; bot_work/round158/astra/TWO_LINKS.json (separation from historical 23,716)",
+      "witness": "evidence/ORDERS.json + evidence/IDEAL_R41.json + evidence/QUATERNION_JOINS.json + evidence/QUATERNION_ARCHIVE_REFS.json + evidence/BRANDT_PAIRS.json; bot_work/round154/astra/NATIVE_7_22.json; claude/brandt/data-7-22.json; bot_work/round158/astra/TWO_LINKS.json",
       "binding": null,
       "review_tier": "R178_AUDITED_INHERITED",
-      "verdict_code": "PARTIAL",
-      "review_verdict": "PARTIAL (B_3 commutant forcing on data-7-22.json, NATIVE_7_22.json unimodular binding to ids 82, 83, and weight-2 Sturm-bound theta equality through q^48 all replayed in pure stdlib; missing standalone ideal-basis/normalizer certificate joining data-7-22.json directly to native Grams, unlike the six R169 Brandt pairs)",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (R179 closure of historical R178 PARTIAL: native multiplier order disc 154, all 18 ideals & 171 connecting forms, W2 centralizer annihilation across all 64 native slot pairs, and all 171 archived (7,22) profiles + both 8-slot sets independently replayed in pure stdlib; Sturm q^48 verified)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 82,
@@ -3944,7 +4280,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "PARTIAL",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 48,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/ORDERS.json; evidence/IDEAL_R41.json; evidence/QUATERNION_JOINS.json; evidence/QUATERNION_ARCHIVE_REFS.json; evidence/BRANDT_PAIRS.json; data/audit58_witnesses.json"
     },
     {
       "row": 43,
@@ -3969,7 +4313,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[5, 31] (scale 1/4) composed directly to native ids 84, 85; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 84,
@@ -4037,7 +4381,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 26,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 44,
@@ -4062,7 +4414,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 86,
@@ -4130,7 +4482,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 26,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 45,
@@ -4155,7 +4515,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS90p map st=[40, -9] replayed AND independently proved as exact unique even sublattice of Astra-reviewed odd CS90([13, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 88,
@@ -4223,7 +4583,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 40,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 46,
@@ -4248,7 +4616,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: {3,19} exact binary-isometry & mod-7 orbit proof AND R148 transport st=[1, 1] (scale 1/14) replayed directly to native ids 90, 91; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 90,
@@ -4316,7 +4684,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 320,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 47,
@@ -4341,7 +4717,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[1, 0] (scale 1) composed directly to native ids 92, 93; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 92,
@@ -4409,7 +4785,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 48,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 48,
@@ -4434,7 +4818,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: double-proved crossing (Astra-reviewed (2,11) pencil st=[11, 2] AND exact unique even sublattice of reviewed CS90 [21, -2]); exact unimodular maps to native ids 94, 95 and non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 94,
@@ -4502,7 +4886,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 54,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 49,
@@ -4527,7 +4919,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[16, -1] (scale 1) composed directly to native ids 96, 97; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 96,
@@ -4595,7 +4987,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 42,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 50,
@@ -4614,13 +5014,13 @@
       "parent": null,
       "parent_out_of_window_det": null,
       "mechanism": "G(83,1) pair: mixed t_3 / S transfer special to 83 (Proposition E83, hand proof R88). Theorem G does not apply",
-      "witness": "fable523/r88/marked_neighbors/NEIGHBOR_NOTES.txt (Prop E83) + OUT_PAIRDIAG_83.json + fpc2/OUT_FPC_83.json; bot_work/round88/relay/Opus_R88_NOTE_13.md",
+      "witness": "evidence/ORDERS.json + evidence/IDEAL_R49.json + evidence/QUATERNION_JOINS.json + evidence/QUATERNION_ARCHIVE_REFS.json + evidence/BRANDT_PAIRS.json; fable523/r88/marked_neighbors/OUT_PAIRDIAG_83.json + fpc2/OUT_FPC_83.json",
       "binding": null,
       "review_tier": "R178_AUDITED_INHERITED",
-      "verdict_code": "PARTIAL",
-      "review_verdict": "PARTIAL (Proposition E83 rows (1)-(3) replayed verbatim on OUT_PAIRDIAG_83.json, OUT_FPC_83.json Hessians unimodularly bound to native ids 98, 99, and weight-2 Sturm-bound theta equality through q^42 verified; missing independent/standalone quaternion ideal-basis certificate deriving the p=83 tree/translate table directly)",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (R179 closure of historical R178 PARTIAL: native multiplier order disc 166, all 21 ideals & 231 connecting forms, W2 centralizer annihilation across all 16 native slot pairs, 2 maximal overorders, 8 vertices, 21x2 edge endpoints, W83 edge+vertex action, 84 translates at 3, and reversed archive order ((12,18),(0,5)) for native (98,99) independently replayed in pure stdlib; Sturm q^42 verified)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 98,
@@ -4688,7 +5088,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "PARTIAL",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 42,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/ORDERS.json; evidence/IDEAL_R49.json; evidence/QUATERNION_JOINS.json; evidence/QUATERNION_ARCHIVE_REFS.json; evidence/BRANDT_PAIRS.json; data/audit58_witnesses.json"
     },
     {
       "row": 51,
@@ -4713,7 +5121,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (self-contained literal quaternion switching certificate CERT_43_r2.json V1-V5 replayed in exact stdlib arithmetic; scale 1 + unimodular transfer to native ids 100, 101; note R81/R83 prose hand notes remain unread, not needed for literal certificate equality)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 100,
@@ -4781,7 +5189,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 44,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 52,
@@ -4806,7 +5222,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 25, 175) (scale 1/12) and composed unimodular transfer to native ids 102, 103 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 102,
@@ -4874,7 +5290,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 40,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 53,
@@ -4899,7 +5323,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[55, 2] (scale 1/198) composed directly to native ids 104, 105; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 104,
@@ -4967,7 +5391,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 45,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 54,
@@ -4992,7 +5424,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 106,
@@ -5060,7 +5492,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 30,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 55,
@@ -5085,7 +5525,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: sqrt(61) finite-shell proof (verify_norm.py, 6,561 mod-9 states + G,R,sigma identities) AND R148 transport st=[1, 0] (scale 1) replayed directly to native ids 108, 109; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 108,
@@ -5153,7 +5593,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 108,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 56,
@@ -5178,7 +5626,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: sqrt(61) finite-shell proof (verify_norm.py, 6,561 mod-9 states + G,R,sigma identities) AND R148 transport st=[0, 1] (scale 1) replayed directly to native ids 110, 111; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 110,
@@ -5246,7 +5694,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 108,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 57,
@@ -5271,7 +5727,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 112,
@@ -5339,7 +5795,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 36,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 58,
@@ -5364,7 +5828,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed from first principles (144-coset profile bijection); exact weights (7,91,49,1)/12 and unimodular transfer to native ids 923, 924 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 923,
@@ -5432,7 +5896,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 784,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 59,
@@ -5451,13 +5923,13 @@
       "parent": "R41",
       "parent_out_of_window_det": null,
       "mechanism": "odd index-two extension with one choice per side (unique shadow) of R41: equality inherited in every degree; parent forcing proof (R154). Complete fibre 2 classes (R158)",
-      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json; parent R41 (register ids [82, 83])",
+      "witness": "data/audit58_witnesses.json (B_even, U_to_parent); parent R41 closed by evidence/ORDERS.json + evidence/IDEAL_R41.json + evidence/QUATERNION_JOINS.json; bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json",
       "binding": null,
       "review_tier": "R178_AUDITED_INHERITED",
-      "verdict_code": "PARTIAL",
-      "review_verdict": "PARTIAL (inherited from parent R41: exact index-2 even sublattice binding to native R41, elementary D_2, and R158 unique-shadow theorem (r=1 mark per side) all verified in pure stdlib; overall certainty bounded by parent R41's missing standalone quaternion ideal-basis certificate)",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (R179 closure of historical R178 PARTIAL: parent R41 closed by native quaternion ideal certificate; explicit even-sublattice maps B_even & U_to_parent, elementary D_2, unique-shadow r=1, explicit odd-extension reconstruction, and direct Sturm q^96 all verified in pure stdlib)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1301,
@@ -5525,7 +5997,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "PARTIAL",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 96,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json; evidence/ORDERS.json; evidence/IDEAL_R41.json; evidence/QUATERNION_JOINS.json"
     },
     {
       "row": 60,
@@ -5550,7 +6030,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[13, -1] with exact scale 1 and unimodular transfer to native ids 1303, 1304; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R44)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1303,
@@ -5618,7 +6098,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 80,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 61,
@@ -5637,13 +6125,13 @@
       "parent": "R49",
       "parent_out_of_window_det": null,
       "mechanism": "odd index-two extension with one choice per side (unique shadow) of R49: equality inherited in every degree; parent Proposition E83. Complete fibre 2 classes (R158)",
-      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json; parent R49 (register ids [98, 99])",
+      "witness": "data/audit58_witnesses.json (B_even, U_to_parent); parent R49 closed by evidence/ORDERS.json + evidence/IDEAL_R49.json + evidence/QUATERNION_JOINS.json; bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json",
       "binding": null,
       "review_tier": "R178_AUDITED_INHERITED",
-      "verdict_code": "PARTIAL",
-      "review_verdict": "PARTIAL (inherited from parent R49: exact index-2 even sublattice binding to native R49, elementary D_2, and R158 unique-shadow theorem (r=1 mark per side) all verified in pure stdlib; overall certainty bounded by parent R49's missing standalone quaternion ideal-basis certificate)",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (R179 closure of historical R178 PARTIAL: parent R49 closed by native quaternion ideal certificate; explicit even-sublattice maps B_even & U_to_parent, elementary D_2, unique-shadow r=1, explicit odd-extension reconstruction, and direct Sturm q^84 all verified in pure stdlib)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1305,
@@ -5711,7 +6199,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "PARTIAL",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 84,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json; evidence/ORDERS.json; evidence/IDEAL_R49.json; evidence/QUATERNION_JOINS.json"
     },
     {
       "row": 62,
@@ -5736,7 +6232,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 L-Claude items 1-2)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1307,
@@ -5804,7 +6300,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 144,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 63,
@@ -5829,7 +6333,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[15, -1] with exact scale 1 and unimodular transfer to native ids 1309, 1310; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R93)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1309,
@@ -5897,7 +6401,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 216,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 64,
@@ -5922,7 +6434,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[31, -3] with exact scale 1 and unimodular transfer to native ids 1311, 1312; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R107)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1311,
@@ -5990,7 +6502,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 152,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 65,
@@ -6015,7 +6535,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 L-Claude items 1-2)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1313,
@@ -6083,7 +6603,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 192,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 66,
@@ -6108,7 +6636,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED (exact R158 unique-shadow (r=1, elementary D_2) index-2 odd extension from Astra-reviewed CS90 parent R120 (out-of-window det 119716, verified in register & PENCIL_MAPS), plus direct CS90p placement at st=[35, -6] scale 1/15)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1315,
@@ -6176,7 +6704,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 174,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 67,
@@ -6201,7 +6737,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "TEAM-ACCEPTED (R169 L-Claude items 1-2)",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 1415,
@@ -6269,7 +6805,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 224,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 68,
@@ -6294,7 +6838,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: CS Theorem 1 replayed from first principles; exact weights x=[18,54,162,198] (scale 1/72 -> primitive) and unimodular transfer to native ids 3594, 3595 verified; non-isometry verified.",
       "r178_note": null,
-      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R159/R166 cohort of 68 spectra): archived R159/R166 determination corroborated and live-replayed from single-member blind Minkowski-prefix enumeration in evidence/FIBRE_EVIDENCE_75.json.",
       "members": [
         {
           "id": 3594,
@@ -6362,7 +6906,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 216,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R159_R166_68",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json",
+      "mechanism_evidence_path": "data/audit58_witnesses.json"
     },
     {
       "row": 69,
@@ -6387,7 +6939,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 4927,
@@ -6455,7 +7007,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 102,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 70,
@@ -6480,7 +7040,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 4929,
@@ -6548,7 +7108,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 72,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 71,
@@ -6573,7 +7141,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 4971,
@@ -6641,7 +7209,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 1152,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 72,
@@ -6666,7 +7242,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 5165,
@@ -6734,7 +7310,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 648,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 73,
@@ -6759,7 +7343,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 4973,
@@ -6827,7 +7411,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 640,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 74,
@@ -6852,7 +7444,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 4975,
@@ -6920,7 +7512,15 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 640,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     },
     {
       "row": 75,
@@ -6945,7 +7545,7 @@
       "verdict_code": "VERIFIED",
       "review_verdict": "VERIFIED: R175 all-degree proof by Astra, independent referee ACCEPT (R175 A1-A6).",
       "r178_note": null,
-      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "fibre_evidence": "Exact ordinary integral isometry fibre size 2 (R174 cohort of 7 additions; reconciled R179): live blind Minkowski-prefix inverse in evidence/FIBRE_EVIDENCE_75.json + both independent R174 traversals bound to literal census members in evidence/SEVEN_FIBRES.json (133 Astra leaves / 43 Lead W4096 candidates).",
       "members": [
         {
           "id": 4931,
@@ -7013,7 +7613,28 @@
             ]
           ]
         }
-      ]
+      ],
+      "r178_import_verdict_code": "VERIFIED",
+      "r178_import_date": "2026-12-10 (R178)",
+      "exact_fibre_size": 2,
+      "sturm_bound": 168,
+      "theta_reference_path": "evidence/CENSUS_STURM.json",
+      "fibre_cohort": "R174_7",
+      "fibre_evidence_path": "evidence/FIBRE_EVIDENCE_75.json; evidence/SEVEN_FIBRES.json",
+      "mechanism_evidence_path": "evidence/CENSUS_STURM.json"
     }
-  ]
+  ],
+  "r178_import_date": "2026-12-10 (R178)",
+  "counts_by_r178_import_verdict_code": {
+    "VERIFIED": 68,
+    "VERIFIED_WITH_NOTE": 3,
+    "PARTIAL": 4
+  },
+  "counts_by_fibre_cohort": {
+    "R159_R166_68": 68,
+    "R174_7": 7
+  },
+  "exact_fibre_size_distribution": {
+    "2": 75
+  }
 }

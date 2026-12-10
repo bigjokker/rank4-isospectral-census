@@ -1,7 +1,7 @@
 {
-  "schema_version": "r178-source-manifest-v1",
+  "schema_version": "r179-source-manifest-v2",
   "author": "bigjokker",
-  "generated_utc": "2026-12-10T19:49:29Z",
+  "generated_utc": "2026-12-10T21:42:51Z",
   "grams_sha256": "af9242fbade35ea59f054de2691a37cf771dfe734e6e9213eba72a809a775de1",
   "register_delta_chain": [
     {
@@ -252,6 +252,38 @@
       "sha256": "1b67afd07a38feb4ee11a85ddf0ce0e1abec398cac349a9fb4b688f961b6a07b",
       "bytes": 3813
     },
+    "bot_work/round179/astra/BRANDT_PAIRS.json": {
+      "sha256": "684a765a357a602694e73ada4216e736857bffe1f75171e06ca85465b1e448b9",
+      "bytes": 1658
+    },
+    "bot_work/round179/astra/CENSUS_STURM.json": {
+      "sha256": "c24a02aa475ad59123f9426c405ca8eabb03832872c1cd1b769dab8cc6accbad",
+      "bytes": 83636
+    },
+    "bot_work/round179/astra/IDEAL_R41.json": {
+      "sha256": "afa02663191e6aa27da4341510162a4189693d3de0ecc54c5f252d9371e2e8c5",
+      "bytes": 17152
+    },
+    "bot_work/round179/astra/IDEAL_R49.json": {
+      "sha256": "30c9a4d809ae1b85f68d968b522cdc1988c7e917b548df55c92a920a35ca3b81",
+      "bytes": 22309
+    },
+    "bot_work/round179/astra/ORDERS.json": {
+      "sha256": "e7dcbb79887f27f4c09b23b1030019fe2dfca8595a5e2f26cd3d2d49d55559ef",
+      "bytes": 8396
+    },
+    "bot_work/round179/astra/QUATERNION_JOINS.json": {
+      "sha256": "8dade9db3b5f25f6c856f4f81dfc36f76a234b472e8b8ed3a3bd265aefd4ae95",
+      "bytes": 3933
+    },
+    "bot_work/round179/astra/RECOUNT_IDEALS.json": {
+      "sha256": "bf06b81b1825476433ebd3b9da20aec307bab93df62027b137766c9fefced74a",
+      "bytes": 398
+    },
+    "bot_work/round179/astra/SEVEN_FIBRES.json": {
+      "sha256": "d01b56241c604ee4c2855d8b93aec2bebc442f0f48f8318b3743c5f663a0ec4d",
+      "bytes": 22517
+    },
     "claude/brandt/data-7-22.json": {
       "sha256": "02c147eea35102c9d4efae99bf52ad815f8261d820b7b6263ab65b56f359902c",
       "bytes": 24924
@@ -271,6 +303,10 @@
     "claude/r169/lead/ledger/INVENTORY_R169.json": {
       "sha256": "0cfa11668e3a7d09d64b0f0c69442463df13c118fcab3b0568486a447df91bee",
       "bytes": 52606
+    },
+    "claude/r174/replay174/item1/out/FIBRES174_LEAD_W4096.json": {
+      "sha256": "2b3b5f0b6660b5829d9516afbeae0dc02d32b604693441e1fd19a8ea4530578e",
+      "bytes": 157311
     },
     "claude/r177/lead/census/CENSUS75_R177.json": {
       "sha256": "086f25aada14b02f6e9124008978b6ba4b20eb00ce0fdb52a01ebadc41a334e5",
@@ -316,5 +352,6 @@
       "sha256": "8c763e62758a1c5ea8b2241b2c15e752a60011ecc1af24dd17eb6a65dff20aa4",
       "bytes": 3925
     }
-  }
+  },
+  "derived_from_local_commit": "4495202f58cee6b66babcd17b72a40e31dbaf3d5"
 }

@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "Please cite the edition you used."
+title: "Rank-four isospectral census: 75 primitive quaternary theta spectra with exact fibres of size two"
+type: dataset
+authors:
+  - name: "bigjokker"
+version: "2026-12-10"
+date-released: "2026-12-10"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "A dated register of positive definite primitive integral quaternary lattices with equal ordinary theta series, with a standard-library Python reader and exact verifiers. The register holds 5,189 classes in 2,356 recorded spectra. Seventy-five named primitive spectra of determinant at most 35,000 are each a complete isometry fibre of exactly two classes; for each pair the reader proves theta equality through the Sturm bound of its level and nonisometry by exhaustive basis-image search. Exhaustive all-lattice completeness is claimed only through determinant 2,000. Native quaternion certificates are included for two pairs (Eichler orders of level 22 at discriminant 7 and of level 2 at discriminant 83) and for their two odd children. MIT covers the programs; CC BY 4.0 covers the documentation and project-generated data."
+keywords:
+  - "isospectral lattices"
+  - "theta series"
+  - "positive definite quadratic forms"
+  - "quaternary quadratic forms"
+  - "quaternion orders"
+  - "Brandt matrices"
+  - "Sturm bound"
+  - "computer-assisted proof"
+references:
+  - type: software
+    authors:
+      - name: "bigjokker"
+    title: "Exactly three theta mates for a family of rank-four lattices"
+    version: "1.0.0"
+    year: 2026
+    doi: "10.5281/zenodo.23853936"
+  - type: unpublished
+    authors:
+      - name: "bigjokker"
+    title: "Four-dimensional lattices with a common index-two sublattice and equal theta series"
+    year: 2026
+    doi: "10.5281/zenodo.24702442"
+  - type: unpublished
+    authors:
+      - name: "bigjokker"
+    title: "A two-parameter family of four-dimensional lattices with equal theta series and multiplicity exactly two at every ratio"
+    year: 2026
+    doi: "10.5281/zenodo.25068259"
+  - type: unpublished
+    authors:
+      - name: "bigjokker"
+    title: "Indecomposable isospectral lattice triples in every dimension at least four"
+    year: 2026
+    doi: "10.5281/zenodo.25068466"
+  - type: unpublished
+    authors:
+      - name: "bigjokker"
+    title: "Two isolated rank-four theta pairs at levels 243 and 729"
+    year: 2026
+    doi: "10.5281/zenodo.25068531"

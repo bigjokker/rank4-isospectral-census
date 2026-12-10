@@ -1,10 +1,14 @@
 # Rank-four isospectral census
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074424.svg)](https://doi.org/10.5281/zenodo.25074424)
+
 Seventy-five pairs of positive definite primitive integral quaternary lattices whose ordinary theta series agree, each
 pair the complete set of lattices with its theta series, with exact verifiers in standard-library Python.
 
 **Edition of 10 December 2026** · author **bigjokker** · [Methods and scope](METHODS_AND_SCOPE.md) ·
 [Data dictionary](DATA_DICTIONARY.md) · [Changes](CHANGES.md) · [Licences](LICENSE.md) · [Citation](CITATION.cff)
+
+Cite as: bigjokker (2026). *Rank-four isospectral census: 75 primitive quaternary theta spectra with exact fibres of size two*. Dataset, edition of 10 December 2026. Zenodo. [doi:10.5281/zenodo.25074425](https://doi.org/10.5281/zenodo.25074425) (this edition); all versions: [10.5281/zenodo.25074424](https://doi.org/10.5281/zenodo.25074424). The archived files are the GitHub release [v2026-12-10](https://github.com/bigjokker/rank4-isospectral-census/releases/tag/v2026-12-10).
 
 ## What this edition claims
 

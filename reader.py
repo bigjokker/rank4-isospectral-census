@@ -974,7 +974,7 @@ def main() -> int:
         return 1
     if args.out is not None:
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps(rep, indent=2) + "\n", encoding="utf-8")
+        args.out.write_bytes((json.dumps(rep, indent=2) + "\n").encode("utf-8"))
     status = "PASS" if ok else "FAIL"
     print(
         f"{status} Claim R1 mode={rep['control']} checksums={rep['checksum_status']} "

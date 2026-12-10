@@ -116,7 +116,7 @@ def main() -> int:
     }
     if args.out is not None:
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps(combined, indent=2) + "\n", encoding="utf-8")
+        args.out.write_bytes((json.dumps(combined, indent=2) + "\n").encode("utf-8"))
 
     print(
         f"PASS ALL CLAIMS (R1, T1, Q1-Q4, F1) checksums={rep_r1['checksum_status']} "

@@ -1,7 +1,7 @@
 # Data Dictionary — Rank-4 Isospectral Lattice Census Edition (R179 Current)
 
 - **Author**: `bigjokker`
-- **Edition schema UTC**: `2026-12-10T21:42:51Z`
+- **Edition schema UTC**: `2026-12-10T21:55:56Z`
 - **Derived from local census commit**: `4495202f58cee6b66babcd17b72a40e31dbaf3d5` (historical R178 intake preserved dated in `README_INTAKE_R178.md` and `r178_import_*` columns)
 - **Canonical register Gram digest (`grams_sha256`)**: `af9242fbade35ea59f054de2691a37cf771dfe734e6e9213eba72a809a775de1`
 - **Portable pure-stdlib verifiers**: `verify_all.py`, `reader.py`, `verify_theta.py`, `verify_quaternion.py`, `verify_fibres.py` (Python 3.10+ standard library only; zero external dependencies; tested under `python -I -S -B` on Windows and Linux)
@@ -121,11 +121,11 @@ job object with a memory cap; the Linux run used Ubuntu 24.04 `python3 -I -S -B`
 
 | Run | Expected | Exit | Wall (s) | Peak memory (MiB) |
 |---|---|---:|---:|---:|
-| `verify_all.py` (Windows) | PASS | 0 | 5.36 | 28.5 |
+| `verify_all.py` (Windows) | PASS | 0 | 5.39 | 28.4 |
 | `verify_all.py` (Linux) | PASS | 0 | 4.5 | 31 |
-| `reader.py --control damaged` | FAIL | 1 | 0.38 | 29.6 |
-| `reader.py --control swapped` | FAIL | 1 | 0.38 | 30.0 |
-| `reader.py --control basis-change` | PASS | 0 | 0.38 | 30.0 |
+| `reader.py --control damaged` | FAIL | 1 | 0.39 | 29.9 |
+| `reader.py --control swapped` | FAIL | 1 | 0.38 | 29.9 |
+| `reader.py --control basis-change` | PASS | 0 | 0.38 | 29.4 |
 
 The Windows and Linux `verify_all.py` reports agree in every field except timing and platform.
 

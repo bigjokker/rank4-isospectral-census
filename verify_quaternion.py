@@ -1060,7 +1060,7 @@ def main() -> int:
         return 1
     if args.out is not None:
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps(rep, indent=2) + "\n", encoding="utf-8")
+        args.out.write_bytes((json.dumps(rep, indent=2) + "\n").encode("utf-8"))
     print(
         f"PASS Claims Q1-Q4 R41=(18 ideals, 171 forms, 171 archive profiles, 8+8 slots, W2 annihilated) "
         f"R49=(21 ideals, 231 forms, 2 overorders, 8 vertices, 21x2 endpoints, W83 edge+vertex, 84 translates, reversed=True) "

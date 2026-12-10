@@ -15,7 +15,7 @@ pair the complete set of lattices with its theta series, with exact verifiers in
   (the two examples there are R0 at 961 and R1 at 1,729). Above 2,000 the register records what was found; it is not an
   exhaustive census.
 * **The register.** 5,189 classes in 2,356 recorded spectra (1,879 doubles and 477 triples), rebuilt from ten dated
-  deltas, plus two rigid triples at determinants 886² and 682².
+  deltas. The 477 triples include the two rigid triples at determinants 886² and 682².
 * **Why the series agree.** Every row names its mechanism. 72 rows are VERIFIED; R16, R23 and R34 keep a provenance
   note (see the data dictionary, section 4). R41 and R49 come with native quaternion certificates.
 
@@ -27,8 +27,8 @@ Python 3.10 or later, standard library only, from this directory, offline:
 python -I -S -B verify_all.py
 ```
 
-This runs all four verifiers (about 5 seconds on one core) and exits 0 only if every claim holds. Do not pass `-O`;
-the verifiers need assertions. Each verifier can also be run on its own:
+This runs the register, theta, quaternion and fibre checks on the bundled data. It also checks the historical all-class ledger through
+determinant 2,000. The optional C++ replay regenerates any determinant in that interval. Run Python with assertions enabled. Each verifier can also be run on its own:
 
 | Command | Claim it checks |
 | --- | --- |
@@ -42,13 +42,9 @@ must pass. `verify_all.py --allow-basis-change` accepts the census members prese
 
 ## Contributions and AI assistance
 
-The project owner, **bigjokker**, set the questions, the verification standards and the publication scope. The
-research, programs and internal reviews were carried out with AI research assistants working in separate sessions under
-project names, among them Claude (Anthropic; lead and integration), Opus, L-Fable and Fable522 (Anthropic Claude
-sessions), Lattice Astra (reviewer) and Neon (census readers, verifiers and audit). Individual credits for particular
-rows are recorded in the data dictionary. The fibre records and the quaternion certificates were rechecked by programs
-written independently of those that produced them; `METHODS_AND_SCOPE.md` says which. **No independent human review has
-been completed.**
+**bigjokker** set the research questions, verification standards and publication scope. The work used computer-assisted AI for mathematical research, software development and internal review. Neon built the census readers and verifiers. Claude completed that work and integrated the edition. Lattice Astra reviewed the proof and readers. Opus, L-Fable and Fable522 contributed mathematical research and checks. The data dictionary identifies contributions to individual records.
+
+[Methods and scope](METHODS_AND_SCOPE.md) describes which calculations were repeated with separately written programs. Independent human review is pending. The author's public contact is wwwtim222@proton.me.
 
 ## Licences
 

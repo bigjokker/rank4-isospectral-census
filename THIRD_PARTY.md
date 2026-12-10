@@ -15,6 +15,8 @@ written or generated within the project by bigjokker with AI assistance (see `RE
 | --- | --- | --- |
 | Python 3.10 or later and its standard library | `reader.py`, `verify_theta.py` and the evidence readers | Python Software Foundation License |
 
+The optional historical regeneration uses GCC with C++17 and 128-bit integer support to build the project-authored enumerator. The default reader uses only Python.
+
 ## Used during preparation, not needed by a reader
 
 | Software | Used for | Licence |

@@ -28,6 +28,7 @@ Zero external dependencies (Python 3.10+ standard library only). Author pseudony
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import platform
@@ -417,6 +418,19 @@ def verify_fibres_all(base_dir: Path, allow_basis_change: bool = False) -> dict:
     need(len(set(f75_keys)) == 75 and set(f75_keys) == set(rows_by_key), "FIBRE_EVIDENCE_75 key set mismatch")
     need("N174.34048.4973_4974" in rows_by_key and "N174.34048.4975_4976" in rows_by_key, "both 34,048 keys required")
 
+    # Historical maps are written in the archived register bases. A caller may
+    # change the input basis, but this cannot repair an invalid archived map.
+    register = []
+    chain = json.loads((base_dir / "data/source_manifest.json").read_bytes())
+    for piece in chain["register_delta_chain"]:
+        block = json.loads((base_dir / piece["file"]).read_bytes())
+        need(block["first_id"] == len(register), "register delta offset")
+        register.extend(block["grams"])
+    archives = base_dir / "evidence/r174_fibres"
+    w4096 = json.loads((archives / "window4096.json").read_bytes())
+    source_rows = {tuple(r["ids"]): r for r in w4096["rows"]}
+    need(len(source_rows) == len(w4096["rows"]) == 11, "W4096 selected rows")
+
     cohort_counts = Counter()
     total_leaves_live = 0
     total_nodes3_live = 0
@@ -440,16 +454,21 @@ def verify_fibres_all(base_dir: Path, allow_basis_change: bool = False) -> dict:
         need(len(entry["provenance"]["archives"]) >= 1, f"{key} missing archive provenance")
         cohort_counts[cohort] += 1
 
-        g0 = [[even_scale * x for x in r] for r in crow["members"][0]["gram"]]
-        g1 = [[even_scale * x for x in r] for r in crow["members"][1]["gram"]]
+        g0, g1 = [
+            [[even_scale * x for x in row] for row in register[i]] for i in crow["register_ids"]
+        ]
+
+        for member, canonical in zip(crow["members"], (g0, g1)):
+            supplied = [[even_scale * x for x in row] for row in member["gram"]]
+            need(supplied == canonical or
+                 (allow_basis_change and find_isometry(supplied, canonical) is not None),
+                 f"{key} supplied member differs from register")
 
         bi = entry["blind_inverse"]
         ref = bi["ref_even_gram"]
         U_in = bi["input_to_ref_U"]
         need(abs(det_small(U_in)) == 1, f"{key} input_to_ref_U not unimodular")
-        if congr(g0, U_in) != ref:
-            need(allow_basis_change and find_isometry(g0, ref) is not None,
-                 f"{key} input_to_ref_U^T g0_even input_to_ref_U != ref_even_gram")
+        need(congr(g0, U_in) == ref, f"{key} input-to-reference map failed")
 
         # LIVE blind Minkowski-prefix inverse from ref alone (g1 strictly withheld!)
         live_leaves, live_window, live_nodes = blind_inverse_candidates(ref)
@@ -488,22 +507,19 @@ def verify_fibres_all(base_dir: Path, allow_basis_change: bool = False) -> dict:
             lf = r_rec["leaf"]
             diff_n, c_ref_want, c_lf_want = r_rec["first_diff"]
             need(type(diff_n) is int and diff_n > 0 and c_ref_want != c_lf_want, f"{key} invalid rejection witness")
-            if diff_n <= live_window:
-                c_ref_got = 2 * ref_hist[diff_n]
-            else:
-                c_ref_got = 2 * half_histogram(ref, diff_n)[diff_n]
-            c_lf_got = 2 * half_histogram(lf, diff_n)[diff_n]
-            need(c_ref_got == c_ref_want and c_lf_got == c_lf_want,
-                 f"{key} rejection diff mismatch at norm {diff_n}: got ({c_ref_got},{c_lf_got}) want ({c_ref_want},{c_lf_want})")
+            ref_counts = ref_hist if diff_n <= live_window else half_histogram(ref, diff_n)
+            leaf_counts = half_histogram(lf, diff_n)
+            need(all(ref_counts[n] == leaf_counts[n] for n in range(1, diff_n)),
+                 f"{key} reported rejection norm {diff_n} is not the first difference")
+            need(2 * ref_counts[diff_n] == c_ref_want and 2 * leaf_counts[diff_n] == c_lf_want,
+                 f"{key} rejection counts at norm {diff_n}")
 
         # Bind BOTH literal native census members [g0, g1] bijectively to classes[0], classes[1]
         mmaps = bi["member_maps_even_scale"]
         need(len(mmaps) == 2 and {mmaps[0][0], mmaps[1][0]} == {0, 1}, f"{key} member_maps must bijectively hit both classes")
         for m_gram, (c_idx, U_m) in zip((g0, g1), mmaps):
             need(abs(det_small(U_m)) == 1, f"{key} member map not unimodular")
-            if congr(m_gram, U_m) != classes[c_idx]:
-                need(allow_basis_change and find_isometry(m_gram, classes[c_idx]) is not None,
-                     f"{key} literal member map failed for class {c_idx}")
+            need(congr(m_gram, U_m) == classes[c_idx], f"{key} literal member map failed for class {c_idx}")
 
         # Verify Lead W4096 binding if present (11 rows: all 7 N174.* + R19, R35, R54, R55)
         lb = entry["lead_w4096_binding"]
@@ -516,9 +532,18 @@ def verify_fibres_all(base_dir: Path, allow_basis_change: bool = False) -> dict:
             need(len(lmaps) == 2 and {lmaps[0][0], lmaps[1][0]} == {0, 1}, f"{key} lead member maps")
             for m_gram, (c_idx, U_m) in zip((g0, g1), lmaps):
                 need(abs(det_small(U_m)) == 1, f"{key} lead member map not unimodular")
-                if congr(m_gram, U_m) != lb["classes_even_scale"][c_idx]:
-                    need(allow_basis_change and find_isometry(m_gram, lb["classes_even_scale"][c_idx]) is not None,
-                         f"{key} lead W4096 member map failed")
+                need(congr(m_gram, U_m) == lb["classes_even_scale"][c_idx],
+                     f"{key} lead W4096 member map failed")
+            source = source_rows[tuple(crow["register_ids"])]
+            need(lb["ledger_sha256"] == w4096["archive_sha256"] and
+                 source["primitive_det"] == crow["det_primitive"] and source["even_scale"] == even_scale,
+                 f"{key} W4096 source identity")
+            for field in ("window", "nodes", "candidates", "survivors", "fibre", "classes_even_scale"):
+                need(lb[field] == source[field], f"{key} W4096 source {field}")
+            by_id = dict(zip(source["input_member_ids"], source["member_class"]))
+            need(source["both_members"] and sorted(by_id) == sorted(source["ids"]) and
+                 [by_id[i] for i in crow["register_ids"]] == [a for a, _ in lmaps],
+                 f"{key} W4096 source member classes")
             lead_bindings_verified += 1
             lead_by_key[key] = lb
 
@@ -554,29 +579,56 @@ def verify_fibres_all(base_dir: Path, allow_basis_change: bool = False) -> dict:
         need(sf["lead_window"] == 4096 and sf["lead_candidates"] == lb["candidates"], f"SEVEN_FIBRES {k} lead_candidates mismatch")
         # Live blind-inverse cross-check of SEVEN_FIBRES nodes & leaves using the recorded reduced input class!
         even_scale = 1 if crow["parity"] == "even" else 2
-        g0 = [[even_scale * x for x in r] for r in crow["members"][0]["gram"]]
-        g1 = [[even_scale * x for x in r] for r in crow["members"][1]["gram"]]
-        # Check member_maps["new"], ["old"], ["lead"]
+        g0, g1 = [
+            [[even_scale * x for x in row] for row in register[i]] for i in crow["register_ids"]
+        ]
+        i, j = sf["ids"]
+        original = (archives / f"{i}_{j}.json").read_bytes()
+        need(hashlib.sha256(original).hexdigest() == sf["old_sha256"], f"{k} R174 source hash")
+        old = json.loads(original)
+        need(old["ids"] == sf["ids"] and old["primitive_det"] == sf["det_primitive"]
+             and old["even_scale"] == even_scale and old["window"] == sf["old_window"], f"{k} R174 identity")
+        need(old["submitted_to_class"] == [idx for idx, _ in sf["member_maps"]["old"]],
+             f"{k} R174 source member classes")
+        targets = {"new": sf["classes"], "old": old["complete_classes_even_scale"],
+                   "lead": lb["classes_even_scale"]}
         for tag in ("new", "old", "lead"):
             mm = sf["member_maps"][tag]
             need(len(mm) == 2 and {mm[0][0], mm[1][0]} == {0, 1}, f"SEVEN_FIBRES {k} member_maps[{tag}] bijection")
             for idx_m, (c_idx, U_m) in enumerate(mm):
                 need(abs(det_small(U_m)) == 1, f"SEVEN_FIBRES {k} member_maps[{tag}] unimodular")
                 mg = g0 if idx_m == 0 else g1
-                if tag == "new":
-                    if congr(mg, U_m) != sf["classes"][c_idx]:
-                        need(allow_basis_change and find_isometry(mg, sf["classes"][c_idx]) is not None,
-                             f"SEVEN_FIBRES {k} new member map failed")
-                elif tag == "lead":
-                    if congr(mg, U_m) != lb["classes_even_scale"][c_idx]:
-                        need(allow_basis_change and find_isometry(mg, lb["classes_even_scale"][c_idx]) is not None,
-                             f"SEVEN_FIBRES {k} lead member map failed")
+                need(congr(mg, U_m) == targets[tag][c_idx], f"{k} {tag} member map failed")
         # Replay blind inverse directly on SEVEN_FIBRES's own class matching member 0 to guard against deleted leaves/branches in SEVEN_FIBRES.json!
         ref_sf = sf["classes"][sf["member_maps"]["new"][0][0]]
         sf_live_leaves, sf_live_win, sf_live_nodes = blind_inverse_candidates(ref_sf)
         need(sf_live_win == sf["new_window"], f"SEVEN_FIBRES {k} window mismatch vs live traversal")
         need(sf_live_nodes == sf["nodes"], f"SEVEN_FIBRES {k} nodes mismatch vs live traversal (deleted branch?)")
         need(len(sf_live_leaves) == sf["leaves"], f"SEVEN_FIBRES {k} leaves count mismatch vs live traversal (deleted leaf?)")
+        new_bins = []
+        new_gaps = []
+        ref_counts = half_histogram(ref_sf, sf_live_win)
+        for leaf in sf_live_leaves:
+            counts = half_histogram(leaf, sf_live_win)
+            n = next((n for n in range(1, sf_live_win + 1) if ref_counts[n] != counts[n]), None)
+            if n is None:
+                c = next((i for i, G in enumerate(sf["classes"]) if find_isometry(leaf, G) is not None), None)
+                if c is not None:
+                    new_bins.append(c)
+                    continue
+                _, bound = sturm_raw(ref_sf, leaf)
+                a, b = half_histogram(ref_sf, bound), half_histogram(leaf, bound)
+                n = next((n for n in range(sf_live_win + 1, bound + 1) if a[n] != b[n]), None)
+                need(n is not None, f"{k} additional isometry class")
+                new_gaps.append((n, 2*a[n], 2*b[n]))
+            else:
+                new_gaps.append((n, 2*ref_counts[n], 2*counts[n]))
+        need(Counter(new_bins) == Counter(sf["surviving_leaves"]) and
+             Counter(new_gaps) == Counter(map(tuple, sf["rejections"])), f"{k} R179 leaf decisions")
+        new_to_old = {n: o for (n, _), (o, _) in zip(sf["member_maps"]["new"], sf["member_maps"]["old"])}
+        need(old["nodes"] == sf_live_nodes and old["leaf_count"] == len(sf_live_leaves)
+             and Counter(old["survivor_class_indices"]) == Counter(new_to_old[n] for n in new_bins)
+             and Counter(map(tuple, old["first_differences"])) == Counter(new_gaps), f"{k} R174 leaf decisions")
         seven_leaves_total += sf["leaves"]
         seven_lead_total += sf["lead_candidates"]
 

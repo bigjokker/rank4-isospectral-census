@@ -1,0 +1,908 @@
+{
+ "archive_sha256": "2b3b5f0b6660b5829d9516afbeae0dc02d32b604693441e1fd19a8ea4530578e",
+ "intake_sha256": "bac14fdaf62ef26f11dc02ceabb80abe7bae78895c97c5e354f7fbd18abb8e15",
+ "rows": [
+  {
+   "ids": [
+    38,
+    39
+   ],
+   "primitive_det": 9477,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    28,
+    5
+   ],
+   "candidates": 5,
+   "survivors": 5,
+   "fibre": 2,
+   "member_class": [
+    0,
+    1
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      6,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      12,
+      -2,
+      5
+     ],
+     [
+      1,
+      -2,
+      14,
+      4
+     ],
+     [
+      2,
+      5,
+      4,
+      14
+     ]
+    ],
+    [
+     [
+      6,
+      2,
+      1,
+      2
+     ],
+     [
+      2,
+      12,
+      5,
+      -1
+     ],
+     [
+      1,
+      5,
+      14,
+      6
+     ],
+     [
+      2,
+      -1,
+      6,
+      16
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    39,
+    38
+   ]
+  },
+  {
+   "ids": [
+    70,
+    71
+   ],
+   "primitive_det": 17405,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    2,
+    2
+   ],
+   "candidates": 2,
+   "survivors": 2,
+   "fibre": 2,
+   "member_class": [
+    0,
+    1
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      8,
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      10,
+      1,
+      -3
+     ],
+     [
+      2,
+      1,
+      14,
+      1
+     ],
+     [
+      2,
+      -3,
+      1,
+      18
+     ]
+    ],
+    [
+     [
+      8,
+      2,
+      1,
+      1
+     ],
+     [
+      2,
+      10,
+      -4,
+      3
+     ],
+     [
+      1,
+      -4,
+      16,
+      2
+     ],
+     [
+      1,
+      3,
+      2,
+      18
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    70,
+    71
+   ]
+  },
+  {
+   "ids": [
+    108,
+    109
+   ],
+   "primitive_det": 32805,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    2,
+    2
+   ],
+   "candidates": 2,
+   "survivors": 2,
+   "fibre": 2,
+   "member_class": [
+    1,
+    0
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      10,
+      1,
+      4,
+      1
+     ],
+     [
+      1,
+      14,
+      -2,
+      -1
+     ],
+     [
+      4,
+      -2,
+      16,
+      7
+     ],
+     [
+      1,
+      -1,
+      7,
+      20
+     ]
+    ],
+    [
+     [
+      10,
+      4,
+      3,
+      2
+     ],
+     [
+      4,
+      14,
+      -3,
+      1
+     ],
+     [
+      3,
+      -3,
+      18,
+      -6
+     ],
+     [
+      2,
+      1,
+      -6,
+      20
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    108,
+    109
+   ]
+  },
+  {
+   "ids": [
+    110,
+    111
+   ],
+   "primitive_det": 32805,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "candidates": 6,
+   "survivors": 6,
+   "fibre": 2,
+   "member_class": [
+    0,
+    1
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      6,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      12,
+      -1,
+      1
+     ],
+     [
+      1,
+      -1,
+      16,
+      -2
+     ],
+     [
+      2,
+      1,
+      -2,
+      30
+     ]
+    ],
+    [
+     [
+      6,
+      1,
+      3,
+      0
+     ],
+     [
+      1,
+      12,
+      -2,
+      -2
+     ],
+     [
+      3,
+      -2,
+      18,
+      -3
+     ],
+     [
+      0,
+      -2,
+      -3,
+      30
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    111,
+    110
+   ]
+  },
+  {
+   "ids": [
+    4927,
+    4928
+   ],
+   "primitive_det": 24037,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    2,
+    4,
+    10
+   ],
+   "candidates": 10,
+   "survivors": 10,
+   "fibre": 2,
+   "member_class": [
+    0,
+    1
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      8,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      14,
+      -6,
+      1
+     ],
+     [
+      1,
+      -6,
+      16,
+      4
+     ],
+     [
+      1,
+      1,
+      4,
+      18
+     ]
+    ],
+    [
+     [
+      8,
+      3,
+      0,
+      0
+     ],
+     [
+      3,
+      14,
+      -7,
+      -6
+     ],
+     [
+      0,
+      -7,
+      18,
+      -3
+     ],
+     [
+      0,
+      -6,
+      -3,
+      22
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    4927,
+    4928
+   ]
+  },
+  {
+   "ids": [
+    4929,
+    4930
+   ],
+   "primitive_det": 25205,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    5,
+    26,
+    4
+   ],
+   "candidates": 4,
+   "survivors": 4,
+   "fibre": 2,
+   "member_class": [
+    1,
+    0
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      10,
+      1,
+      4,
+      2
+     ],
+     [
+      1,
+      14,
+      -1,
+      2
+     ],
+     [
+      4,
+      -1,
+      14,
+      -5
+     ],
+     [
+      2,
+      2,
+      -5,
+      18
+     ]
+    ],
+    [
+     [
+      10,
+      5,
+      2,
+      4
+     ],
+     [
+      5,
+      14,
+      -2,
+      0
+     ],
+     [
+      2,
+      -2,
+      16,
+      -3
+     ],
+     [
+      4,
+      0,
+      -3,
+      18
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    4929,
+    4930
+   ]
+  },
+  {
+   "ids": [
+    4931,
+    4932
+   ],
+   "primitive_det": 33813,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    3,
+    2
+   ],
+   "candidates": 2,
+   "survivors": 2,
+   "fibre": 2,
+   "member_class": [
+    1,
+    0
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      8,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      14,
+      2,
+      -2
+     ],
+     [
+      1,
+      2,
+      16,
+      5
+     ],
+     [
+      2,
+      -2,
+      5,
+      22
+     ]
+    ],
+    [
+     [
+      8,
+      3,
+      3,
+      3
+     ],
+     [
+      3,
+      14,
+      -4,
+      0
+     ],
+     [
+      3,
+      -4,
+      20,
+      9
+     ],
+     [
+      3,
+      0,
+      9,
+      24
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    4931,
+    4932
+   ]
+  },
+  {
+   "ids": [
+    4971,
+    4972
+   ],
+   "primitive_det": 31185,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    5,
+    12
+   ],
+   "candidates": 12,
+   "survivors": 12,
+   "fibre": 2,
+   "member_class": [
+    1,
+    0
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      8,
+      2,
+      2,
+      1
+     ],
+     [
+      2,
+      16,
+      3,
+      -3
+     ],
+     [
+      2,
+      3,
+      16,
+      8
+     ],
+     [
+      1,
+      -3,
+      8,
+      22
+     ]
+    ],
+    [
+     [
+      8,
+      4,
+      0,
+      3
+     ],
+     [
+      4,
+      16,
+      -1,
+      -4
+     ],
+     [
+      0,
+      -1,
+      20,
+      -7
+     ],
+     [
+      3,
+      -4,
+      -7,
+      20
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    4971,
+    4972
+   ]
+  },
+  {
+   "ids": [
+    4973,
+    4974
+   ],
+   "primitive_det": 34048,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    4,
+    4
+   ],
+   "candidates": 4,
+   "survivors": 4,
+   "fibre": 2,
+   "member_class": [
+    0,
+    1
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      10,
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      16,
+      6,
+      -5
+     ],
+     [
+      2,
+      6,
+      16,
+      -2
+     ],
+     [
+      2,
+      -5,
+      -2,
+      18
+     ]
+    ],
+    [
+     [
+      10,
+      2,
+      3,
+      2
+     ],
+     [
+      2,
+      16,
+      -4,
+      -2
+     ],
+     [
+      3,
+      -4,
+      16,
+      -3
+     ],
+     [
+      2,
+      -2,
+      -3,
+      18
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    4973,
+    4974
+   ]
+  },
+  {
+   "ids": [
+    4975,
+    4976
+   ],
+   "primitive_det": 34048,
+   "even_scale": 1,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    14,
+    6
+   ],
+   "candidates": 6,
+   "survivors": 6,
+   "fibre": 2,
+   "member_class": [
+    0,
+    1
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      10,
+      0,
+      1,
+      3
+     ],
+     [
+      0,
+      14,
+      -1,
+      3
+     ],
+     [
+      1,
+      -1,
+      18,
+      -7
+     ],
+     [
+      3,
+      3,
+      -7,
+      18
+     ]
+    ],
+    [
+     [
+      10,
+      3,
+      2,
+      4
+     ],
+     [
+      3,
+      14,
+      1,
+      -3
+     ],
+     [
+      2,
+      1,
+      18,
+      -8
+     ],
+     [
+      4,
+      -3,
+      -8,
+      22
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    4975,
+    4976
+   ]
+  },
+  {
+   "ids": [
+    5165,
+    5166
+   ],
+   "primitive_det": 32805,
+   "even_scale": 2,
+   "window": 4096,
+   "nodes": [
+    1,
+    3,
+    3,
+    5
+   ],
+   "candidates": 5,
+   "survivors": 5,
+   "fibre": 2,
+   "member_class": [
+    1,
+    0
+   ],
+   "both_members": true,
+   "classes_even_scale": [
+    [
+     [
+      18,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      26,
+      -2,
+      -4
+     ],
+     [
+      0,
+      -2,
+      32,
+      -8
+     ],
+     [
+      0,
+      -4,
+      -8,
+      38
+     ]
+    ],
+    [
+     [
+      18,
+      6,
+      6,
+      6
+     ],
+     [
+      6,
+      26,
+      -4,
+      8
+     ],
+     [
+      6,
+      -4,
+      38,
+      14
+     ],
+     [
+      6,
+      8,
+      14,
+      44
+     ]
+    ]
+   ],
+   "first_gaps": [],
+   "input_member_ids": [
+    5165,
+    5166
+   ]
+  }
+ ]
+}

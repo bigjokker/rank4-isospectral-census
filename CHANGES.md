@@ -18,6 +18,8 @@
 - **Reference table.** `evidence/CENSUS_STURM.json` has the same coefficient rows as before; only its recorded input hash
   changed, because `data/census75.json` gained fields.
 
+The final referee pass binds seven original change-of-basis records and eleven long-window ledger extracts. The two source input orders at R19 and R55 are identified by register ID. The reader recomputes the seven historical leaf partitions and checks the earliest unequal coefficient on rejected live leaves. The methods guide gives the rank-four basis-extension proof.
+
 ## Intake of R178 (preserved)
 
 `README_INTAKE_R178.md` and the R178 verdict columns record the audit as it stood on 10 December 2026: 58 inherited rows

@@ -37,6 +37,7 @@ if str(HERE) not in sys.path:
 
 import reader
 import verify_fibres
+import verify_history
 import verify_quaternion
 import verify_theta
 
@@ -71,6 +72,8 @@ def main() -> int:
         ok_r1, rep_r1 = reader.verify_dataset(base, control=None, accept_member_basis_change=args.allow_basis_change)
         if not ok_r1:
             raise ValueError(f"Claim R1 failed with {len(rep_r1['errors'])} errors: {rep_r1['errors'][:3]}")
+
+        history = verify_history.verify_history(base, allow_basis_change=args.allow_basis_change)
 
         # Claim T1
         t_t1 = time.perf_counter()
@@ -110,6 +113,7 @@ def main() -> int:
         "pass": True,
         "total_elapsed_seconds": total_s,
         "claim_R1_register_and_audit": rep_r1,
+        "historical_scalar_census": history,
         "claim_T1_sturm_theta": rep_t1,
         "claims_Q1_Q4_quaternion_and_children": rep_q,
         "claim_F1_exact_fibres_75": rep_f,

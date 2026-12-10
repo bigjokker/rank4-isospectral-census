@@ -1,0 +1,1183 @@
+{
+  "schema_version": "r178-audit58-v1",
+  "author": "bigjokker",
+  "total_rows": 58,
+  "counts_by_proof_type": {
+    "FAMILY": 43,
+    "PAIR-PROOF": 9,
+    "DERIVED": 6
+  },
+  "counts_by_verdict_code": {
+    "VERIFIED": 51,
+    "VERIFIED_WITH_NOTE": 3,
+    "PARTIAL": 4
+  },
+  "counts_by_transfer_bucket": {
+    "isometric_transfer": 13,
+    "scaled_source + isometric_transfer": 37,
+    "direct_identity": 2,
+    "index_2_odd_extension": 6
+  },
+  "rows": [
+    {
+      "key": "R0",
+      "register_ids": [
+        0,
+        1
+      ],
+      "det_primitive": 961,
+      "parity": "odd",
+      "level_even_form": 124,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[11, -1], content=1); RANK4-CS90-PROOF.md",
+      "scope": "All-degree CS90/sqrt10 pencil placement (Astra-reviewed RANK4-CS90-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 CS90-pencil map st=[11, -1] (scale 1, swap_native=False) composed directly to native ids 0,1; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[11, -1] (scale 1) composed directly to native ids 0, 1; non-isometry verified."
+    },
+    {
+      "key": "R1",
+      "register_ids": [
+        2,
+        3
+      ],
+      "det_primitive": 1729,
+      "parity": "even",
+      "level_even_form": 1729,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=1); CS Theorem 1 weights (1, 7, 13, 19) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (direct_identity) composed with PRINTED_FRAMES lift to native ids 2,3 with exact weights ['1/12', '7/12', '19/12', '13/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 19) (scale 1/12) and composed unimodular transfer to native ids 2, 3 verified; non-isometry verified."
+    },
+    {
+      "key": "R2",
+      "register_ids": [
+        4,
+        5
+      ],
+      "det_primitive": 2809,
+      "parity": "odd",
+      "level_even_form": 212,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90p",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/15",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[25, -6], content=15); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> unique shadow (r=1) of CS90([14, -1])",
+      "scope": "All-degree CS90p placement AND R158 unique-shadow (r=1, elementary D_2) odd extension of Astra-reviewed even CS90([14, -1]); non-isometric pair",
+      "independently_checked": "R148 CS90p map st=[25, -6] (scale 1/15) composed to native ids 4,5; ALSO verified directly as unique shadow (r=1, elementary D_2) odd extension of even CS90([14, -1]), giving independent reduction to Astra-reviewed RANK4-CS90-PROOF.md + R169 shadow theorem; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[25, -6] replayed AND independently proved as R158 unique-shadow (r=1) odd extension of Astra-reviewed CS90([14, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified."
+    },
+    {
+      "key": "R3",
+      "register_ids": [
+        6,
+        7
+      ],
+      "det_primitive": 2821,
+      "parity": "odd",
+      "level_even_form": 11284,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=3); CS Theorem 1 weights (1, 7, 13, 31) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (isometric_transfer) composed with PRINTED_FRAMES lift to native ids 6,7 with exact weights ['1/12', '7/12', '31/12', '13/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 31) (scale 1/12) and composed unimodular transfer to native ids 6, 7 verified; non-isometry verified."
+    },
+    {
+      "key": "R4",
+      "register_ids": [
+        8,
+        9
+      ],
+      "det_primitive": 3325,
+      "parity": "odd",
+      "level_even_form": 13300,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=4); CS Theorem 1 weights (1, 7, 19, 25) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (isometric_transfer) composed with PRINTED_FRAMES lift to native ids 8,9 with exact weights ['1/12', '7/12', '25/12', '19/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 25) (scale 1/12) and composed unimodular transfer to native ids 8, 9 verified; non-isometry verified."
+    },
+    {
+      "key": "R5",
+      "register_ids": [
+        10,
+        11
+      ],
+      "det_primitive": 3481,
+      "parity": "odd",
+      "level_even_form": 236,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "P4 pair at 59: Brandt norm products in the algebra ramified at 2,inf; short proof at 59 (R125) with deck permutation, no cutoff. Also an odd index-two extension of R31 with three choices per side (only the sum is inherited): R31 is NOT an independent second source",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/2 (daughter even Gram det 236^2 = 16*59^2 -> native odd Gram det 59^2)",
+      "witness_or_source": "bot_work/round124/astra/brandt/FAMILY.json + PRODUCT_GRAMS.json.gz + LIFT.json + REVIEW.md; round125/astra/brandt/graph_scope.py; fable522/r124/NOTE_FOR_ASTRA.md; fable/r123/data/P4_CERTIFICATE.json",
+      "scope": "All-degree Brandt daughter-order spectral proof at p=59 (n=15, T=B(3)+2B(5), order-3 deck D, 10 moments) + R125 short graph-scope identity",
+      "independently_checked": "Reconstructed T from all 120 daughter Grams; verified D^3=I, DT=TD, exact charpoly f=f0*g^2 (deg 5+5), 10 equal moments on (0,4),(3,10), graph_scope identity, scaled-source 1/2 + unimodular map to ids 10,11; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (all-degree Brandt daughter spectral + R125 graph-scope proof replayed; cross-team genus/note corroborated; scaled source 1/2 + unimodular map verified)"
+    },
+    {
+      "key": "R6",
+      "register_ids": [
+        12,
+        13
+      ],
+      "det_primitive": 3721,
+      "parity": "even",
+      "level_even_form": 61,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/396",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[88, -13], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[88, -13] (scale 1/396, swap_native=False) composed directly to native ids 12,13; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[88, -13] (scale 1/396) composed directly to native ids 12, 13; non-isometry verified."
+    },
+    {
+      "key": "R7",
+      "register_ids": [
+        14,
+        15
+      ],
+      "det_primitive": 3844,
+      "parity": "even",
+      "level_even_form": 62,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90p",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/15",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[20, -3], content=15); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> CS90([11, -1])",
+      "scope": "All-degree CS90p placement AND exact unique even sublattice of Astra-reviewed odd CS90([11, -1]); non-isometric pair",
+      "independently_checked": "R148 CS90p map st=[20, -3] (scale 1/15) composed to native ids 14,15; ALSO verified directly as unique even sublattice of odd CS90([11, -1]) (det 961), giving independent reduction to Astra-reviewed RANK4-CS90-PROOF.md; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[20, -3] replayed AND independently proved as exact unique even sublattice of Astra-reviewed odd CS90([11, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified."
+    },
+    {
+      "key": "R8",
+      "register_ids": [
+        16,
+        17
+      ],
+      "det_primitive": 3913,
+      "parity": "even",
+      "level_even_form": 3913,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=8); CS Theorem 1 weights (1, 7, 13, 43) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (isometric_transfer) composed with PRINTED_FRAMES lift to native ids 16,17 with exact weights ['1/12', '7/12', '43/12', '13/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 43) (scale 1/12) and composed unimodular transfer to native ids 16, 17 verified; non-isometry verified."
+    },
+    {
+      "key": "R9",
+      "register_ids": [
+        18,
+        19
+      ],
+      "det_primitive": 4480,
+      "parity": "odd",
+      "level_even_form": 4480,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/6",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=9); CS Theorem 1 weights (1, 4, 7, 10) (scale 1/6)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (direct_identity) composed with PRINTED_FRAMES lift to native ids 18,19 with exact weights ['1/6', '2/3', '5/3', '7/6']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 4, 7, 10) (scale 1/6) and composed unimodular transfer to native ids 18, 19 verified; non-isometry verified."
+    },
+    {
+      "key": "R10",
+      "register_ids": [
+        20,
+        21
+      ],
+      "det_primitive": 4921,
+      "parity": "even",
+      "level_even_form": 4921,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=10); CS Theorem 1 weights (1, 7, 19, 37) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (isometric_transfer) composed with PRINTED_FRAMES lift to native ids 20,21 with exact weights ['1/12', '7/12', '37/12', '19/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 37) (scale 1/12) and composed unimodular transfer to native ids 20, 21 verified; non-isometry verified."
+    },
+    {
+      "key": "R11",
+      "register_ids": [
+        22,
+        23
+      ],
+      "det_primitive": 5329,
+      "parity": "even",
+      "level_even_form": 73,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/4",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 17], content=4); RANK4-PENCIL-105-PROOF.md; bot_work/round178/astra/R11_JOIN.json + CHARACTER105.json (R178 level-4 proof)",
+      "scope": "All-degree 105-pencil placement (Astra-reviewed RANK4-PENCIL-105-PROOF.md) + R178 direct level-4 105-pencil join (scale 1); non-isometric pair",
+      "independently_checked": "R148 105-pencil map st=[3, 17] (scale 1/4) composed to native ids 22,23 AND R178 R11_JOIN.json + CHARACTER105.json direct scale-1 unimodular maps to native ids 22,23 verified; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement replayed AND R178 level-4 join (R11_JOIN.json + CHARACTER105.json) replayed at scale 1 directly to native ids 22, 23; non-isometry verified."
+    },
+    {
+      "key": "R12",
+      "register_ids": [
+        24,
+        25
+      ],
+      "det_primitive": 5425,
+      "parity": "even",
+      "level_even_form": 5425,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=12); CS Theorem 1 weights (1, 7, 25, 31) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (isometric_transfer) composed with PRINTED_FRAMES lift to native ids 24,25 with exact weights ['1/12', '7/12', '31/12', '25/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 25, 31) (scale 1/12) and composed unimodular transfer to native ids 24, 25 verified; non-isometry verified."
+    },
+    {
+      "key": "R13",
+      "register_ids": [
+        26,
+        27
+      ],
+      "det_primitive": 5776,
+      "parity": "even",
+      "level_even_form": 76,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "(19,4) non-Klein pair: third-edge involution Omega (Fable523 R81) and the level-4 Psi relation (R83). Theorem G does NOT apply (R126 tie d=76: rel3 false, onerel false)",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "fable523/r83/psi_mechanism/CERT_19_r2.json + verify_psi_cert.py (also fable523/r81/nonklein19/verify_19_4.py)",
+      "scope": "All-degree literal quaternion switching certificate in B_19=(-1,-19) (level-4 Psi relation, Omega-pair); R81/R83 prose notes unread (not needed for literal equality)",
+      "independently_checked": "Replayed V1 (3 residue identities), V2 (7 unimodular isometries), V4 (21 lattice scales/dets), V5 (theta equal through Sturm bound n=20), scale-1 unimodular transfer to ids 26,27; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (self-contained literal quaternion switching certificate CERT_19_r2.json V1-V5 replayed in exact stdlib arithmetic; scale 1 + unimodular transfer to native ids 26, 27; note R81/R83 prose hand notes remain unread, not needed for literal certificate equality)"
+    },
+    {
+      "key": "R14",
+      "register_ids": [
+        28,
+        29
+      ],
+      "det_primitive": 6241,
+      "parity": "even",
+      "level_even_form": 79,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/396",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[154, 29], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[154, 29] (scale 1/396, swap_native=False) composed directly to native ids 28,29; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[154, 29] (scale 1/396) composed directly to native ids 28, 29; non-isometry verified."
+    },
+    {
+      "key": "R15",
+      "register_ids": [
+        30,
+        31
+      ],
+      "det_primitive": 6561,
+      "parity": "odd",
+      "level_even_form": 324,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[21, -2], content=1); RANK4-CS90-PROOF.md",
+      "scope": "All-degree CS90/sqrt10 pencil placement (Astra-reviewed RANK4-CS90-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 CS90-pencil map st=[21, -2] (scale 1, swap_native=False) composed directly to native ids 30,31; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[21, -2] (scale 1) composed directly to native ids 30, 31; non-isometry verified."
+    },
+    {
+      "key": "R16",
+      "register_ids": [
+        32,
+        33
+      ],
+      "det_primitive": 6889,
+      "parity": "odd",
+      "level_even_form": 332,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90p",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/15",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[35, -9], content=15); claude/HULLS-VS-PRINTED-20261024.md + claude/hulls/principal-cs90-pencil.json + claude/MOVES-METHOD-CRITERION.md (Theorems A, B)",
+      "scope": "All-degree principal CS90p pencil placement via common hull O_E (MOVES-METHOD-CRITERION Theorems A & B); non-isometric pair",
+      "independently_checked": "R148 CS90p map st=[35, -9] (scale 1/15) composed directly to native ids 32,33; PENCIL_EXCHANGE.json global matrix identity replayed; exact non-isometry verified (note even sublattice CS90([16, -1]) has r=3 marks, so row depends on HULLS-VS-PRINTED-20261024.md)",
+      "verdict_code": "VERIFIED_WITH_NOTE",
+      "review_verdict": "VERIFIED-WITH-NOTE: R148 CS90p transport st=[35, -9] (scale 1/15) and PENCIL_EXCHANGE.json replayed; relies on Astra-accepted Theorems A & B of MOVES-METHOD-CRITERION.md applied to hull O_E in claude/HULLS-VS-PRINTED-20261024.md, which still bears header 'Unreviewed' (even sublattice CS90([16, -1]) has r=3 odd marks, so unique-shadow bypass does not apply)."
+    },
+    {
+      "key": "R17",
+      "register_ids": [
+        34,
+        35
+      ],
+      "det_primitive": 8281,
+      "parity": "even",
+      "level_even_form": 91,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=17); CS Theorem 1 weights (1, 7, 13, 91) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (direct_identity) composed with PRINTED_FRAMES lift to native ids 34,35 with exact weights ['7/12', '91/12', '13/12', '1/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 91) (scale 1/12) and composed unimodular transfer to native ids 34, 35 verified; non-isometry verified."
+    },
+    {
+      "key": "R18",
+      "register_ids": [
+        36,
+        37
+      ],
+      "det_primitive": 9409,
+      "parity": "even",
+      "level_even_form": 97,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/4",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 1], content=4); RANK4-PENCIL-105-PROOF.md",
+      "scope": "All-degree 105-pencil placement (Astra-reviewed RANK4-PENCIL-105-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 105-pencil map st=[3, 1] (scale 1/4, swap_native=True) composed directly to native ids 36,37; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 1] (scale 1/4) composed directly to native ids 36, 37; non-isometry verified."
+    },
+    {
+      "key": "R19",
+      "register_ids": [
+        38,
+        39
+      ],
+      "det_primitive": 9477,
+      "parity": "even",
+      "level_even_form": 351,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "13",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/13",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (13 st=[6, 1], content=13); fable522/r113/phase_two/CHUNK3.md + bot_work/round114/astra/phase/REVIEW.md + GAUSSIAN.json",
+      "scope": "All-degree conductor-13/sqrt(13) quartic-CM pencil placement (four-corner cancellation; cross-team Fable522 proof + Astra R114 review); non-isometric pair",
+      "independently_checked": "R148 13-pencil map st=[6, 1] (scale 1/13) composed directly to native ids 38,39; 81-state F_3^4 four-corner identity replayed; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: cross-team reviewed conductor-13 four-corner proof (81-state F_3^4 check replayed) AND R148 transport st=[6, 1] (scale 1/13) replayed directly to native ids 38, 39; non-isometry verified."
+    },
+    {
+      "key": "R20",
+      "register_ids": [
+        40,
+        41
+      ],
+      "det_primitive": 9801,
+      "parity": "even",
+      "level_even_form": 99,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "level 99 (not squarefree; Theorem G out of scope); isolated (R148); rigid at every placement of index 4..9 (R110); one member on the pencil grid at w=11, mate has no grid representative (R162); excluded by the R156 theorem (type (0,0,2,2)). Realized as connecting-ideal products in Eichler order (11,9) (R154) - a realization, not a mechanism",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "direct_identity (CERT_INPUT gram_id40/41 literal) + isometric_transfer (vertex Grams t40/t41 -> native, scale 1) (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "claude/r168/lead/item3/CERT_INPUT.json + r20_cert.py + REFEREE_R168.md; fable/r168/level99/REFEREE_R168.md; bot_work/round168/astra/R20.md",
+      "scope": "All-degree Hecke/Atkin-Lehner 10-class spectral proof at level 99 ((T2+2)F=0 + R168 dual-referee ACCEPT by L-Claude and L-Fable)",
+      "independently_checked": "Replayed L1-L4 (commutation, rational projectors, common eigenspace lam=37, B2^T=-2) and P1-P5 through N=50 (> Sturm 24); literal CERT_INPUT match + unimodular vertex Grams to ids 40,41; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (R168 dual-referee ACCEPT by L-Claude & L-Fable; r20_cert L1-L4 & P1-P5 replayed in pure stdlib; direct literal + unimodular vertex-Gram match)"
+    },
+    {
+      "key": "R21",
+      "register_ids": [
+        42,
+        43
+      ],
+      "det_primitive": 10609,
+      "parity": "even",
+      "level_even_form": 103,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/4",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 13], content=4); RANK4-PENCIL-105-PROOF.md",
+      "scope": "All-degree 105-pencil placement (Astra-reviewed RANK4-PENCIL-105-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 105-pencil map st=[3, 13] (scale 1/4, swap_native=True) composed directly to native ids 42,43; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 13] (scale 1/4) composed directly to native ids 42, 43; non-isometry verified."
+    },
+    {
+      "key": "R22",
+      "register_ids": [
+        44,
+        45
+      ],
+      "det_primitive": 11236,
+      "parity": "even",
+      "level_even_form": 106,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[14, -1], content=1); RANK4-CS90-PROOF.md",
+      "scope": "All-degree CS90/sqrt10 pencil placement (Astra-reviewed RANK4-CS90-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 CS90-pencil map st=[14, -1] (scale 1, swap_native=True) composed directly to native ids 44,45; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[14, -1] (scale 1) composed directly to native ids 44, 45; non-isometry verified."
+    },
+    {
+      "key": "R23",
+      "register_ids": [
+        46,
+        47
+      ],
+      "det_primitive": 11449,
+      "parity": "odd",
+      "level_even_form": 428,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90p",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/15",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[25, -3], content=15); claude/HULLS-VS-PRINTED-20261024.md + claude/hulls/principal-cs90-pencil.json + claude/MOVES-METHOD-CRITERION.md (Theorems A, B)",
+      "scope": "All-degree principal CS90p pencil placement via common hull O_E (MOVES-METHOD-CRITERION Theorems A & B); non-isometric pair",
+      "independently_checked": "R148 CS90p map st=[25, -3] (scale 1/15) composed directly to native ids 46,47; PENCIL_EXCHANGE.json global matrix identity replayed; exact non-isometry verified (note even sublattice CS90([32, -3]) has r=3 marks, so row depends on HULLS-VS-PRINTED-20261024.md)",
+      "verdict_code": "VERIFIED_WITH_NOTE",
+      "review_verdict": "VERIFIED-WITH-NOTE: R148 CS90p transport st=[25, -3] (scale 1/15) and PENCIL_EXCHANGE.json replayed; relies on Astra-accepted Theorems A & B of MOVES-METHOD-CRITERION.md applied to hull O_E in claude/HULLS-VS-PRINTED-20261024.md, which still bears header 'Unreviewed' (even sublattice CS90([32, -3]) has r=3 odd marks, so unique-shadow bypass does not apply)."
+    },
+    {
+      "key": "R25",
+      "register_ids": [
+        50,
+        51
+      ],
+      "det_primitive": 11881,
+      "parity": "even",
+      "level_even_form": 109,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/396",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[88, 5], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[88, 5] (scale 1/396, swap_native=False) composed directly to native ids 50,51; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[88, 5] (scale 1/396) composed directly to native ids 50, 51; non-isometry verified."
+    },
+    {
+      "key": "R26",
+      "register_ids": [
+        52,
+        53
+      ],
+      "det_primitive": 12321,
+      "parity": "even",
+      "level_even_form": 333,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "Fable522 smaller hyperplane pair at index three; all-degree good-correspondence proof tr(A_n[T,K]) = 0 (R112). Dual DUAL.R26 = 333 R26^# (R157) outside window",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round112/astra/theory_audit/NATIVE_BRANDT.json + BRANDT.json + README.md; fable522/r110/six_theory/S18_NEW_PAIRS.json; opus/r92/brandt/audit_odd_a1/cases/odd_37_3.json.gz",
+      "scope": "All-degree three-lineage proof: 81-residue hyperplane identity on M/3M + Eichler (37,3) Brandt B_4 commutator H=[A_4,K]",
+      "independently_checked": "Replayed 81-residue identity (factors {-1,2,-4}), H=[T,K], bound all 8 isotropic hyperplanes unimodularly into Opus odd_37_3, reconstructed B_4 by ellipsoid counts, proved 8-class target in [B_4,B_n] span, scale-1 unimodular map to ids 52,53; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (three-lineage all-degree proof replayed in pure stdlib: 81-residue identity on S18 M/3M + all 8 isotropic hyperplanes unimodularly bound to Opus odd_37_3 + exact B_4 commutator span + R112 H=[T,K] + scale-1 unimodular transfer to native ids 52, 53)"
+    },
+    {
+      "key": "R27",
+      "register_ids": [
+        54,
+        55
+      ],
+      "det_primitive": 12544,
+      "parity": "even",
+      "level_even_form": 112,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105+CS_printed",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (105) / scaled_source + isometric_transfer (CS); reg->arch: direct_identity",
+      "exact_scale_model_to_native": "105:1; CS:1/6",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[1, 6], content=1) + PRINTED_FRAMES.json (CS weights (1, 4, 7, 28)); RANK4-PENCIL-105-PROOF.md",
+      "scope": "All-degree double placement: Astra-reviewed 105 pencil AND Conway-Sloane Theorem 1; non-isometric pair",
+      "independently_checked": "Both placements composed directly to native ids 54,55: 105 pencil st=[1, 6] (scale 1) and CS weights (1, 4, 7, 28) (scale 1/6); CS Thm 1 checked; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: double-proved (Astra-reviewed 105 pencil st=[1, 6] AND CS Theorem 1 weights (1, 4, 7, 28)) replayed directly to native ids 54, 55; non-isometry verified."
+    },
+    {
+      "key": "R29",
+      "register_ids": [
+        58,
+        59
+      ],
+      "det_primitive": 13225,
+      "parity": "even",
+      "level_even_form": 115,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/4",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 5], content=4); RANK4-PENCIL-105-PROOF.md",
+      "scope": "All-degree 105-pencil placement (Astra-reviewed RANK4-PENCIL-105-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 105-pencil map st=[3, 5] (scale 1/4, swap_native=False) composed directly to native ids 58,59; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 5] (scale 1/4) composed directly to native ids 58, 59; non-isometry verified."
+    },
+    {
+      "key": "R30",
+      "register_ids": [
+        60,
+        61
+      ],
+      "det_primitive": 13689,
+      "parity": "odd",
+      "level_even_form": 468,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90p",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/5",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[15, -4], content=5); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> unique shadow (r=1) of CS90([18, -1])",
+      "scope": "All-degree CS90p placement AND R158 unique-shadow (r=1, elementary D_2) odd extension of Astra-reviewed even CS90([18, -1]); non-isometric pair",
+      "independently_checked": "R148 CS90p map st=[15, -4] (scale 1/5) composed to native ids 60,61; ALSO verified directly as unique shadow (r=1, elementary D_2) odd extension of even CS90([18, -1]), giving independent reduction to Astra-reviewed RANK4-CS90-PROOF.md + R169 shadow theorem; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[15, -4] replayed AND independently proved as R158 unique-shadow (r=1) odd extension of Astra-reviewed CS90([18, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified."
+    },
+    {
+      "key": "R31",
+      "register_ids": [
+        62,
+        63
+      ],
+      "det_primitive": 13924,
+      "parity": "even",
+      "level_even_form": 118,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/198",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[55, -7], content=198); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[55, -7] (scale 1/198, swap_native=False) composed directly to native ids 62,63; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[55, -7] (scale 1/198) composed directly to native ids 62, 63; non-isometry verified."
+    },
+    {
+      "key": "R32",
+      "register_ids": [
+        64,
+        65
+      ],
+      "det_primitive": 16129,
+      "parity": "even",
+      "level_even_form": 127,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/396",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[110, 13], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[110, 13] (scale 1/396, swap_native=True) composed directly to native ids 64,65; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[110, 13] (scale 1/396) composed directly to native ids 64, 65; non-isometry verified."
+    },
+    {
+      "key": "R33",
+      "register_ids": [
+        66,
+        67
+      ],
+      "det_primitive": 16641,
+      "parity": "even",
+      "level_even_form": 387,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "as R26 (second smaller hyperplane pair, R112 commutator proof); dual DUAL.R33 = 387 R33^#",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round112/astra/theory_audit/NATIVE_BRANDT.json + BRANDT.json + README.md; fable522/r110/six_theory/S18_NEW_PAIRS.json; opus/r92/brandt/audit_odd_a1/cases/odd_43_3.json.gz",
+      "scope": "All-degree three-lineage proof: 81-residue hyperplane identity on M/3M + Eichler (43,3) Brandt B_7 commutator H=[-A_7,K]",
+      "independently_checked": "Replayed 81-residue identity (factors {-1,2,-4}), H=[T,K], bound all 8 isotropic hyperplanes unimodularly into Opus odd_43_3, reconstructed B_7 by ellipsoid counts, proved 8-class target in [B_7,B_n] span, scale-1 unimodular map to ids 66,67; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (three-lineage all-degree proof replayed in pure stdlib: 81-residue identity on S18 M/3M + all 8 isotropic hyperplanes unimodularly bound to Opus odd_43_3 + exact B_7 commutator span + R112 H=[T,K] + scale-1 unimodular transfer to native ids 66, 67)"
+    },
+    {
+      "key": "R34",
+      "register_ids": [
+        68,
+        69
+      ],
+      "det_primitive": 17161,
+      "parity": "odd",
+      "level_even_form": 524,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "Brandt long cycle at 131 (order five): T3 plus the deck rotation, equality of finitely many matrix-power entries proves every n (R125). Odd extension of R89 (three choices; not inherited)",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/2 (daughter even Gram det 524^2 = 16*131^2 -> native odd Gram det 131^2)",
+      "witness_or_source": "bot_work/round125/astra/brandt/CERT131.json + cert131.py + REVIEW.md; fable/r124/data/genus_131.json",
+      "scope": "All-degree Brandt daughter-order spectral proof at p=131 (n=33, T3 + order-3 deck D, 22 moments); targets corroborated by Fable R124 genus_131.json",
+      "independently_checked": "Reconstructed T3 from all 561 daughter Grams; verified D^3=I, DT3=T3D, exact charpoly f=f0*g^2 (deg 11+11), 22 equal moments on (0,24),(0,23), scaled-source 1/2 + unimodular map to ids 68,69; non-isometry",
+      "verdict_code": "VERIFIED_WITH_NOTE",
+      "review_verdict": "VERIFIED-WITH-NOTE (CERT131.json all-degree T3+deck spectral proof & 561-Gram reconstruction replayed in exact stdlib; scaled source 1/2 + unimodular map to native ids 68, 69 verified; genus targets independently from Fable R124 genus_131.json; note daughter ideal-basis generation itself is single-lineage Astra Sage cert131.py using R124-reviewed mechanism)"
+    },
+    {
+      "key": "R35",
+      "register_ids": [
+        70,
+        71
+      ],
+      "det_primitive": 17405,
+      "parity": "even",
+      "level_even_form": 295,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "cyclotomic 11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "direct_identity (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (cyclotomic 11 st=[1, 0], content=1); bot_work/round114/astra/ELEVEN.md + eleven_review/REVIEW.md + NATIVE.json",
+      "scope": "All-degree cyclotomic index-11 Q(zeta_5) pencil placement (rectangle cancellation, 14,641-state F_11^4 identity; Astra R114 independent check); non-isometric pair",
+      "independently_checked": "R148 cyclotomic-11 map st=[1, 0] (scale 1) composed directly to native ids 70,71; full 14,641-state F_11^4 residue identity (200 +1, 200 -1) replayed; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: cyclotomic-11 14,641-state F_11^4 residue proof AND R148 transport st=[1, 0] (scale 1) replayed directly to native ids 70, 71; non-isometry verified."
+    },
+    {
+      "key": "R36",
+      "register_ids": [
+        72,
+        73
+      ],
+      "det_primitive": 17689,
+      "parity": "even",
+      "level_even_form": 133,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=36); CS Theorem 1 weights (1, 7, 19, 133) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (direct_identity) composed with PRINTED_FRAMES lift to native ids 72,73 with exact weights ['7/12', '133/12', '19/12', '1/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 133) (scale 1/12) and composed unimodular transfer to native ids 72, 73 verified; non-isometry verified."
+    },
+    {
+      "key": "R37",
+      "register_ids": [
+        74,
+        75
+      ],
+      "det_primitive": 18225,
+      "parity": "even",
+      "level_even_form": 135,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed+tensor_triple",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "CS:1/4; tensor:1",
+      "witness_or_source": "bot_work/round148/astra/TENSOR_MAPS.json + TENSOR225.json (M=[[2, 1], [1, 3]], members=[0, 1]) & PRINTED_FRAMES.json (CS weights (1, 3, 5, 15)); results/rank4-tensor-proof-package/TENSOR_TRIPLE_PROOF_PACKAGE.md",
+      "scope": "All-degree double placement: Eisenstein tensor-triple family AND Conway-Sloane Theorem 1; non-isometric pair",
+      "independently_checked": "Both placements replayed to native ids 74,75: tensor triple (M=[[2, 1], [1, 3]], content 1) and CS weights (1, 3, 5, 15) (scale 1/4); TENSOR225.json & CS Thm 1 checked; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: double-proved (both tensor-triple M=[[2, 1], [1, 3]] content 1 AND CS Theorem 1 weights (1, 3, 5, 15) scale 1/4) replayed to native ids 74, 75; non-isometry verified."
+    },
+    {
+      "key": "R40",
+      "register_ids": [
+        80,
+        81
+      ],
+      "det_primitive": 22801,
+      "parity": "even",
+      "level_even_form": 151,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/396",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[154, -25], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[154, -25] (scale 1/396, swap_native=True) composed directly to native ids 80,81; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[154, -25] (scale 1/396) composed directly to native ids 80, 81; non-isometry verified."
+    },
+    {
+      "key": "R41",
+      "register_ids": [
+        82,
+        83
+      ],
+      "det_primitive": 23716,
+      "parity": "even",
+      "level_even_form": 154,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "154^2 sporadic pair: Brandt good-operator forcing with the full normalizer in the Eichler order (7,22) (R154, retrospective); quaternion connecting ideals. Not the historical det-23716 example",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round154/astra/ARCHIVE_OPERATORS.json + NATIVE_7_22.json + ARITHMETIC.md; claude/brandt/data-7-22.json; bot_work/round158/astra/TWO_LINKS.json (separation from historical 23,716)",
+      "scope": "Eichler (7,22) level-154 Brandt B_3 commutant forcing on data-7-22.json + Sage BrandtModule(7,22) binding; missing R169-style standalone IDEAL_R41.json certificate",
+      "independently_checked": "Replayed B_3 commutant forcing (slot 5=slot 25) on data-7-22.json, NATIVE_7_22.json unimodular binding (flip=1, scale 1) to ids 82,83, Sturm-bound theta equality through q^48, separation from historical det-23,716 parent & isometric derived pair; non-isometry",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (B_3 commutant forcing on data-7-22.json, NATIVE_7_22.json unimodular binding to ids 82, 83, and weight-2 Sturm-bound theta equality through q^48 all replayed in pure stdlib; missing standalone ideal-basis/normalizer certificate joining data-7-22.json directly to native Grams, unlike the six R169 Brandt pairs)"
+    },
+    {
+      "key": "R42",
+      "register_ids": [
+        84,
+        85
+      ],
+      "det_primitive": 24649,
+      "parity": "even",
+      "level_even_form": 157,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/4",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[5, 31], content=4); RANK4-PENCIL-105-PROOF.md",
+      "scope": "All-degree 105-pencil placement (Astra-reviewed RANK4-PENCIL-105-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 105-pencil map st=[5, 31] (scale 1/4, swap_native=False) composed directly to native ids 84,85; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[5, 31] (scale 1/4) composed directly to native ids 84, 85; non-isometry verified."
+    },
+    {
+      "key": "R44",
+      "register_ids": [
+        88,
+        89
+      ],
+      "det_primitive": 24964,
+      "parity": "even",
+      "level_even_form": 158,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90p",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/15",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[40, -9], content=15); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> CS90([13, -1])",
+      "scope": "All-degree CS90p placement AND exact unique even sublattice of Astra-reviewed odd CS90([13, -1]); non-isometric pair",
+      "independently_checked": "R148 CS90p map st=[40, -9] (scale 1/15) composed to native ids 88,89; ALSO verified directly as unique even sublattice of odd CS90([13, -1]) (det 6241), giving independent reduction to Astra-reviewed RANK4-CS90-PROOF.md; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[40, -9] replayed AND independently proved as exact unique even sublattice of Astra-reviewed odd CS90([13, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified."
+    },
+    {
+      "key": "R45",
+      "register_ids": [
+        90,
+        91
+      ],
+      "det_primitive": 25137,
+      "parity": "even",
+      "level_even_form": 1197,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "{3,19}",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/14",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json ({3,19} st=[1, 1], content=14); bot_work/round134/astra/lead/PROOFS.md + minimum_reader.py",
+      "scope": "All-degree {3,19} split-gluing relative-index-3 pencil placement (two binary isometries + mod-7 hexagonal orbit); non-isometric pair",
+      "independently_checked": "R148 {3,19} map st=[1, 1] (scale 1/14) composed directly to native ids 90,91; exact binary isometries M1, M2 and mod-7 6-orbit replayed; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: {3,19} exact binary-isometry & mod-7 orbit proof AND R148 transport st=[1, 1] (scale 1/14) replayed directly to native ids 90, 91; non-isometry verified."
+    },
+    {
+      "key": "R46",
+      "register_ids": [
+        92,
+        93
+      ],
+      "det_primitive": 25600,
+      "parity": "even",
+      "level_even_form": 160,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "105",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[1, 0], content=1); RANK4-PENCIL-105-PROOF.md",
+      "scope": "All-degree 105-pencil placement (Astra-reviewed RANK4-PENCIL-105-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 105-pencil map st=[1, 0] (scale 1, swap_native=False) composed directly to native ids 92,93; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[1, 0] (scale 1) composed directly to native ids 92, 93; non-isometry verified."
+    },
+    {
+      "key": "R47",
+      "register_ids": [
+        94,
+        95
+      ],
+      "det_primitive": 26244,
+      "parity": "even",
+      "level_even_form": 162,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11+CS90p",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (2-11) / scaled_source + isometric_transfer (CS90p); reg->arch: direct_identity",
+      "exact_scale_model_to_native": "2-11:1/22; CS90p:1/5",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[11, 2], CS90p st=[10, -1]); RANK4-PENCIL-2-11-PROOF.md; PENCIL_EXCHANGE.json (even sublattice of CS90 [21, -2])",
+      "scope": "All-degree crossing: Astra-reviewed (2,11) pencil AND principal CS90p (also unique even sublattice of reviewed CS90); non-isometric pair",
+      "independently_checked": "Both R148 pencil maps composed to native ids 94,95; also verified as exact unique even sublattice of odd CS90([21, -2]); exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: double-proved crossing (Astra-reviewed (2,11) pencil st=[11, 2] AND exact unique even sublattice of reviewed CS90 [21, -2]); exact unimodular maps to native ids 94, 95 and non-isometry verified."
+    },
+    {
+      "key": "R48",
+      "register_ids": [
+        96,
+        97
+      ],
+      "det_primitive": 27556,
+      "parity": "even",
+      "level_even_form": 166,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS90",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[16, -1], content=1); RANK4-CS90-PROOF.md",
+      "scope": "All-degree CS90/sqrt10 pencil placement (Astra-reviewed RANK4-CS90-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 CS90-pencil map st=[16, -1] (scale 1, swap_native=True) composed directly to native ids 96,97; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[16, -1] (scale 1) composed directly to native ids 96, 97; non-isometry verified."
+    },
+    {
+      "key": "R49",
+      "register_ids": [
+        98,
+        99
+      ],
+      "det_primitive": 27556,
+      "parity": "even",
+      "level_even_form": 166,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "G(83,1) pair: mixed t_3 / S transfer special to 83 (Proposition E83, hand proof R88). Theorem G does not apply",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "fable523/r88/marked_neighbors/NEIGHBOR_NOTES.txt (Prop E83) + OUT_PAIRDIAG_83.json + fpc2/OUT_FPC_83.json; bot_work/round88/relay/Opus_R88_NOTE_13.md",
+      "scope": "Proposition E83 mixed transfer at p=83 (level 166) on single-lineage R88 tree tables (hd_core.py); missing standalone quaternion ideal-basis certificate",
+      "independently_checked": "Replayed E83 operator rows (1),(2),(3) verbatim on OUT_PAIRDIAG_83.json, bound OUT_FPC_83.json Hessians unimodularly (scale 1) to ids 98,99, Sturm-bound theta equality through q^42; non-isometry",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (Proposition E83 rows (1)-(3) replayed verbatim on OUT_PAIRDIAG_83.json, OUT_FPC_83.json Hessians unimodularly bound to native ids 98, 99, and weight-2 Sturm-bound theta equality through q^42 verified; missing independent/standalone quaternion ideal-basis certificate deriving the p=83 tree/translate table directly)"
+    },
+    {
+      "key": "R50",
+      "register_ids": [
+        100,
+        101
+      ],
+      "det_primitive": 29584,
+      "parity": "even",
+      "level_even_form": 172,
+      "proof_type": "PAIR-PROOF",
+      "family_or_mechanism": "level-4 Psi relation with Frobenius interchange at 43, all coefficients (Fable523 R83). Theorem G does not apply",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "fable523/r83/psi_mechanism/CERT_43_r2.json + verify_psi_cert.py",
+      "scope": "All-degree literal quaternion switching certificate in B_43 (level-4 Psi relation, Omega-pair); R83 prose notes unread (not needed for literal equality)",
+      "independently_checked": "Replayed V1 (residue identities), V2 (unimodular isometries), V3 (literal unit equalities), V4 (lattice scales/dets), V5 (theta equal through Sturm bound n=44), scale-1 unimodular transfer to ids 100,101; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (self-contained literal quaternion switching certificate CERT_43_r2.json V1-V5 replayed in exact stdlib arithmetic; scale 1 + unimodular transfer to native ids 100, 101; note R81/R83 prose hand notes remain unread, not needed for literal certificate equality)"
+    },
+    {
+      "key": "R51",
+      "register_ids": [
+        102,
+        103
+      ],
+      "det_primitive": 30625,
+      "parity": "even",
+      "level_even_form": 175,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round148/astra/PRINTED_FRAMES.json (id=51); CS Theorem 1 weights (1, 7, 25, 175) (scale 1/12)",
+      "scope": "All-degree Conway-Sloane Theorem 1 printed specialization; non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; reg->arch (direct_identity) composed with PRINTED_FRAMES lift to native ids 102,103 with exact weights ['7/12', '175/12', '25/12', '1/12']; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 25, 175) (scale 1/12) and composed unimodular transfer to native ids 102, 103 verified; non-isometry verified."
+    },
+    {
+      "key": "R52",
+      "register_ids": [
+        104,
+        105
+      ],
+      "det_primitive": 31684,
+      "parity": "even",
+      "level_even_form": 178,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "2-11",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "scaled_source + isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1/198",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[55, 2], content=198); RANK4-PENCIL-2-11-PROOF.md",
+      "scope": "All-degree (2,11)/sqrt22 pencil placement (Astra-reviewed RANK4-PENCIL-2-11-PROOF.md); non-isometric pair",
+      "independently_checked": "R148 (2,11)-pencil map st=[55, 2] (scale 1/198, swap_native=False) composed directly to native ids 104,105; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[55, 2] (scale 1/198) composed directly to native ids 104, 105; non-isometry verified."
+    },
+    {
+      "key": "R54",
+      "register_ids": [
+        108,
+        109
+      ],
+      "det_primitive": 32805,
+      "parity": "even",
+      "level_even_form": 405,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "61",
+      "register_to_archive": "direct_identity",
+      "transfer_category": "isometric_transfer (reg->arch: direct_identity)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (61 st=[1, 0], content=1); bot_work/round113/astra/field/PROOF.md + verify_norm.py",
+      "scope": "All-degree sqrt(61) quartic-CM pencil placement (finite-shell path cancellation, 6,561 mod-9 residue check); non-isometric pair",
+      "independently_checked": "R148 61-pencil map st=[1, 0] (scale 1) composed directly to native ids 108,109; verify_norm.py full 6,561 mod-9 residue proof replayed; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: sqrt(61) finite-shell proof (verify_norm.py, 6,561 mod-9 states + G,R,sigma identities) AND R148 transport st=[1, 0] (scale 1) replayed directly to native ids 108, 109; non-isometry verified."
+    },
+    {
+      "key": "R55",
+      "register_ids": [
+        110,
+        111
+      ],
+      "det_primitive": 32805,
+      "parity": "even",
+      "level_even_form": 405,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "61",
+      "register_to_archive": "isometric_transfer",
+      "transfer_category": "isometric_transfer (reg->arch: isometric_transfer)",
+      "exact_scale_model_to_native": "1",
+      "witness_or_source": "bot_work/round148/astra/PENCIL_MAPS.json (61 st=[0, 1], content=1); bot_work/round113/astra/field/PROOF.md + verify_norm.py",
+      "scope": "All-degree sqrt(61) quartic-CM pencil placement (finite-shell path cancellation, 6,561 mod-9 residue check); non-isometric pair",
+      "independently_checked": "R148 61-pencil map st=[0, 1] (scale 1) composed directly to native ids 110,111; verify_norm.py full 6,561 mod-9 residue proof replayed; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: sqrt(61) finite-shell proof (verify_norm.py, 6,561 mod-9 states + G,R,sigma identities) AND R148 transport st=[0, 1] (scale 1) replayed directly to native ids 110, 111; non-isometry verified."
+    },
+    {
+      "key": "K7.637",
+      "register_ids": [
+        923,
+        924
+      ],
+      "det_primitive": 31213,
+      "parity": "odd",
+      "level_even_form": 2548,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "scaled_source + isometric_transfer",
+      "exact_scale_model_to_native": "1/12",
+      "witness_or_source": "bot_work/round156/astra/SEVEN_LINE.json + FINAL_LINES.json; CS Theorem 1 weights (7,91,49,1)/12",
+      "scope": "All-degree Conway-Sloane Theorem 1 specialization (R156 line t=9); non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; direct CS B+- weights (7,91,49,1)/12 -> primitive scale 1/12 + unimodular maps to native ids 923, 924; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed from first principles (144-coset profile bijection); exact weights (7,91,49,1)/12 and unimodular transfer to native ids 923, 924 verified; non-isometry verified."
+    },
+    {
+      "key": "D2.R41.14.15",
+      "register_ids": [
+        1301,
+        1302
+      ],
+      "det_primitive": 5929,
+      "parity": "odd",
+      "level_even_form": 308,
+      "proof_type": "DERIVED",
+      "family_or_mechanism": "unique-shadow odd extension of R41",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "index_2_odd_extension + isometric_transfer (det_parent = 4*det_child)",
+      "exact_scale_model_to_native": "index-2 odd overlattice (det_child = det_parent / 4)",
+      "witness_or_source": "bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json; parent R41 (register ids [82, 83])",
+      "scope": "R158 unique-shadow (r=1, elementary D_2) odd extension of parent R41; inherits parent R41's missing standalone ideal-basis certificate",
+      "independently_checked": "Extracted unique even sublattices of ids 1301,1302, verified unimodular maps to native R41 ids [82, 83], verified elementary D_2 and exact r=1 mark per side, reconstructed child Grams; non-isometry",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (inherited from parent R41: exact index-2 even sublattice binding to native R41, elementary D_2, and R158 unique-shadow theorem (r=1 mark per side) all verified in pure stdlib; overall certainty bounded by parent R41's missing standalone quaternion ideal-basis certificate)"
+    },
+    {
+      "key": "ODD.R44.1.1",
+      "register_ids": [
+        1303,
+        1304
+      ],
+      "det_primitive": 6241,
+      "parity": "odd",
+      "level_even_form": 316,
+      "proof_type": "DERIVED",
+      "family_or_mechanism": "unique-shadow odd extension of R44 (+ direct CS90 placement)",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "index_2_odd_extension + direct_CS90_placement (scale 1, isometric_transfer)",
+      "exact_scale_model_to_native": "CS90:1; index-2 odd overlattice of R44",
+      "witness_or_source": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (direct CS90 st=[13, -1], scale 1); parent R44 (register ids [88, 89])",
+      "scope": "All-degree double-proved: direct Astra-reviewed CS90 placement st=[13, -1] AND R158 unique-shadow (r=1) odd extension of R44",
+      "independently_checked": "Verified both direct CS90 unimodular placement (scale 1) to ids 1303,1304 AND unique even sublattice -> native R44 ids [88, 89] + elementary D_2 + r=1 shadow; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[13, -1] with exact scale 1 and unimodular transfer to native ids 1303, 1304; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R44)"
+    },
+    {
+      "key": "D2.R49.13.15",
+      "register_ids": [
+        1305,
+        1306
+      ],
+      "det_primitive": 6889,
+      "parity": "odd",
+      "level_even_form": 332,
+      "proof_type": "DERIVED",
+      "family_or_mechanism": "unique-shadow odd extension of R49",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "index_2_odd_extension + isometric_transfer (det_parent = 4*det_child)",
+      "exact_scale_model_to_native": "index-2 odd overlattice (det_child = det_parent / 4)",
+      "witness_or_source": "bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json; parent R49 (register ids [98, 99])",
+      "scope": "R158 unique-shadow (r=1, elementary D_2) odd extension of parent R49; inherits parent R49's missing standalone ideal-basis certificate",
+      "independently_checked": "Extracted unique even sublattices of ids 1305,1306, verified unimodular maps to native R49 ids [98, 99], verified elementary D_2 and exact r=1 mark per side, reconstructed child Grams; non-isometry",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (inherited from parent R49: exact index-2 even sublattice binding to native R49, elementary D_2, and R158 unique-shadow theorem (r=1 mark per side) all verified in pure stdlib; overall certainty bounded by parent R49's missing standalone quaternion ideal-basis certificate)"
+    },
+    {
+      "key": "ODD.R93.1.1",
+      "register_ids": [
+        1309,
+        1310
+      ],
+      "det_primitive": 18225,
+      "parity": "odd",
+      "level_even_form": 540,
+      "proof_type": "DERIVED",
+      "family_or_mechanism": "unique-shadow odd extension of R93 (+ direct CS90 placement)",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "index_2_odd_extension + direct_CS90_placement (scale 1, isometric_transfer)",
+      "exact_scale_model_to_native": "CS90:1; index-2 odd overlattice of R93",
+      "witness_or_source": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (direct CS90 st=[15, -1], scale 1); parent R93 (register ids [186, 187])",
+      "scope": "All-degree double-proved: direct Astra-reviewed CS90 placement st=[15, -1] AND R158 unique-shadow (r=1) odd extension of R93",
+      "independently_checked": "Verified both direct CS90 unimodular placement (scale 1) to ids 1309,1310 AND unique even sublattice -> native R93 ids [186, 187] + elementary D_2 + r=1 shadow; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[15, -1] with exact scale 1 and unimodular transfer to native ids 1309, 1310; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R93)"
+    },
+    {
+      "key": "ODD.R107.1.1",
+      "register_ids": [
+        1311,
+        1312
+      ],
+      "det_primitive": 22801,
+      "parity": "odd",
+      "level_even_form": 604,
+      "proof_type": "DERIVED",
+      "family_or_mechanism": "unique-shadow odd extension of R107 (+ direct CS90 placement)",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "index_2_odd_extension + direct_CS90_placement (scale 1, isometric_transfer)",
+      "exact_scale_model_to_native": "CS90:1; index-2 odd overlattice of R107",
+      "witness_or_source": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (direct CS90 st=[31, -3], scale 1); parent R107 (register ids [214, 215])",
+      "scope": "All-degree double-proved: direct Astra-reviewed CS90 placement st=[31, -3] AND R158 unique-shadow (r=1) odd extension of R107",
+      "independently_checked": "Verified both direct CS90 unimodular placement (scale 1) to ids 1311,1312 AND unique even sublattice -> native R107 ids [214, 215] + elementary D_2 + r=1 shadow; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[31, -3] with exact scale 1 and unimodular transfer to native ids 1311, 1312; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R107)"
+    },
+    {
+      "key": "ODD.R120.1.1",
+      "register_ids": [
+        1315,
+        1316
+      ],
+      "det_primitive": 29929,
+      "parity": "odd",
+      "level_even_form": 692,
+      "proof_type": "DERIVED",
+      "family_or_mechanism": "unique-shadow odd extension of R120 (+ direct CS90p placement)",
+      "register_to_archive": "added_in_R162_after_R148",
+      "transfer_category": "index_2_odd_extension (from CS90 parent R120) + CS90p_placement (scale 1/15, isometric_transfer)",
+      "exact_scale_model_to_native": "index-2 odd overlattice of CS90 R120 (det 119716->29929); CS90p:1/15",
+      "witness_or_source": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (CS90p st=[35, -6]); parent R120 in Astra-reviewed CS90 (R148 PENCIL_MAPS st=[34, -3], register ids [240, 241])",
+      "scope": "All-degree R158 unique-shadow (r=1, elementary D_2) odd extension of Astra-reviewed CS90 parent R120 (out-of-window det 119,716), plus direct CS90p placement",
+      "independently_checked": "Verified parent R120 in reconstructed register & R148 CS90 PENCIL_MAPS, unique even sublattice of ids 1315,1316 -> native R120, elementary D_2 + r=1 shadow, and direct CS90p placement; non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (exact R158 unique-shadow (r=1, elementary D_2) index-2 odd extension from Astra-reviewed CS90 parent R120 (out-of-window det 119716, verified in register & PENCIL_MAPS), plus direct CS90p placement at st=[35, -6] scale 1/15)"
+    },
+    {
+      "key": "CS166.0",
+      "register_ids": [
+        3594,
+        3595
+      ],
+      "det_primitive": 24057,
+      "parity": "even",
+      "level_even_form": 891,
+      "proof_type": "FAMILY",
+      "family_or_mechanism": "CS_printed",
+      "register_to_archive": "added_in_R166_after_R148",
+      "transfer_category": "scaled_source + isometric_transfer",
+      "exact_scale_model_to_native": "1/4",
+      "witness_or_source": "bot_work/round166/astra/LEVEL_INPUTS.json[5] + printed.py + fibres/i0005.json; CS Theorem 1 weights x=[18,54,162,198] (ratio 1:3:9:11)",
+      "scope": "All-degree Conway-Sloane Theorem 1 specialization (R166 level-891 squareclass-33 orbit); non-isometric pair",
+      "independently_checked": "CS Thm 1 144-coset bijection; printed.py B(+-1) diag(18,54,162,198)/72 -> primitive + unimodular maps to native ids 3594, 3595; fibre i0005.json literal match; exact non-isometry",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed from first principles; exact weights x=[18,54,162,198] (scale 1/72 -> primitive) and unimodular transfer to native ids 3594, 3595 verified; non-isometry verified."
+    }
+  ]
+}

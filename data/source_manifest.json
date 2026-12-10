@@ -1,0 +1,320 @@
+{
+  "schema_version": "r178-source-manifest-v1",
+  "author": "bigjokker",
+  "generated_utc": "2026-12-10T19:49:29Z",
+  "grams_sha256": "af9242fbade35ea59f054de2691a37cf771dfe734e6e9213eba72a809a775de1",
+  "register_delta_chain": [
+    {
+      "step": 1,
+      "file": "data/register_deltas/01_r161_base.json",
+      "source_label": "round161/CATALOGUE_JOIN.json",
+      "source_sha256": "d73e5b37ed34a11d0c01a40cad51b39940ee9c663af90dc32c1c9c4b25e534cf",
+      "source_bytes": 1100982,
+      "first_id": 0,
+      "last_id": 3436,
+      "gram_count": 3437,
+      "edge_count": 0
+    },
+    {
+      "step": 2,
+      "file": "data/register_deltas/02_r161_centres.json",
+      "source_label": "round161/CENTRES161.json",
+      "source_sha256": "3036bf8c0927fcfe5b2c1e4a74fe7495195a5a3a7699ae72d6f2f341172eca95",
+      "source_bytes": 11616,
+      "first_id": 3437,
+      "last_id": 3485,
+      "gram_count": 49,
+      "edge_count": 0
+    },
+    {
+      "step": 3,
+      "file": "data/register_deltas/03_r162_final.json",
+      "source_label": "round162/CATALOGUE162_FINAL.json",
+      "source_sha256": "1477b5066ae42ac3c775b63b080d7eb1a0252f7edbe1807449d35f61fc57d6d2",
+      "source_bytes": 77571,
+      "first_id": 3486,
+      "last_id": 3507,
+      "gram_count": 22,
+      "edge_count": 2465
+    },
+    {
+      "step": 4,
+      "file": "data/register_deltas/04_r163.json",
+      "source_label": "round163/CATALOGUE163.json",
+      "source_sha256": "c40fd495b215e082ee8daa4b2d22f5d6b8869dc89b87e769023f34e8b1f5da7a",
+      "source_bytes": 8154,
+      "first_id": 3508,
+      "last_id": 3519,
+      "gram_count": 12,
+      "edge_count": 6
+    },
+    {
+      "step": 5,
+      "file": "data/register_deltas/05_r164.json",
+      "source_label": "round164/CATALOGUE164.json",
+      "source_sha256": "8b5b9c723a90cd47401e5be026560f1d3be3ee53aa7a07c2a3a9837ec4d51e89",
+      "source_bytes": 5183,
+      "first_id": 3520,
+      "last_id": 3525,
+      "gram_count": 6,
+      "edge_count": 3
+    },
+    {
+      "step": 6,
+      "file": "data/register_deltas/06_r165.json",
+      "source_label": "round165/CATALOGUE165.json",
+      "source_sha256": "63e308b0f12b0987dfed5660d1bc1bfc4fe80ffaea0706ec18a2e36b75e8511a",
+      "source_bytes": 18000,
+      "first_id": 3526,
+      "last_id": 3593,
+      "gram_count": 68,
+      "edge_count": 34
+    },
+    {
+      "step": 7,
+      "file": "data/register_deltas/07_r166.json",
+      "source_label": "round166/CATALOGUE166.json",
+      "source_sha256": "fcfc141cc08b6154f6be375fcab5e85bb9ffc15675bd6777da44be65dcd098f2",
+      "source_bytes": 218799,
+      "first_id": 3594,
+      "last_id": 4913,
+      "gram_count": 1320,
+      "edge_count": 660
+    },
+    {
+      "step": 8,
+      "file": "data/register_deltas/08_r168.json",
+      "source_label": "round168/CATALOGUE168.json",
+      "source_sha256": "3c90ddfd046210e229c7f9cdfb40fbd7023569c85c08ad34affd51a4ffcac036",
+      "source_bytes": 6506,
+      "first_id": 4914,
+      "last_id": 4917,
+      "gram_count": 4,
+      "edge_count": 2
+    },
+    {
+      "step": 9,
+      "file": "data/register_deltas/09_r173.json",
+      "source_label": "round173/CATALOGUE173.json",
+      "source_sha256": "6be2b6368cca429eeca5b93db320c2518e2d1dfc3f9990818853733d2f765abb",
+      "source_bytes": 3092,
+      "first_id": 4918,
+      "last_id": 4926,
+      "gram_count": 9,
+      "edge_count": 9
+    },
+    {
+      "step": 10,
+      "file": "data/register_deltas/10_r174.json",
+      "source_label": "round174/CATALOGUE174.json",
+      "source_sha256": "b9385d0a69f9f8ef8174ad1a0475e28d96ab2365869b6001ac8c23e76b1f5254",
+      "source_bytes": 56504,
+      "first_id": 4927,
+      "last_id": 5188,
+      "gram_count": 262,
+      "edge_count": 131
+    }
+  ],
+  "upstream_source_sha256": {
+    "bot_work/round112/astra/theory_audit/BRANDT.json": {
+      "sha256": "b231e01b6a3cd88f6ef79590596f516bbde9e17acc9fdac36ed2c714d65df664",
+      "bytes": 28225
+    },
+    "bot_work/round112/astra/theory_audit/NATIVE_BRANDT.json": {
+      "sha256": "8747ec9b749691432e76efcccfc76fe388bf0fba32a9adfdc4e236cfb881d169",
+      "bytes": 28823
+    },
+    "bot_work/round124/astra/brandt/FAMILY.json": {
+      "sha256": "f7a472b89b67c16169f6ef506d4edfa6279ba2d14e24ead7a2250a8b159fe154",
+      "bytes": 22832
+    },
+    "bot_work/round124/astra/brandt/LIFT.json": {
+      "sha256": "556ecdbf3e056b93a36ef531ac21ccdc39ff8dd3780a164bbda1c57900c08642",
+      "bytes": 63019
+    },
+    "bot_work/round124/astra/brandt/PRODUCT_GRAMS.json.gz": {
+      "sha256": "b293b00fd5d93135dcc08e7db72799a1cad4351e031a7b511ad2d9f58b2a1490",
+      "bytes": 5002
+    },
+    "bot_work/round125/astra/brandt/CERT131.json": {
+      "sha256": "ddb8455a7aa1a576639327289b32bdc2fa8881312c788f98b4075f2401e416cf",
+      "bytes": 49559
+    },
+    "bot_work/round148/astra/ARCHIVE_INPUTS.json": {
+      "sha256": "9f187551468dc80eeb2b33c32532aed7a6dfe14348c879c44070ece3e8a208c0",
+      "bytes": 104367
+    },
+    "bot_work/round148/astra/PENCIL_MAPS.json": {
+      "sha256": "d61dbfe7109c763856a29cd2e66b8e32517b19c780aa3e3e1dfccf8109e27e85",
+      "bytes": 35011
+    },
+    "bot_work/round148/astra/PRINTED_FRAMES.json": {
+      "sha256": "376807c588459e3c038badf90eddb9761df68d28b15618a9e4e548fa85ce791d",
+      "bytes": 46329
+    },
+    "bot_work/round148/astra/TENSOR_MAPS.json": {
+      "sha256": "bd81f62ecf611c82f84c030aa8ba4d76fc0557dd360acfe6d9082a054629eaf9",
+      "bytes": 1707
+    },
+    "bot_work/round154/astra/ARCHIVE_OPERATORS.json": {
+      "sha256": "2f3efa91ca1c037eb4ff6b0ee238e6250474cc91eaab9d7df39fa84ee6a1387c",
+      "bytes": 19328
+    },
+    "bot_work/round154/astra/NATIVE_7_22.json": {
+      "sha256": "4d9a0e95b12565efcf1c92b1b67137223b596c6f9fe7f8543c84688dc861281f",
+      "bytes": 781
+    },
+    "bot_work/round156/astra/FINAL_LINES.json": {
+      "sha256": "6f38aba28a0182768f456713f3753a0c25da57b4c4331da307a50a44eeb0dd36",
+      "bytes": 47261
+    },
+    "bot_work/round156/astra/SEVEN_LINE.json": {
+      "sha256": "818e61eaf2544b83b4c624e26b21ac05ca541d589fd8c562ac74ac67dcfa7293",
+      "bytes": 2722
+    },
+    "bot_work/round158/astra/PENCIL_EXCHANGE.json": {
+      "sha256": "66aa21f0819b3e984b5dbea75e9cc6d3b854c7ddaf28773cf1e8d503c475e494",
+      "bytes": 6933
+    },
+    "bot_work/round158/astra/REMAINING.json": {
+      "sha256": "530620c4196782999f7f26f2c36ff9786a0eb83bb983f2680e830e9a3f42c8da",
+      "bytes": 6246
+    },
+    "bot_work/round158/astra/TWO_LINKS.json": {
+      "sha256": "5929b0c0a0aa71adf092f003595bdb3e61f35c1f8703f3a48e6b4eefc368302e",
+      "bytes": 2803
+    },
+    "bot_work/round161/astra/CATALOGUE_JOIN.json": {
+      "sha256": "d73e5b37ed34a11d0c01a40cad51b39940ee9c663af90dc32c1c9c4b25e534cf",
+      "bytes": 1100982
+    },
+    "bot_work/round161/astra/CENTRES161.json": {
+      "sha256": "3036bf8c0927fcfe5b2c1e4a74fe7495195a5a3a7699ae72d6f2f341172eca95",
+      "bytes": 11616
+    },
+    "bot_work/round162/astra/CATALOGUE162_FINAL.json": {
+      "sha256": "1477b5066ae42ac3c775b63b080d7eb1a0252f7edbe1807449d35f61fc57d6d2",
+      "bytes": 77571
+    },
+    "bot_work/round163/astra/CATALOGUE163.json": {
+      "sha256": "c40fd495b215e082ee8daa4b2d22f5d6b8869dc89b87e769023f34e8b1f5da7a",
+      "bytes": 8154
+    },
+    "bot_work/round164/astra/CATALOGUE164.json": {
+      "sha256": "8b5b9c723a90cd47401e5be026560f1d3be3ee53aa7a07c2a3a9837ec4d51e89",
+      "bytes": 5183
+    },
+    "bot_work/round165/astra/CATALOGUE165.json": {
+      "sha256": "63e308b0f12b0987dfed5660d1bc1bfc4fe80ffaea0706ec18a2e36b75e8511a",
+      "bytes": 18000
+    },
+    "bot_work/round166/astra/CATALOGUE166.json": {
+      "sha256": "fcfc141cc08b6154f6be375fcab5e85bb9ffc15675bd6777da44be65dcd098f2",
+      "bytes": 218799
+    },
+    "bot_work/round166/astra/LEVEL_INPUTS.json": {
+      "sha256": "20242d4d84b7a350c28095c3205835db486dd0b9137215fadcf2e13f1e7eeee4",
+      "bytes": 81099
+    },
+    "bot_work/round166/astra/fibres/i0005.json": {
+      "sha256": "e1ab6f4bf0c9d402eddcf197e547534f6ac1bfbc4c01defddaa71bcd470301b0",
+      "bytes": 1855
+    },
+    "bot_work/round168/astra/CATALOGUE168.json": {
+      "sha256": "3c90ddfd046210e229c7f9cdfb40fbd7023569c85c08ad34affd51a4ffcac036",
+      "bytes": 6506
+    },
+    "bot_work/round173/astra/CATALOGUE173.json": {
+      "sha256": "6be2b6368cca429eeca5b93db320c2518e2d1dfc3f9990818853733d2f765abb",
+      "bytes": 3092
+    },
+    "bot_work/round174/astra/CATALOGUE174.json": {
+      "sha256": "b9385d0a69f9f8ef8174ad1a0475e28d96ab2365869b6001ac8c23e76b1f5254",
+      "bytes": 56504
+    },
+    "bot_work/round178/R24_CREDIT.md": {
+      "sha256": "7786b27367a3514d0f85f5759836834b9f181a61f28ddfc56d34edf1b3795d9a",
+      "bytes": 1561
+    },
+    "bot_work/round178/astra/CHARACTER105.json": {
+      "sha256": "d177fa561c2adc84ae87ec66c823a03f2cc78042102ea644ac9eb7b448cb1cd8",
+      "bytes": 2300
+    },
+    "bot_work/round178/astra/R11_JOIN.json": {
+      "sha256": "bd293fcf6a7c2139558d0eaecb3096ae2962694729712933c7c9531d6911cb03",
+      "bytes": 1879
+    },
+    "bot_work/round178/astra/REGISTER.json": {
+      "sha256": "abf20570bd89e8449f9e3ca10e0ec884ee25078c16331b03b794f19d4ab1c24e",
+      "bytes": 3564
+    },
+    "bot_work/round178/astra/TRIPLE_JOIN.json": {
+      "sha256": "1b67afd07a38feb4ee11a85ddf0ce0e1abec398cac349a9fb4b688f961b6a07b",
+      "bytes": 3813
+    },
+    "claude/brandt/data-7-22.json": {
+      "sha256": "02c147eea35102c9d4efae99bf52ad815f8261d820b7b6263ab65b56f359902c",
+      "bytes": 24924
+    },
+    "claude/hulls/principal-cs90-pencil.json": {
+      "sha256": "438b86b4ac7bd1169775c18f516d5b86ad77684577927a07da0baf7480e6b905",
+      "bytes": 919
+    },
+    "claude/r167/lead/item1/REPRESENTATIVES.json": {
+      "sha256": "0405f3f1d784cfc8697e61ea48df6eb2251e5ecea4f55eb57d076ec9429e17c6",
+      "bytes": 7700
+    },
+    "claude/r168/lead/item3/CERT_INPUT.json": {
+      "sha256": "40ea73d723d6034518bbb5ac432254b29adcba4d83483cbfd2b091aedd839ae2",
+      "bytes": 6979
+    },
+    "claude/r169/lead/ledger/INVENTORY_R169.json": {
+      "sha256": "0cfa11668e3a7d09d64b0f0c69442463df13c118fcab3b0568486a447df91bee",
+      "bytes": 52606
+    },
+    "claude/r177/lead/census/CENSUS75_R177.json": {
+      "sha256": "086f25aada14b02f6e9124008978b6ba4b20eb00ce0fdb52a01ebadc41a334e5",
+      "bytes": 166180
+    },
+    "claude/r177/lead/census/DATA_DICTIONARY_R177.md": {
+      "sha256": "6f58293523bccf74eb87666e6c4ac44c03f9c0655494197f07ce0f92e1c0b2c9",
+      "bytes": 11869
+    },
+    "fable522/r110/six_theory/S18_NEW_PAIRS.json": {
+      "sha256": "61335a4e2d78a62be43db2d1ce3cdeb36a038577ff06fb61afd85bfa123612fe",
+      "bytes": 6491
+    },
+    "fable523/r83/psi_mechanism/CERT_19_r2.json": {
+      "sha256": "dbc00961da4275f9296ccbc2b68378e0dfd860811d435ee5234df0b251458b80",
+      "bytes": 21811
+    },
+    "fable523/r83/psi_mechanism/CERT_43_r2.json": {
+      "sha256": "a33cc13fe14c3f76bd83e2f8ad8aa7539b4516c87e0bed53bf5c6214607fd6cc",
+      "bytes": 21840
+    },
+    "fable523/r88/marked_neighbors/OUT_PAIRDIAG_83.json": {
+      "sha256": "371e1e0b53dfa74cdccd0961ad28cd628f19aa9d4d16cb959dbaa53c1b087b91",
+      "bytes": 18599
+    },
+    "fable523/r88/marked_neighbors/fpc2/OUT_FPC_83.json": {
+      "sha256": "c72a03d212ca4432f9e1c070ee41474a2bd8a3b21e7b2df29a2ce80bd65b9d88",
+      "bytes": 2178
+    },
+    "opus/r92/brandt/audit_odd_a1/cases/odd_37_3.json.gz": {
+      "sha256": "18f78cb2da080061886e5ac710a53139e48ef2d89c1032b1ef42fc66a0788a0a",
+      "bytes": 1297
+    },
+    "opus/r92/brandt/audit_odd_a1/cases/odd_43_3.json.gz": {
+      "sha256": "29c92854dbfaf9a82770380f39afc380db79973344076ebf40f2b6321c8d67e6",
+      "bytes": 1423
+    },
+    "results/rank4-triple-682/t682.json": {
+      "sha256": "865e599872c5fbfadfdacd4aedcf77ce578a306ea6f815c86164953e64a143a7",
+      "bytes": 233
+    },
+    "results/rank4-triple-886-packet/triple886_standalone.py": {
+      "sha256": "8c763e62758a1c5ea8b2241b2c15e752a60011ecc1af24dd17eb6a65dff20aa4",
+      "bytes": 3925
+    }
+  }
+}

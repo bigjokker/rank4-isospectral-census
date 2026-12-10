@@ -1,0 +1,181 @@
+{
+  "det_32805_trio": {
+    "keys": [
+      "R54",
+      "R55",
+      "N174.32805.5165_5166"
+    ],
+    "register_ids": [
+      [
+        108,
+        109
+      ],
+      [
+        110,
+        111
+      ],
+      [
+        5165,
+        5166
+      ]
+    ],
+    "det_primitive": 32805,
+    "expected_pairwise_first_theta_diffs": [
+      {
+        "pair": [
+          "R54",
+          "R55"
+        ],
+        "first_theta_diff": {
+          "norm": 6,
+          "r_left": 0,
+          "r_right": 2
+        },
+        "all_4_cross_isometric": false
+      },
+      {
+        "pair": [
+          "R54",
+          "N174.32805.5165_5166"
+        ],
+        "first_theta_diff": {
+          "norm": 9,
+          "r_left": 0,
+          "r_right": 2
+        },
+        "all_4_cross_isometric": false
+      },
+      {
+        "pair": [
+          "R55",
+          "N174.32805.5165_5166"
+        ],
+        "first_theta_diff": {
+          "norm": 6,
+          "r_left": 2,
+          "r_right": 0
+        },
+        "all_4_cross_isometric": false
+      }
+    ]
+  },
+  "r41_vs_historical_23716": {
+    "r41_key": "R41",
+    "r41_register_ids": [
+      82,
+      83
+    ],
+    "det_primitive": 23716,
+    "historical_parent_gram": [
+      [
+        12,
+        12,
+        -4,
+        -1
+      ],
+      [
+        12,
+        16,
+        -6,
+        2
+      ],
+      [
+        -4,
+        -6,
+        28,
+        -14
+      ],
+      [
+        -1,
+        2,
+        -14,
+        28
+      ]
+    ],
+    "historical_derived_member_grams": [
+      [
+        [
+          48,
+          12,
+          -8,
+          -2
+        ],
+        [
+          12,
+          4,
+          -3,
+          1
+        ],
+        [
+          -8,
+          -3,
+          28,
+          -14
+        ],
+        [
+          -2,
+          1,
+          -14,
+          28
+        ]
+      ],
+      [
+        [
+          48,
+          36,
+          -8,
+          -2
+        ],
+        [
+          36,
+          28,
+          -7,
+          0
+        ],
+        [
+          -8,
+          -7,
+          28,
+          -14
+        ],
+        [
+          -2,
+          0,
+          -14,
+          28
+        ]
+      ]
+    ],
+    "historical_members_isometry_U": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        -6,
+        -5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ]
+    ],
+    "expected_first_theta_diff_parent_vs_r41": {
+      "norm": 4,
+      "r_hist": 2,
+      "r_r41": 0
+    }
+  }
+}

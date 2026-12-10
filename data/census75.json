@@ -1,0 +1,7019 @@
+{
+  "schema_version": "r178-census75-v1",
+  "author": "bigjokker",
+  "scope": {
+    "full_register_classes": 5189,
+    "full_register_edges": 3310,
+    "full_register_spectra": 2356,
+    "full_register_clique_sizes": {
+      "2": 1879,
+      "3": 477
+    },
+    "grams_sha256": "af9242fbade35ea59f054de2691a37cf771dfe734e6e9213eba72a809a775de1",
+    "registered_primitive_window_max_det": 35000,
+    "registered_primitive_window_count": 75,
+    "exhaustive_all_lattice_census_max_det": 2000,
+    "exhaustive_all_lattice_census_keys": [
+      "R0",
+      "R1"
+    ],
+    "separate_original_triples": [
+      "T886",
+      "T682"
+    ],
+    "completeness_caveat": "The 75 rows are all registered primitive spectra of determinant <= 35,000 in the 5,189-class register. Exhaustive all-lattice census coverage (no other quaternary isospectral pair or larger fibre exists anywhere) is established ONLY through determinant 2,000 (R0 at 961 and R1 at 1,729). Register clique sizes (1,879 pairs, 477 triples) record registered multiplicities, not global completeness beyond 2,000; each of the 68 R169 spectra has per-spectrum fibre multiplicity 2 (R159/R166)."
+  },
+  "counts_by_kind": {
+    "FAMILY": 49,
+    "PAIR-PROOF": 17,
+    "DERIVED": 9
+  },
+  "counts_by_review_tier": {
+    "R178_AUDITED_INHERITED": 58,
+    "R169_TEAM_ACCEPTED": 10,
+    "R174_LEAD_CHECKED": 6,
+    "R175_REF_ACCEPTED": 1
+  },
+  "counts_by_verdict_code": {
+    "VERIFIED": 68,
+    "VERIFIED_WITH_NOTE": 3,
+    "PARTIAL": 4
+  },
+  "rows": [
+    {
+      "row": 1,
+      "key": "R0",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        0,
+        1
+      ],
+      "det_primitive": 961,
+      "square_det": true,
+      "det_square_root": 31,
+      "parity": "odd",
+      "level_even_form": 124,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[11, -1], content=1); RANK4-CS90-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[11, -1] (scale 1) composed directly to native ids 0, 1; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 0,
+          "content": 1,
+          "det_primitive": 961,
+          "primitive_parity": "odd",
+          "level_even_form": 124,
+          "gram": [
+            [
+              4,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              5,
+              -2,
+              0
+            ],
+            [
+              0,
+              -2,
+              7,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "content": 1,
+          "det_primitive": 961,
+          "primitive_parity": "odd",
+          "level_even_form": 124,
+          "gram": [
+            [
+              4,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              5,
+              -1,
+              -2
+            ],
+            [
+              2,
+              -1,
+              8,
+              -1
+            ],
+            [
+              0,
+              -2,
+              -1,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "key": "R1",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        2,
+        3
+      ],
+      "det_primitive": 1729,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 1729,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,13,19); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=1); CS Theorem 1 weights (1, 7, 13, 19) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 19) (scale 1/12) and composed unimodular transfer to native ids 2, 3 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 2,
+          "content": 1,
+          "det_primitive": 1729,
+          "primitive_parity": "even",
+          "level_even_form": 1729,
+          "gram": [
+            [
+              4,
+              -1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              8,
+              -1,
+              3
+            ],
+            [
+              0,
+              -1,
+              8,
+              -4
+            ],
+            [
+              -1,
+              3,
+              -4,
+              10
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "content": 1,
+          "det_primitive": 1729,
+          "primitive_parity": "even",
+          "level_even_form": 1729,
+          "gram": [
+            [
+              4,
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              8,
+              3,
+              3
+            ],
+            [
+              0,
+              3,
+              10,
+              5
+            ],
+            [
+              1,
+              3,
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "key": "R2",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        4,
+        5
+      ],
+      "det_primitive": 2809,
+      "square_det": true,
+      "det_square_root": 53,
+      "parity": "odd",
+      "level_even_form": 212,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "principal CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[25, -6], content=15); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> unique shadow (r=1) of CS90([14, -1])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[25, -6] replayed AND independently proved as R158 unique-shadow (r=1) odd extension of Astra-reviewed CS90([14, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 4,
+          "content": 1,
+          "det_primitive": 2809,
+          "primitive_parity": "odd",
+          "level_even_form": 212,
+          "gram": [
+            [
+              5,
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              7,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              8,
+              2
+            ],
+            [
+              2,
+              -1,
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "id": 5,
+          "content": 1,
+          "det_primitive": 2809,
+          "primitive_parity": "odd",
+          "level_even_form": 212,
+          "gram": [
+            [
+              5,
+              2,
+              0,
+              2
+            ],
+            [
+              2,
+              7,
+              -3,
+              2
+            ],
+            [
+              0,
+              -3,
+              10,
+              -4
+            ],
+            [
+              2,
+              2,
+              -4,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "key": "R3",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        6,
+        7
+      ],
+      "det_primitive": 2821,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "odd",
+      "level_even_form": 11284,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,13,31); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=3); CS Theorem 1 weights (1, 7, 13, 31) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 31) (scale 1/12) and composed unimodular transfer to native ids 6, 7 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 6,
+          "content": 1,
+          "det_primitive": 2821,
+          "primitive_parity": "odd",
+          "level_even_form": 11284,
+          "gram": [
+            [
+              5,
+              0,
+              -2,
+              0
+            ],
+            [
+              0,
+              8,
+              -4,
+              -1
+            ],
+            [
+              -2,
+              -4,
+              11,
+              2
+            ],
+            [
+              0,
+              -1,
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "id": 7,
+          "content": 1,
+          "det_primitive": 2821,
+          "primitive_parity": "odd",
+          "level_even_form": 11284,
+          "gram": [
+            [
+              5,
+              -2,
+              2,
+              -1
+            ],
+            [
+              -2,
+              8,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              11,
+              4
+            ],
+            [
+              -1,
+              3,
+              4,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "key": "R4",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        8,
+        9
+      ],
+      "det_primitive": 3325,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "odd",
+      "level_even_form": 13300,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,19,25); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=4); CS Theorem 1 weights (1, 7, 19, 25) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 25) (scale 1/12) and composed unimodular transfer to native ids 8, 9 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 8,
+          "content": 1,
+          "det_primitive": 3325,
+          "primitive_parity": "odd",
+          "level_even_form": 13300,
+          "gram": [
+            [
+              5,
+              -1,
+              -1,
+              -2
+            ],
+            [
+              -1,
+              9,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              10,
+              5
+            ],
+            [
+              -2,
+              2,
+              5,
+              11
+            ]
+          ]
+        },
+        {
+          "id": 9,
+          "content": 1,
+          "det_primitive": 3325,
+          "primitive_parity": "odd",
+          "level_even_form": 13300,
+          "gram": [
+            [
+              5,
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              9,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              11,
+              5
+            ],
+            [
+              0,
+              2,
+              5,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "key": "R5",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        10,
+        11
+      ],
+      "det_primitive": 3481,
+      "square_det": true,
+      "det_square_root": 59,
+      "parity": "odd",
+      "level_even_form": 236,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "P4 pair at 59: Brandt norm products in the algebra ramified at 2,inf; short proof at 59 (R125) with deck permutation, no cutoff. Also an odd index-two extension of R31 with three choices per side (only the sum is inherited): R31 is NOT an independent second source",
+      "witness": "bot_work/round124/astra/brandt/FAMILY.json + PRODUCT_GRAMS.json.gz + LIFT.json + REVIEW.md; round125/astra/brandt/graph_scope.py; fable522/r124/NOTE_FOR_ASTRA.md; fable/r123/data/P4_CERTIFICATE.json",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (all-degree Brandt daughter spectral + R125 graph-scope proof replayed; cross-team genus/note corroborated; scaled source 1/2 + unimodular map verified)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 10,
+          "content": 1,
+          "det_primitive": 3481,
+          "primitive_parity": "odd",
+          "level_even_form": 236,
+          "gram": [
+            [
+              6,
+              -2,
+              2,
+              -3
+            ],
+            [
+              -2,
+              7,
+              -1,
+              -1
+            ],
+            [
+              2,
+              -1,
+              10,
+              -4
+            ],
+            [
+              -3,
+              -1,
+              -4,
+              13
+            ]
+          ]
+        },
+        {
+          "id": 11,
+          "content": 1,
+          "det_primitive": 3481,
+          "primitive_parity": "odd",
+          "level_even_form": 236,
+          "gram": [
+            [
+              6,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              7,
+              -2,
+              0
+            ],
+            [
+              0,
+              -2,
+              9,
+              0
+            ],
+            [
+              -1,
+              0,
+              0,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "key": "R6",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        12,
+        13
+      ],
+      "det_primitive": 3721,
+      "square_det": true,
+      "det_square_root": 61,
+      "parity": "even",
+      "level_even_form": 61,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[88, -13], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[88, -13] (scale 1/396) composed directly to native ids 12, 13; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 12,
+          "content": 1,
+          "det_primitive": 3721,
+          "primitive_parity": "even",
+          "level_even_form": 61,
+          "gram": [
+            [
+              4,
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              8,
+              -1,
+              0
+            ],
+            [
+              0,
+              -1,
+              8,
+              -2
+            ],
+            [
+              1,
+              0,
+              -2,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 13,
+          "content": 1,
+          "det_primitive": 3721,
+          "primitive_parity": "even",
+          "level_even_form": 61,
+          "gram": [
+            [
+              4,
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              8,
+              3,
+              -1
+            ],
+            [
+              0,
+              3,
+              10,
+              -5
+            ],
+            [
+              1,
+              -1,
+              -5,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "key": "R7",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        14,
+        15
+      ],
+      "det_primitive": 3844,
+      "square_det": true,
+      "det_square_root": 62,
+      "parity": "even",
+      "level_even_form": 62,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "principal CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[20, -3], content=15); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> CS90([11, -1])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[20, -3] replayed AND independently proved as exact unique even sublattice of Astra-reviewed odd CS90([11, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 14,
+          "content": 1,
+          "det_primitive": 3844,
+          "primitive_parity": "even",
+          "level_even_form": 62,
+          "gram": [
+            [
+              4,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 15,
+          "content": 1,
+          "det_primitive": 3844,
+          "primitive_parity": "even",
+          "level_even_form": 62,
+          "gram": [
+            [
+              4,
+              -2,
+              -1,
+              -2
+            ],
+            [
+              -2,
+              8,
+              -2,
+              -2
+            ],
+            [
+              -1,
+              -2,
+              10,
+              6
+            ],
+            [
+              -2,
+              -2,
+              6,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "key": "R8",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        16,
+        17
+      ],
+      "det_primitive": 3913,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 3913,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,13,43); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=8); CS Theorem 1 weights (1, 7, 13, 43) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 43) (scale 1/12) and composed unimodular transfer to native ids 16, 17 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 16,
+          "content": 1,
+          "det_primitive": 3913,
+          "primitive_parity": "even",
+          "level_even_form": 3913,
+          "gram": [
+            [
+              6,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              8,
+              -4,
+              -1
+            ],
+            [
+              3,
+              -4,
+              12,
+              2
+            ],
+            [
+              1,
+              -1,
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "id": 17,
+          "content": 1,
+          "det_primitive": 3913,
+          "primitive_parity": "even",
+          "level_even_form": 3913,
+          "gram": [
+            [
+              6,
+              -2,
+              -3,
+              -2
+            ],
+            [
+              -2,
+              8,
+              4,
+              3
+            ],
+            [
+              -3,
+              4,
+              12,
+              5
+            ],
+            [
+              -2,
+              3,
+              5,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "key": "R9",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        18,
+        19
+      ],
+      "det_primitive": 4480,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "odd",
+      "level_even_form": 4480,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (2,8,14,20); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=9); CS Theorem 1 weights (1, 4, 7, 10) (scale 1/6)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 4, 7, 10) (scale 1/6) and composed unimodular transfer to native ids 18, 19 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 18,
+          "content": 1,
+          "det_primitive": 4480,
+          "primitive_parity": "odd",
+          "level_even_form": 4480,
+          "gram": [
+            [
+              5,
+              -1,
+              1,
+              0
+            ],
+            [
+              -1,
+              9,
+              -1,
+              4
+            ],
+            [
+              1,
+              -1,
+              10,
+              -3
+            ],
+            [
+              0,
+              4,
+              -3,
+              13
+            ]
+          ]
+        },
+        {
+          "id": 19,
+          "content": 1,
+          "det_primitive": 4480,
+          "primitive_parity": "odd",
+          "level_even_form": 4480,
+          "gram": [
+            [
+              5,
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              9,
+              -3,
+              0
+            ],
+            [
+              2,
+              -3,
+              13,
+              -4
+            ],
+            [
+              0,
+              0,
+              -4,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "key": "R10",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        20,
+        21
+      ],
+      "det_primitive": 4921,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 4921,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,19,37); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=10); CS Theorem 1 weights (1, 7, 19, 37) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 37) (scale 1/12) and composed unimodular transfer to native ids 20, 21 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 20,
+          "content": 1,
+          "det_primitive": 4921,
+          "primitive_parity": "even",
+          "level_even_form": 4921,
+          "gram": [
+            [
+              6,
+              -1,
+              3,
+              0
+            ],
+            [
+              -1,
+              10,
+              4,
+              0
+            ],
+            [
+              3,
+              4,
+              12,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              10
+            ]
+          ]
+        },
+        {
+          "id": 21,
+          "content": 1,
+          "det_primitive": 4921,
+          "primitive_parity": "even",
+          "level_even_form": 4921,
+          "gram": [
+            [
+              6,
+              3,
+              -3,
+              -1
+            ],
+            [
+              3,
+              10,
+              1,
+              1
+            ],
+            [
+              -3,
+              1,
+              12,
+              5
+            ],
+            [
+              -1,
+              1,
+              5,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "key": "R11",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        22,
+        23
+      ],
+      "det_primitive": 5329,
+      "square_det": true,
+      "det_square_root": 73,
+      "parity": "even",
+      "level_even_form": 73,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "105 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 17], content=4); RANK4-PENCIL-105-PROOF.md; bot_work/round178/astra/R11_JOIN.json + CHARACTER105.json (R178 level-4 proof)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement replayed AND R178 level-4 join (R11_JOIN.json + CHARACTER105.json) replayed at scale 1 directly to native ids 22, 23; non-isometry verified.",
+      "r178_note": "R178 supplement (R11_JOIN.json + CHARACTER105.json): direct scale-1 unimodular join from the level-4 105-pencil model to native register classes 22, 23 (in addition to R148 105-pencil placement).",
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 22,
+          "content": 1,
+          "det_primitive": 5329,
+          "primitive_parity": "even",
+          "level_even_form": 73,
+          "gram": [
+            [
+              6,
+              -1,
+              -2,
+              2
+            ],
+            [
+              -1,
+              8,
+              0,
+              -3
+            ],
+            [
+              -2,
+              0,
+              10,
+              1
+            ],
+            [
+              2,
+              -3,
+              1,
+              14
+            ]
+          ]
+        },
+        {
+          "id": 23,
+          "content": 1,
+          "det_primitive": 5329,
+          "primitive_parity": "even",
+          "level_even_form": 73,
+          "gram": [
+            [
+              6,
+              2,
+              -3,
+              3
+            ],
+            [
+              2,
+              8,
+              -3,
+              4
+            ],
+            [
+              -3,
+              -3,
+              12,
+              1
+            ],
+            [
+              3,
+              4,
+              1,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "key": "R12",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        24,
+        25
+      ],
+      "det_primitive": 5425,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 5425,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,25,31); direct source = register presentation a_cs_* (Conway-Sloane list)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=12); CS Theorem 1 weights (1, 7, 25, 31) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 25, 31) (scale 1/12) and composed unimodular transfer to native ids 24, 25 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 24,
+          "content": 1,
+          "det_primitive": 5425,
+          "primitive_parity": "even",
+          "level_even_form": 5425,
+          "gram": [
+            [
+              6,
+              -1,
+              3,
+              -2
+            ],
+            [
+              -1,
+              10,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              12,
+              4
+            ],
+            [
+              -2,
+              1,
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "id": 25,
+          "content": 1,
+          "det_primitive": 5425,
+          "primitive_parity": "even",
+          "level_even_form": 5425,
+          "gram": [
+            [
+              6,
+              2,
+              -3,
+              0
+            ],
+            [
+              2,
+              10,
+              1,
+              1
+            ],
+            [
+              -3,
+              1,
+              12,
+              5
+            ],
+            [
+              0,
+              1,
+              5,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "key": "R13",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        26,
+        27
+      ],
+      "det_primitive": 5776,
+      "square_det": true,
+      "det_square_root": 76,
+      "parity": "even",
+      "level_even_form": 76,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(19,4) non-Klein pair: third-edge involution Omega (Fable523 R81) and the level-4 Psi relation (R83). Theorem G does NOT apply (R126 tie d=76: rel3 false, onerel false)",
+      "witness": "fable523/r83/psi_mechanism/CERT_19_r2.json + verify_psi_cert.py (also fable523/r81/nonklein19/verify_19_4.py)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (self-contained literal quaternion switching certificate CERT_19_r2.json V1-V5 replayed in exact stdlib arithmetic; scale 1 + unimodular transfer to native ids 26, 27; note R81/R83 prose hand notes remain unread, not needed for literal certificate equality)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 26,
+          "content": 1,
+          "det_primitive": 5776,
+          "primitive_parity": "even",
+          "level_even_form": 76,
+          "gram": [
+            [
+              8,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              8,
+              -2,
+              -4
+            ],
+            [
+              0,
+              -2,
+              10,
+              1
+            ],
+            [
+              2,
+              -4,
+              1,
+              12
+            ]
+          ]
+        },
+        {
+          "id": 27,
+          "content": 1,
+          "det_primitive": 5776,
+          "primitive_parity": "even",
+          "level_even_form": 76,
+          "gram": [
+            [
+              8,
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              8,
+              -2,
+              -1
+            ],
+            [
+              1,
+              -2,
+              12,
+              5
+            ],
+            [
+              2,
+              -1,
+              5,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 15,
+      "key": "R14",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        28,
+        29
+      ],
+      "det_primitive": 6241,
+      "square_det": true,
+      "det_square_root": 79,
+      "parity": "even",
+      "level_even_form": 79,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[154, 29], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[154, 29] (scale 1/396) composed directly to native ids 28, 29; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 28,
+          "content": 1,
+          "det_primitive": 6241,
+          "primitive_parity": "even",
+          "level_even_form": 79,
+          "gram": [
+            [
+              4,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              8,
+              -1,
+              0
+            ],
+            [
+              0,
+              -1,
+              10,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 29,
+          "content": 1,
+          "det_primitive": 6241,
+          "primitive_parity": "even",
+          "level_even_form": 79,
+          "gram": [
+            [
+              4,
+              -1,
+              2,
+              1
+            ],
+            [
+              -1,
+              8,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              12,
+              -1
+            ],
+            [
+              1,
+              3,
+              -1,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "key": "R15",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        30,
+        31
+      ],
+      "det_primitive": 6561,
+      "square_det": true,
+      "det_square_root": 81,
+      "parity": "odd",
+      "level_even_form": 324,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[21, -2], content=1); RANK4-CS90-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[21, -2] (scale 1) composed directly to native ids 30, 31; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 30,
+          "content": 1,
+          "det_primitive": 6561,
+          "primitive_parity": "odd",
+          "level_even_form": 324,
+          "gram": [
+            [
+              6,
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              9,
+              -4,
+              -1
+            ],
+            [
+              1,
+              -4,
+              11,
+              -1
+            ],
+            [
+              1,
+              -1,
+              -1,
+              14
+            ]
+          ]
+        },
+        {
+          "id": 31,
+          "content": 1,
+          "det_primitive": 6561,
+          "primitive_parity": "odd",
+          "level_even_form": 324,
+          "gram": [
+            [
+              6,
+              -2,
+              2,
+              3
+            ],
+            [
+              -2,
+              9,
+              3,
+              -5
+            ],
+            [
+              2,
+              3,
+              12,
+              -4
+            ],
+            [
+              3,
+              -5,
+              -4,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "key": "R16",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        32,
+        33
+      ],
+      "det_primitive": 6889,
+      "square_det": true,
+      "det_square_root": 83,
+      "parity": "odd",
+      "level_even_form": 332,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "principal CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[35, -9], content=15); claude/HULLS-VS-PRINTED-20261024.md + claude/hulls/principal-cs90-pencil.json + claude/MOVES-METHOD-CRITERION.md (Theorems A, B)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED_WITH_NOTE",
+      "review_verdict": "VERIFIED-WITH-NOTE: R148 CS90p transport st=[35, -9] (scale 1/15) and PENCIL_EXCHANGE.json replayed; relies on Astra-accepted Theorems A & B of MOVES-METHOD-CRITERION.md applied to hull O_E in claude/HULLS-VS-PRINTED-20261024.md, which still bears header 'Unreviewed' (even sublattice CS90([16, -1]) has r=3 odd marks, so unique-shadow bypass does not apply).",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 32,
+          "content": 1,
+          "det_primitive": 6889,
+          "primitive_parity": "odd",
+          "level_even_form": 332,
+          "gram": [
+            [
+              7,
+              3,
+              -3,
+              2
+            ],
+            [
+              3,
+              9,
+              -4,
+              3
+            ],
+            [
+              -3,
+              -4,
+              13,
+              3
+            ],
+            [
+              2,
+              3,
+              3,
+              15
+            ]
+          ]
+        },
+        {
+          "id": 33,
+          "content": 1,
+          "det_primitive": 6889,
+          "primitive_parity": "odd",
+          "level_even_form": 332,
+          "gram": [
+            [
+              7,
+              1,
+              2,
+              -3
+            ],
+            [
+              1,
+              9,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              10,
+              -2
+            ],
+            [
+              -3,
+              2,
+              -2,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 18,
+      "key": "R17",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        34,
+        35
+      ],
+      "det_primitive": 8281,
+      "square_det": true,
+      "det_square_root": 91,
+      "parity": "even",
+      "level_even_form": 91,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS weights (1,7,13,91); also realized as a Brandt tie (Eichler 7 in B ramified at 13): second description, same equality",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=17); CS Theorem 1 weights (1, 7, 13, 91) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 13, 91) (scale 1/12) and composed unimodular transfer to native ids 34, 35 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 34,
+          "content": 1,
+          "det_primitive": 8281,
+          "primitive_parity": "even",
+          "level_even_form": 91,
+          "gram": [
+            [
+              8,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              10,
+              -3,
+              -5
+            ],
+            [
+              4,
+              -3,
+              12,
+              2
+            ],
+            [
+              1,
+              -5,
+              2,
+              14
+            ]
+          ]
+        },
+        {
+          "id": 35,
+          "content": 1,
+          "det_primitive": 8281,
+          "primitive_parity": "even",
+          "level_even_form": 91,
+          "gram": [
+            [
+              8,
+              2,
+              4,
+              1
+            ],
+            [
+              2,
+              10,
+              -1,
+              -4
+            ],
+            [
+              4,
+              -1,
+              12,
+              -1
+            ],
+            [
+              1,
+              -4,
+              -1,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 19,
+      "key": "R18",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        36,
+        37
+      ],
+      "det_primitive": 9409,
+      "square_det": true,
+      "det_square_root": 97,
+      "parity": "even",
+      "level_even_form": 97,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "105 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 1], content=4); RANK4-PENCIL-105-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 1] (scale 1/4) composed directly to native ids 36, 37; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 36,
+          "content": 1,
+          "det_primitive": 9409,
+          "primitive_parity": "even",
+          "level_even_form": 97,
+          "gram": [
+            [
+              6,
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              10,
+              -2,
+              5
+            ],
+            [
+              3,
+              -2,
+              12,
+              2
+            ],
+            [
+              3,
+              5,
+              2,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 37,
+          "content": 1,
+          "det_primitive": 9409,
+          "primitive_parity": "even",
+          "level_even_form": 97,
+          "gram": [
+            [
+              6,
+              2,
+              1,
+              2
+            ],
+            [
+              2,
+              10,
+              4,
+              1
+            ],
+            [
+              1,
+              4,
+              12,
+              -3
+            ],
+            [
+              2,
+              1,
+              -3,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "key": "R19",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        38,
+        39
+      ],
+      "det_primitive": 9477,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 351,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Q(sqrt13) index-three trace pencil (only window entry on it)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (13 st=[6, 1], content=13); fable522/r113/phase_two/CHUNK3.md + bot_work/round114/astra/phase/REVIEW.md + GAUSSIAN.json",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: cross-team reviewed conductor-13 four-corner proof (81-state F_3^4 check replayed) AND R148 transport st=[6, 1] (scale 1/13) replayed directly to native ids 38, 39; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 38,
+          "content": 1,
+          "det_primitive": 9477,
+          "primitive_parity": "even",
+          "level_even_form": 351,
+          "gram": [
+            [
+              6,
+              2,
+              1,
+              -3
+            ],
+            [
+              2,
+              12,
+              5,
+              4
+            ],
+            [
+              1,
+              5,
+              14,
+              -4
+            ],
+            [
+              -3,
+              4,
+              -4,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 39,
+          "content": 1,
+          "det_primitive": 9477,
+          "primitive_parity": "even",
+          "level_even_form": 351,
+          "gram": [
+            [
+              6,
+              0,
+              2,
+              -1
+            ],
+            [
+              0,
+              12,
+              5,
+              2
+            ],
+            [
+              2,
+              5,
+              14,
+              -4
+            ],
+            [
+              -1,
+              2,
+              -4,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 21,
+      "key": "R20",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        40,
+        41
+      ],
+      "det_primitive": 9801,
+      "square_det": true,
+      "det_square_root": 99,
+      "parity": "even",
+      "level_even_form": 99,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "level 99 (not squarefree; Theorem G out of scope); isolated (R148); rigid at every placement of index 4..9 (R110); one member on the pencil grid at w=11, mate has no grid representative (R162); excluded by the R156 theorem (type (0,0,2,2)). Realized as connecting-ideal products in Eichler order (11,9) (R154) - a realization, not a mechanism",
+      "witness": "claude/r168/lead/item3/CERT_INPUT.json + r20_cert.py + REFEREE_R168.md; fable/r168/level99/REFEREE_R168.md; bot_work/round168/astra/R20.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (R168 dual-referee ACCEPT by L-Claude & L-Fable; r20_cert L1-L4 & P1-P5 replayed in pure stdlib; direct literal + unimodular vertex-Gram match)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 40,
+          "content": 1,
+          "det_primitive": 9801,
+          "primitive_parity": "even",
+          "level_even_form": 99,
+          "gram": [
+            [
+              8,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              10,
+              -1,
+              -5
+            ],
+            [
+              4,
+              -1,
+              12,
+              2
+            ],
+            [
+              3,
+              -5,
+              2,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 41,
+          "content": 1,
+          "det_primitive": 9801,
+          "primitive_parity": "even",
+          "level_even_form": 99,
+          "gram": [
+            [
+              8,
+              3,
+              2,
+              3
+            ],
+            [
+              3,
+              10,
+              -1,
+              4
+            ],
+            [
+              2,
+              -1,
+              12,
+              -4
+            ],
+            [
+              3,
+              4,
+              -4,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "key": "R21",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        42,
+        43
+      ],
+      "det_primitive": 10609,
+      "square_det": true,
+      "det_square_root": 103,
+      "parity": "even",
+      "level_even_form": 103,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "105 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 13], content=4); RANK4-PENCIL-105-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 13] (scale 1/4) composed directly to native ids 42, 43; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 42,
+          "content": 1,
+          "det_primitive": 10609,
+          "primitive_parity": "even",
+          "level_even_form": 103,
+          "gram": [
+            [
+              6,
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              10,
+              0,
+              5
+            ],
+            [
+              3,
+              0,
+              12,
+              2
+            ],
+            [
+              1,
+              5,
+              2,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 43,
+          "content": 1,
+          "det_primitive": 10609,
+          "primitive_parity": "even",
+          "level_even_form": 103,
+          "gram": [
+            [
+              6,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              10,
+              -1,
+              4
+            ],
+            [
+              2,
+              -1,
+              12,
+              -4
+            ],
+            [
+              1,
+              4,
+              -4,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "key": "R22",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        44,
+        45
+      ],
+      "det_primitive": 11236,
+      "square_det": true,
+      "det_square_root": 106,
+      "parity": "even",
+      "level_even_form": 106,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[14, -1], content=1); RANK4-CS90-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[14, -1] (scale 1) composed directly to native ids 44, 45; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 44,
+          "content": 1,
+          "det_primitive": 11236,
+          "primitive_parity": "even",
+          "level_even_form": 106,
+          "gram": [
+            [
+              8,
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              10,
+              3,
+              -2
+            ],
+            [
+              2,
+              3,
+              12,
+              1
+            ],
+            [
+              1,
+              -2,
+              1,
+              14
+            ]
+          ]
+        },
+        {
+          "id": 45,
+          "content": 1,
+          "det_primitive": 11236,
+          "primitive_parity": "even",
+          "level_even_form": 106,
+          "gram": [
+            [
+              8,
+              3,
+              3,
+              2
+            ],
+            [
+              3,
+              10,
+              4,
+              3
+            ],
+            [
+              3,
+              4,
+              14,
+              -3
+            ],
+            [
+              2,
+              3,
+              -3,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "key": "R23",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        46,
+        47
+      ],
+      "det_primitive": 11449,
+      "square_det": true,
+      "det_square_root": 107,
+      "parity": "odd",
+      "level_even_form": 428,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "principal CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[25, -3], content=15); claude/HULLS-VS-PRINTED-20261024.md + claude/hulls/principal-cs90-pencil.json + claude/MOVES-METHOD-CRITERION.md (Theorems A, B)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED_WITH_NOTE",
+      "review_verdict": "VERIFIED-WITH-NOTE: R148 CS90p transport st=[25, -3] (scale 1/15) and PENCIL_EXCHANGE.json replayed; relies on Astra-accepted Theorems A & B of MOVES-METHOD-CRITERION.md applied to hull O_E in claude/HULLS-VS-PRINTED-20261024.md, which still bears header 'Unreviewed' (even sublattice CS90([32, -3]) has r=3 odd marks, so unique-shadow bypass does not apply).",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 46,
+          "content": 1,
+          "det_primitive": 11449,
+          "primitive_parity": "odd",
+          "level_even_form": 428,
+          "gram": [
+            [
+              5,
+              0,
+              -1,
+              1
+            ],
+            [
+              0,
+              10,
+              -1,
+              -2
+            ],
+            [
+              -1,
+              -1,
+              11,
+              0
+            ],
+            [
+              1,
+              -2,
+              0,
+              22
+            ]
+          ]
+        },
+        {
+          "id": 47,
+          "content": 1,
+          "det_primitive": 11449,
+          "primitive_parity": "odd",
+          "level_even_form": 428,
+          "gram": [
+            [
+              5,
+              -2,
+              -2,
+              0
+            ],
+            [
+              -2,
+              10,
+              -3,
+              -4
+            ],
+            [
+              -2,
+              -3,
+              14,
+              -3
+            ],
+            [
+              0,
+              -4,
+              -3,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "key": "R24",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        48,
+        49
+      ],
+      "det_primitive": 11664,
+      "square_det": true,
+      "det_square_root": 108,
+      "parity": "even",
+      "level_even_form": 108,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Sturm certificate (bound 36) and a reduction of the difference to an eta product D = -eta(12z)^2 (L-Opus R118); not a family. Recovered as an outside double at n=27 (Opus R163)",
+      "witness": "R118 dossier (Opus PAIR118_6_0_4_59_62.json + R118 lead HANDOFF_FOR_ASTRA.txt section 6) + R169 certificate (Lattice Astra R24.md: level-144, character chi_-4, Sturm-24 certificate and native plane-to-member binding)",
+      "binding": "plane 59 -> ID 49, plane 62 -> ID 48 (both R169 reports agree)",
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R169 referee by regular L-Fable (REFEREE_R169.md sections 3-4) and R170 decision (GRAPH_REVIEW.md); binding plane 59 -> ID 49, plane 62 -> ID 48 (both reports agree). Equality proof dates to R118 (Opus Sturm 36; R118 lead eta dissection / level-432 Sturm 144).",
+      "r178_note": "Opus discovered the level-108 pair in Round 118 and proved its theta equality by the weight-two Sturm bound 36. Claude, the Round 118 lead, gave the structural eta dissection and proved its weight-two identity at level 432 through the Sturm bound 144. The weight-one identity in those Round 118 source files was checked numerically. In Round 169, Lattice Astra supplied the level-144, character chi_-4, Sturm-24 certificate for the weight-one step and the native plane-to-member binding. Regular L-Fable independently reconstructed both, completing the referee check. The two reports agree on plane 59 mapping to ID 49 and plane 62 to ID 48. Cite both records. L-Fable also proposed the separate degree-two Brandt operator used subsequently for a one-operator proof. The Round 170 decision credits her weight-one character check and that proposal. This resolves J6 for the dataset. The proof of equality dates to Round 118; the later certificate completes one step of the structural explanation.",
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 48,
+          "content": 1,
+          "det_primitive": 11664,
+          "primitive_parity": "even",
+          "level_even_form": 108,
+          "gram": [
+            [
+              8,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              8,
+              -2,
+              -4
+            ],
+            [
+              0,
+              -2,
+              14,
+              1
+            ],
+            [
+              2,
+              -4,
+              1,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 49,
+          "content": 1,
+          "det_primitive": 11664,
+          "primitive_parity": "even",
+          "level_even_form": 108,
+          "gram": [
+            [
+              8,
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              8,
+              4,
+              -1
+            ],
+            [
+              2,
+              4,
+              16,
+              2
+            ],
+            [
+              4,
+              -1,
+              2,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 26,
+      "key": "R25",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        50,
+        51
+      ],
+      "det_primitive": 11881,
+      "square_det": true,
+      "det_square_root": 109,
+      "parity": "even",
+      "level_even_form": 109,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[88, 5], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[88, 5] (scale 1/396) composed directly to native ids 50, 51; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 50,
+          "content": 1,
+          "det_primitive": 11881,
+          "primitive_parity": "even",
+          "level_even_form": 109,
+          "gram": [
+            [
+              8,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              10,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              12,
+              -1
+            ],
+            [
+              1,
+              1,
+              -1,
+              14
+            ]
+          ]
+        },
+        {
+          "id": 51,
+          "content": 1,
+          "det_primitive": 11881,
+          "primitive_parity": "even",
+          "level_even_form": 109,
+          "gram": [
+            [
+              8,
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              10,
+              1,
+              3
+            ],
+            [
+              2,
+              1,
+              12,
+              -2
+            ],
+            [
+              3,
+              3,
+              -2,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 27,
+      "key": "R26",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        52,
+        53
+      ],
+      "det_primitive": 12321,
+      "square_det": true,
+      "det_square_root": 111,
+      "parity": "even",
+      "level_even_form": 333,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Fable522 smaller hyperplane pair at index three; all-degree good-correspondence proof tr(A_n[T,K]) = 0 (R112). Dual DUAL.R26 = 333 R26^# (R157) outside window",
+      "witness": "bot_work/round112/astra/theory_audit/NATIVE_BRANDT.json + BRANDT.json + README.md; fable522/r110/six_theory/S18_NEW_PAIRS.json; opus/r92/brandt/audit_odd_a1/cases/odd_37_3.json.gz",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (three-lineage all-degree proof replayed in pure stdlib: 81-residue identity on S18 M/3M + all 8 isotropic hyperplanes unimodularly bound to Opus odd_37_3 + exact B_4 commutator span + R112 H=[T,K] + scale-1 unimodular transfer to native ids 52, 53)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 52,
+          "content": 1,
+          "det_primitive": 12321,
+          "primitive_parity": "even",
+          "level_even_form": 333,
+          "gram": [
+            [
+              8,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              12,
+              -5,
+              0
+            ],
+            [
+              3,
+              -5,
+              14,
+              5
+            ],
+            [
+              1,
+              0,
+              5,
+              14
+            ]
+          ]
+        },
+        {
+          "id": 53,
+          "content": 1,
+          "det_primitive": 12321,
+          "primitive_parity": "even",
+          "level_even_form": 333,
+          "gram": [
+            [
+              8,
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              12,
+              5,
+              -1
+            ],
+            [
+              1,
+              5,
+              14,
+              5
+            ],
+            [
+              3,
+              -1,
+              5,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 28,
+      "key": "R27",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        54,
+        55
+      ],
+      "det_primitive": 12544,
+      "square_det": true,
+      "det_square_root": 112,
+      "parity": "even",
+      "level_even_form": 112,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "on the 105 pencil AND a printed CS frame (R148: pair 27 meets printed CS and 105): two proven descriptions",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[1, 6], content=1) + PRINTED_FRAMES.json (CS weights (1, 4, 7, 28)); RANK4-PENCIL-105-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: double-proved (Astra-reviewed 105 pencil st=[1, 6] AND CS Theorem 1 weights (1, 4, 7, 28)) replayed directly to native ids 54, 55; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 54,
+          "content": 1,
+          "det_primitive": 12544,
+          "primitive_parity": "even",
+          "level_even_form": 112,
+          "gram": [
+            [
+              8,
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              10,
+              -1,
+              3
+            ],
+            [
+              2,
+              -1,
+              12,
+              -1
+            ],
+            [
+              3,
+              3,
+              -1,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 55,
+          "content": 1,
+          "det_primitive": 12544,
+          "primitive_parity": "even",
+          "level_even_form": 112,
+          "gram": [
+            [
+              8,
+              3,
+              4,
+              3
+            ],
+            [
+              3,
+              10,
+              5,
+              -2
+            ],
+            [
+              4,
+              5,
+              16,
+              5
+            ],
+            [
+              3,
+              -2,
+              5,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "key": "R28",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        56,
+        57
+      ],
+      "det_primitive": 12769,
+      "square_det": true,
+      "det_square_root": 113,
+      "parity": "even",
+      "level_even_form": 113,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "prime level 113: Brandt tie in the maximal order of B_113; R126 tie rel3 false, onerel false (Theorem G does not apply); rigid at index 4..9 (R110); isolated (R148)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 56,
+          "content": 1,
+          "det_primitive": 12769,
+          "primitive_parity": "even",
+          "level_even_form": 113,
+          "gram": [
+            [
+              8,
+              2,
+              0,
+              3
+            ],
+            [
+              2,
+              10,
+              -1,
+              1
+            ],
+            [
+              0,
+              -1,
+              12,
+              -3
+            ],
+            [
+              3,
+              1,
+              -3,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 57,
+          "content": 1,
+          "det_primitive": 12769,
+          "primitive_parity": "even",
+          "level_even_form": 113,
+          "gram": [
+            [
+              8,
+              3,
+              3,
+              2
+            ],
+            [
+              3,
+              10,
+              0,
+              -3
+            ],
+            [
+              3,
+              0,
+              14,
+              6
+            ],
+            [
+              2,
+              -3,
+              6,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "key": "R29",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        58,
+        59
+      ],
+      "det_primitive": 13225,
+      "square_det": true,
+      "det_square_root": 115,
+      "parity": "even",
+      "level_even_form": 115,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "105 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[3, 5], content=4); RANK4-PENCIL-105-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[3, 5] (scale 1/4) composed directly to native ids 58, 59; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 58,
+          "content": 1,
+          "det_primitive": 13225,
+          "primitive_parity": "even",
+          "level_even_form": 115,
+          "gram": [
+            [
+              6,
+              -2,
+              -2,
+              3
+            ],
+            [
+              -2,
+              12,
+              -3,
+              4
+            ],
+            [
+              -2,
+              -3,
+              12,
+              -6
+            ],
+            [
+              3,
+              4,
+              -6,
+              24
+            ]
+          ]
+        },
+        {
+          "id": 59,
+          "content": 1,
+          "det_primitive": 13225,
+          "primitive_parity": "even",
+          "level_even_form": 115,
+          "gram": [
+            [
+              6,
+              3,
+              2,
+              1
+            ],
+            [
+              3,
+              12,
+              -4,
+              -4
+            ],
+            [
+              2,
+              -4,
+              14,
+              -3
+            ],
+            [
+              1,
+              -4,
+              -3,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 31,
+      "key": "R30",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        60,
+        61
+      ],
+      "det_primitive": 13689,
+      "square_det": true,
+      "det_square_root": 117,
+      "parity": "odd",
+      "level_even_form": 468,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "principal CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[15, -4], content=5); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> unique shadow (r=1) of CS90([18, -1])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[15, -4] replayed AND independently proved as R158 unique-shadow (r=1) odd extension of Astra-reviewed CS90([18, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 60,
+          "content": 1,
+          "det_primitive": 13689,
+          "primitive_parity": "odd",
+          "level_even_form": 468,
+          "gram": [
+            [
+              9,
+              -1,
+              -3,
+              -4
+            ],
+            [
+              -1,
+              11,
+              2,
+              -3
+            ],
+            [
+              -3,
+              2,
+              12,
+              2
+            ],
+            [
+              -4,
+              -3,
+              2,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 61,
+          "content": 1,
+          "det_primitive": 13689,
+          "primitive_parity": "odd",
+          "level_even_form": 468,
+          "gram": [
+            [
+              9,
+              -4,
+              -4,
+              -2
+            ],
+            [
+              -4,
+              11,
+              4,
+              4
+            ],
+            [
+              -4,
+              4,
+              15,
+              -4
+            ],
+            [
+              -2,
+              4,
+              -4,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 32,
+      "key": "R31",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        62,
+        63
+      ],
+      "det_primitive": 13924,
+      "square_det": true,
+      "det_square_root": 118,
+      "parity": "even",
+      "level_even_form": 118,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps); also P4 parent (level 118) of the Brandt P4 pair R5 (R124/R125)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[55, -7], content=198); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[55, -7] (scale 1/198) composed directly to native ids 62, 63; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 62,
+          "content": 1,
+          "det_primitive": 13924,
+          "primitive_parity": "even",
+          "level_even_form": 118,
+          "gram": [
+            [
+              6,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              -2
+            ],
+            [
+              0,
+              0,
+              -2,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 63,
+          "content": 1,
+          "det_primitive": 13924,
+          "primitive_parity": "even",
+          "level_even_form": 118,
+          "gram": [
+            [
+              6,
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              10,
+              -3,
+              3
+            ],
+            [
+              1,
+              -3,
+              14,
+              -5
+            ],
+            [
+              1,
+              3,
+              -5,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 33,
+      "key": "R32",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        64,
+        65
+      ],
+      "det_primitive": 16129,
+      "square_det": true,
+      "det_square_root": 127,
+      "parity": "even",
+      "level_even_form": 127,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[110, 13], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[110, 13] (scale 1/396) composed directly to native ids 64, 65; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 64,
+          "content": 1,
+          "det_primitive": 16129,
+          "primitive_parity": "even",
+          "level_even_form": 127,
+          "gram": [
+            [
+              8,
+              1,
+              3,
+              2
+            ],
+            [
+              1,
+              10,
+              0,
+              4
+            ],
+            [
+              3,
+              0,
+              14,
+              -1
+            ],
+            [
+              2,
+              4,
+              -1,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 65,
+          "content": 1,
+          "det_primitive": 16129,
+          "primitive_parity": "even",
+          "level_even_form": 127,
+          "gram": [
+            [
+              8,
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              10,
+              5,
+              2
+            ],
+            [
+              2,
+              5,
+              16,
+              -2
+            ],
+            [
+              3,
+              2,
+              -2,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 34,
+      "key": "R33",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        66,
+        67
+      ],
+      "det_primitive": 16641,
+      "square_det": true,
+      "det_square_root": 129,
+      "parity": "even",
+      "level_even_form": 387,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "as R26 (second smaller hyperplane pair, R112 commutator proof); dual DUAL.R33 = 387 R33^#",
+      "witness": "bot_work/round112/astra/theory_audit/NATIVE_BRANDT.json + BRANDT.json + README.md; fable522/r110/six_theory/S18_NEW_PAIRS.json; opus/r92/brandt/audit_odd_a1/cases/odd_43_3.json.gz",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (three-lineage all-degree proof replayed in pure stdlib: 81-residue identity on S18 M/3M + all 8 isotropic hyperplanes unimodularly bound to Opus odd_43_3 + exact B_7 commutator span + R112 H=[T,K] + scale-1 unimodular transfer to native ids 66, 67)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 66,
+          "content": 1,
+          "det_primitive": 16641,
+          "primitive_parity": "even",
+          "level_even_form": 387,
+          "gram": [
+            [
+              8,
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              12,
+              -2,
+              -3
+            ],
+            [
+              3,
+              -2,
+              14,
+              7
+            ],
+            [
+              3,
+              -3,
+              7,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 67,
+          "content": 1,
+          "det_primitive": 16641,
+          "primitive_parity": "even",
+          "level_even_form": 387,
+          "gram": [
+            [
+              8,
+              3,
+              2,
+              2
+            ],
+            [
+              3,
+              12,
+              5,
+              -2
+            ],
+            [
+              2,
+              5,
+              16,
+              -7
+            ],
+            [
+              2,
+              -2,
+              -7,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 35,
+      "key": "R34",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        68,
+        69
+      ],
+      "det_primitive": 17161,
+      "square_det": true,
+      "det_square_root": 131,
+      "parity": "odd",
+      "level_even_form": 524,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Brandt long cycle at 131 (order five): T3 plus the deck rotation, equality of finitely many matrix-power entries proves every n (R125). Odd extension of R89 (three choices; not inherited)",
+      "witness": "bot_work/round125/astra/brandt/CERT131.json + cert131.py + REVIEW.md; fable/r124/data/genus_131.json",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED_WITH_NOTE",
+      "review_verdict": "VERIFIED-WITH-NOTE (CERT131.json all-degree T3+deck spectral proof & 561-Gram reconstruction replayed in exact stdlib; scaled source 1/2 + unimodular map to native ids 68, 69 verified; genus targets independently from Fable R124 genus_131.json; note daughter ideal-basis generation itself is single-lineage Astra Sage cert131.py using R124-reviewed mechanism)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 68,
+          "content": 1,
+          "det_primitive": 17161,
+          "primitive_parity": "odd",
+          "level_even_form": 524,
+          "gram": [
+            [
+              9,
+              -3,
+              -3,
+              2
+            ],
+            [
+              -3,
+              11,
+              4,
+              -3
+            ],
+            [
+              -3,
+              4,
+              15,
+              3
+            ],
+            [
+              2,
+              -3,
+              3,
+              17
+            ]
+          ]
+        },
+        {
+          "id": 69,
+          "content": 1,
+          "det_primitive": 17161,
+          "primitive_parity": "odd",
+          "level_even_form": 524,
+          "gram": [
+            [
+              9,
+              1,
+              4,
+              0
+            ],
+            [
+              1,
+              11,
+              -1,
+              5
+            ],
+            [
+              4,
+              -1,
+              14,
+              -2
+            ],
+            [
+              0,
+              5,
+              -2,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 36,
+      "key": "R35",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        70,
+        71
+      ],
+      "det_primitive": 17405,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 295,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "cyclotomic-eleven family (R148 single placement)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (cyclotomic 11 st=[1, 0], content=1); bot_work/round114/astra/ELEVEN.md + eleven_review/REVIEW.md + NATIVE.json",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: cyclotomic-11 14,641-state F_11^4 residue proof AND R148 transport st=[1, 0] (scale 1) replayed directly to native ids 70, 71; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 70,
+          "content": 1,
+          "det_primitive": 17405,
+          "primitive_parity": "even",
+          "level_even_form": 295,
+          "gram": [
+            [
+              8,
+              -1,
+              2,
+              -2
+            ],
+            [
+              -1,
+              10,
+              -1,
+              -3
+            ],
+            [
+              2,
+              -1,
+              14,
+              -1
+            ],
+            [
+              -2,
+              -3,
+              -1,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 71,
+          "content": 1,
+          "det_primitive": 17405,
+          "primitive_parity": "even",
+          "level_even_form": 295,
+          "gram": [
+            [
+              8,
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              10,
+              -4,
+              3
+            ],
+            [
+              1,
+              -4,
+              16,
+              2
+            ],
+            [
+              1,
+              3,
+              2,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 37,
+      "key": "R36",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        72,
+        73
+      ],
+      "det_primitive": 17689,
+      "square_det": true,
+      "det_square_root": 133,
+      "parity": "even",
+      "level_even_form": 133,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "on a printed CS frame (R148 P1); also a Theorem G one-relation \"frame\" collapse (R126 ties, d=133, p=19, M=7); crossed tie 2Th_X = Th_Y + Th_Z at (361,7) (Opus R158) is a consequence, not a second source",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=36); CS Theorem 1 weights (1, 7, 19, 133) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 19, 133) (scale 1/12) and composed unimodular transfer to native ids 72, 73 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 72,
+          "content": 1,
+          "det_primitive": 17689,
+          "primitive_parity": "even",
+          "level_even_form": 133,
+          "gram": [
+            [
+              10,
+              4,
+              1,
+              1
+            ],
+            [
+              4,
+              12,
+              -3,
+              -2
+            ],
+            [
+              1,
+              -3,
+              14,
+              6
+            ],
+            [
+              1,
+              -2,
+              6,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 73,
+          "content": 1,
+          "det_primitive": 17689,
+          "primitive_parity": "even",
+          "level_even_form": 133,
+          "gram": [
+            [
+              10,
+              4,
+              3,
+              1
+            ],
+            [
+              4,
+              12,
+              3,
+              -2
+            ],
+            [
+              3,
+              3,
+              14,
+              5
+            ],
+            [
+              1,
+              -2,
+              5,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "key": "R37",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        74,
+        75
+      ],
+      "det_primitive": 18225,
+      "square_det": true,
+      "det_square_root": 135,
+      "parity": "even",
+      "level_even_form": 135,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS frame AND tensor-triple maps (R148 P2 T2): two proven descriptions",
+      "witness": "bot_work/round148/astra/TENSOR_MAPS.json + TENSOR225.json (M=[[2, 1], [1, 3]], members=[0, 1]) & PRINTED_FRAMES.json (CS weights (1, 3, 5, 15)); results/rank4-tensor-proof-package/TENSOR_TRIPLE_PROOF_PACKAGE.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: double-proved (both tensor-triple M=[[2, 1], [1, 3]] content 1 AND CS Theorem 1 weights (1, 3, 5, 15) scale 1/4) replayed to native ids 74, 75; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 74,
+          "content": 1,
+          "det_primitive": 18225,
+          "primitive_parity": "even",
+          "level_even_form": 135,
+          "gram": [
+            [
+              8,
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              12,
+              -1,
+              2
+            ],
+            [
+              1,
+              -1,
+              12,
+              -3
+            ],
+            [
+              1,
+              2,
+              -3,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 75,
+          "content": 1,
+          "det_primitive": 18225,
+          "primitive_parity": "even",
+          "level_even_form": 135,
+          "gram": [
+            [
+              8,
+              4,
+              0,
+              3
+            ],
+            [
+              4,
+              12,
+              -5,
+              -1
+            ],
+            [
+              0,
+              -5,
+              16,
+              8
+            ],
+            [
+              3,
+              -1,
+              8,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "key": "R38",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        76,
+        77
+      ],
+      "det_primitive": 19321,
+      "square_det": true,
+      "det_square_root": 139,
+      "parity": "even",
+      "level_even_form": 139,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "prime level 139: R126 tie not one-relation; cannot be placed at relative index three (R127); rigid at index 4..9 (R110); isolated (R148)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 76,
+          "content": 1,
+          "det_primitive": 19321,
+          "primitive_parity": "even",
+          "level_even_form": 139,
+          "gram": [
+            [
+              8,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              10,
+              -1,
+              -5
+            ],
+            [
+              4,
+              -1,
+              16,
+              1
+            ],
+            [
+              1,
+              -5,
+              1,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 77,
+          "content": 1,
+          "det_primitive": 19321,
+          "primitive_parity": "even",
+          "level_even_form": 139,
+          "gram": [
+            [
+              8,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              10,
+              4,
+              -2
+            ],
+            [
+              2,
+              4,
+              16,
+              1
+            ],
+            [
+              0,
+              -2,
+              1,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 40,
+      "key": "R39",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        78,
+        79
+      ],
+      "det_primitive": 21025,
+      "square_det": true,
+      "det_square_root": 145,
+      "parity": "even",
+      "level_even_form": 145,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "level 145: rigid at index 4..9; crossed tie at (841,5) (Opus R158) gives only a necessary condition (equal endpoint sums insufficient, R158 PRIME_ENDPOINTS)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 78,
+          "content": 1,
+          "det_primitive": 21025,
+          "primitive_parity": "even",
+          "level_even_form": 145,
+          "gram": [
+            [
+              10,
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              12,
+              -3,
+              4
+            ],
+            [
+              3,
+              -3,
+              14,
+              -2
+            ],
+            [
+              1,
+              4,
+              -2,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 79,
+          "content": 1,
+          "det_primitive": 21025,
+          "primitive_parity": "even",
+          "level_even_form": 145,
+          "gram": [
+            [
+              10,
+              1,
+              4,
+              4
+            ],
+            [
+              1,
+              12,
+              2,
+              5
+            ],
+            [
+              4,
+              2,
+              14,
+              1
+            ],
+            [
+              4,
+              5,
+              1,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 41,
+      "key": "R40",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        80,
+        81
+      ],
+      "det_primitive": 22801,
+      "square_det": true,
+      "det_square_root": 151,
+      "parity": "even",
+      "level_even_form": 151,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps); = Shiota 1991 q=151 pair (literature)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[154, -25], content=396); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[154, -25] (scale 1/396) composed directly to native ids 80, 81; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 80,
+          "content": 1,
+          "det_primitive": 22801,
+          "primitive_parity": "even",
+          "level_even_form": 151,
+          "gram": [
+            [
+              6,
+              2,
+              -1,
+              1
+            ],
+            [
+              2,
+              12,
+              5,
+              4
+            ],
+            [
+              -1,
+              5,
+              16,
+              6
+            ],
+            [
+              1,
+              4,
+              6,
+              28
+            ]
+          ]
+        },
+        {
+          "id": 81,
+          "content": 1,
+          "det_primitive": 22801,
+          "primitive_parity": "even",
+          "level_even_form": 151,
+          "gram": [
+            [
+              6,
+              0,
+              -2,
+              -3
+            ],
+            [
+              0,
+              12,
+              3,
+              4
+            ],
+            [
+              -2,
+              3,
+              14,
+              2
+            ],
+            [
+              -3,
+              4,
+              2,
+              28
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "key": "R41",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        82,
+        83
+      ],
+      "det_primitive": 23716,
+      "square_det": true,
+      "det_square_root": 154,
+      "parity": "even",
+      "level_even_form": 154,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "154^2 sporadic pair: Brandt good-operator forcing with the full normalizer in the Eichler order (7,22) (R154, retrospective); quaternion connecting ideals. Not the historical det-23716 example",
+      "witness": "bot_work/round154/astra/ARCHIVE_OPERATORS.json + NATIVE_7_22.json + ARITHMETIC.md; claude/brandt/data-7-22.json; bot_work/round158/astra/TWO_LINKS.json (separation from historical 23,716)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (B_3 commutant forcing on data-7-22.json, NATIVE_7_22.json unimodular binding to ids 82, 83, and weight-2 Sturm-bound theta equality through q^48 all replayed in pure stdlib; missing standalone ideal-basis/normalizer certificate joining data-7-22.json directly to native Grams, unlike the six R169 Brandt pairs)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 82,
+          "content": 1,
+          "det_primitive": 23716,
+          "primitive_parity": "even",
+          "level_even_form": 154,
+          "gram": [
+            [
+              8,
+              -1,
+              4,
+              -4
+            ],
+            [
+              -1,
+              12,
+              3,
+              6
+            ],
+            [
+              4,
+              3,
+              16,
+              -2
+            ],
+            [
+              -4,
+              6,
+              -2,
+              24
+            ]
+          ]
+        },
+        {
+          "id": 83,
+          "content": 1,
+          "det_primitive": 23716,
+          "primitive_parity": "even",
+          "level_even_form": 154,
+          "gram": [
+            [
+              8,
+              -1,
+              -1,
+              -2
+            ],
+            [
+              -1,
+              12,
+              6,
+              1
+            ],
+            [
+              -1,
+              6,
+              16,
+              -1
+            ],
+            [
+              -2,
+              1,
+              -1,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 43,
+      "key": "R42",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        84,
+        85
+      ],
+      "det_primitive": 24649,
+      "square_det": true,
+      "det_square_root": 157,
+      "parity": "even",
+      "level_even_form": 157,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "105 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[5, 31], content=4); RANK4-PENCIL-105-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[5, 31] (scale 1/4) composed directly to native ids 84, 85; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 84,
+          "content": 1,
+          "det_primitive": 24649,
+          "primitive_parity": "even",
+          "level_even_form": 157,
+          "gram": [
+            [
+              10,
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              12,
+              -2,
+              3
+            ],
+            [
+              2,
+              -2,
+              14,
+              -1
+            ],
+            [
+              4,
+              3,
+              -1,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 85,
+          "content": 1,
+          "det_primitive": 24649,
+          "primitive_parity": "even",
+          "level_even_form": 157,
+          "gram": [
+            [
+              10,
+              4,
+              5,
+              3
+            ],
+            [
+              4,
+              12,
+              7,
+              -2
+            ],
+            [
+              5,
+              7,
+              20,
+              6
+            ],
+            [
+              3,
+              -2,
+              6,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 44,
+      "key": "R43",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        86,
+        87
+      ],
+      "det_primitive": 24649,
+      "square_det": true,
+      "det_square_root": 157,
+      "parity": "even",
+      "level_even_form": 157,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "prime level 157: R126 tie not one-relation; rigid (R110); isolated (R148). The other det-24649 spectrum (entry 42) is on the 105 pencil",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 86,
+          "content": 1,
+          "det_primitive": 24649,
+          "primitive_parity": "even",
+          "level_even_form": 157,
+          "gram": [
+            [
+              10,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              12,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              14,
+              -1
+            ],
+            [
+              1,
+              1,
+              -1,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 87,
+          "content": 1,
+          "det_primitive": 24649,
+          "primitive_parity": "even",
+          "level_even_form": 157,
+          "gram": [
+            [
+              10,
+              4,
+              3,
+              3
+            ],
+            [
+              4,
+              12,
+              1,
+              -2
+            ],
+            [
+              3,
+              1,
+              16,
+              7
+            ],
+            [
+              3,
+              -2,
+              7,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 45,
+      "key": "R44",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        88,
+        89
+      ],
+      "det_primitive": 24964,
+      "square_det": true,
+      "det_square_root": 158,
+      "parity": "even",
+      "level_even_form": 158,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "principal CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90p st=[40, -9], content=15); claude/HULLS-VS-PRINTED-20261024.md; bot_work/round158/astra/PENCIL_EXCHANGE.json -> CS90([13, -1])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS90p map st=[40, -9] replayed AND independently proved as exact unique even sublattice of Astra-reviewed odd CS90([13, -1]) (bypassing 'Unreviewed' header on HULLS-VS-PRINTED-20261024.md); non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 88,
+          "content": 1,
+          "det_primitive": 24964,
+          "primitive_parity": "even",
+          "level_even_form": 158,
+          "gram": [
+            [
+              8,
+              2,
+              1,
+              3
+            ],
+            [
+              2,
+              12,
+              -1,
+              -1
+            ],
+            [
+              1,
+              -1,
+              14,
+              4
+            ],
+            [
+              3,
+              -1,
+              4,
+              22
+            ]
+          ]
+        },
+        {
+          "id": 89,
+          "content": 1,
+          "det_primitive": 24964,
+          "primitive_parity": "even",
+          "level_even_form": 158,
+          "gram": [
+            [
+              8,
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              12,
+              -4,
+              0
+            ],
+            [
+              0,
+              -4,
+              16,
+              6
+            ],
+            [
+              4,
+              0,
+              6,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 46,
+      "key": "R45",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        90,
+        91
+      ],
+      "det_primitive": 25137,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 1197,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "{3,19} relative-index-three family (Paper 2)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json ({3,19} st=[1, 1], content=14); bot_work/round134/astra/lead/PROOFS.md + minimum_reader.py",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: {3,19} exact binary-isometry & mod-7 orbit proof AND R148 transport st=[1, 1] (scale 1/14) replayed directly to native ids 90, 91; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 90,
+          "content": 1,
+          "det_primitive": 25137,
+          "primitive_parity": "even",
+          "level_even_form": 1197,
+          "gram": [
+            [
+              14,
+              7,
+              4,
+              -5
+            ],
+            [
+              7,
+              14,
+              5,
+              -1
+            ],
+            [
+              4,
+              5,
+              12,
+              2
+            ],
+            [
+              -5,
+              -1,
+              2,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 91,
+          "content": 1,
+          "det_primitive": 25137,
+          "primitive_parity": "even",
+          "level_even_form": 1197,
+          "gram": [
+            [
+              14,
+              7,
+              1,
+              5
+            ],
+            [
+              7,
+              14,
+              -4,
+              1
+            ],
+            [
+              1,
+              -4,
+              12,
+              4
+            ],
+            [
+              5,
+              1,
+              4,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 47,
+      "key": "R46",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        92,
+        93
+      ],
+      "det_primitive": 25600,
+      "square_det": true,
+      "det_square_root": 160,
+      "parity": "even",
+      "level_even_form": 160,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "105 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (105 st=[1, 0], content=1); RANK4-PENCIL-105-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed 105-pencil placement st=[1, 0] (scale 1) composed directly to native ids 92, 93; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 92,
+          "content": 1,
+          "det_primitive": 25600,
+          "primitive_parity": "even",
+          "level_even_form": 160,
+          "gram": [
+            [
+              8,
+              2,
+              1,
+              -3
+            ],
+            [
+              2,
+              12,
+              5,
+              -1
+            ],
+            [
+              1,
+              5,
+              16,
+              3
+            ],
+            [
+              -3,
+              -1,
+              3,
+              22
+            ]
+          ]
+        },
+        {
+          "id": 93,
+          "content": 1,
+          "det_primitive": 25600,
+          "primitive_parity": "even",
+          "level_even_form": 160,
+          "gram": [
+            [
+              8,
+              1,
+              -4,
+              3
+            ],
+            [
+              1,
+              12,
+              -3,
+              6
+            ],
+            [
+              -4,
+              -3,
+              16,
+              -1
+            ],
+            [
+              3,
+              6,
+              -1,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "key": "R47",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        94,
+        95
+      ],
+      "det_primitive": 26244,
+      "square_det": true,
+      "det_square_root": 162,
+      "parity": "even",
+      "level_even_form": 162,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "crossing of the sqrt22 and principal sqrt10 pencils at level 162 (germ = union of two planes): two proven descriptions",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[11, 2], CS90p st=[10, -1]); RANK4-PENCIL-2-11-PROOF.md; PENCIL_EXCHANGE.json (even sublattice of CS90 [21, -2])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: double-proved crossing (Astra-reviewed (2,11) pencil st=[11, 2] AND exact unique even sublattice of reviewed CS90 [21, -2]); exact unimodular maps to native ids 94, 95 and non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 94,
+          "content": 1,
+          "det_primitive": 26244,
+          "primitive_parity": "even",
+          "level_even_form": 162,
+          "gram": [
+            [
+              6,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              12,
+              -2,
+              2
+            ],
+            [
+              1,
+              -2,
+              14,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              28
+            ]
+          ]
+        },
+        {
+          "id": 95,
+          "content": 1,
+          "det_primitive": 26244,
+          "primitive_parity": "even",
+          "level_even_form": 162,
+          "gram": [
+            [
+              6,
+              2,
+              3,
+              0
+            ],
+            [
+              2,
+              12,
+              6,
+              -4
+            ],
+            [
+              3,
+              6,
+              18,
+              3
+            ],
+            [
+              0,
+              -4,
+              3,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 49,
+      "key": "R48",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        96,
+        97
+      ],
+      "det_primitive": 27556,
+      "square_det": true,
+      "det_square_root": 166,
+      "parity": "even",
+      "level_even_form": 166,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS90 sqrt10 pencil placement (R148)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (CS90 st=[16, -1], content=1); RANK4-CS90-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed CS90 pencil placement st=[16, -1] (scale 1) composed directly to native ids 96, 97; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 96,
+          "content": 1,
+          "det_primitive": 27556,
+          "primitive_parity": "even",
+          "level_even_form": 166,
+          "gram": [
+            [
+              10,
+              2,
+              1,
+              3
+            ],
+            [
+              2,
+              14,
+              5,
+              1
+            ],
+            [
+              1,
+              5,
+              14,
+              -2
+            ],
+            [
+              3,
+              1,
+              -2,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 97,
+          "content": 1,
+          "det_primitive": 27556,
+          "primitive_parity": "even",
+          "level_even_form": 166,
+          "gram": [
+            [
+              10,
+              5,
+              5,
+              2
+            ],
+            [
+              5,
+              14,
+              -1,
+              -3
+            ],
+            [
+              5,
+              -1,
+              18,
+              -5
+            ],
+            [
+              2,
+              -3,
+              -5,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 50,
+      "key": "R49",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        98,
+        99
+      ],
+      "det_primitive": 27556,
+      "square_det": true,
+      "det_square_root": 166,
+      "parity": "even",
+      "level_even_form": 166,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "G(83,1) pair: mixed t_3 / S transfer special to 83 (Proposition E83, hand proof R88). Theorem G does not apply",
+      "witness": "fable523/r88/marked_neighbors/NEIGHBOR_NOTES.txt (Prop E83) + OUT_PAIRDIAG_83.json + fpc2/OUT_FPC_83.json; bot_work/round88/relay/Opus_R88_NOTE_13.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (Proposition E83 rows (1)-(3) replayed verbatim on OUT_PAIRDIAG_83.json, OUT_FPC_83.json Hessians unimodularly bound to native ids 98, 99, and weight-2 Sturm-bound theta equality through q^42 verified; missing independent/standalone quaternion ideal-basis certificate deriving the p=83 tree/translate table directly)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 98,
+          "content": 1,
+          "det_primitive": 27556,
+          "primitive_parity": "even",
+          "level_even_form": 166,
+          "gram": [
+            [
+              8,
+              1,
+              4,
+              1
+            ],
+            [
+              1,
+              12,
+              0,
+              6
+            ],
+            [
+              4,
+              0,
+              16,
+              2
+            ],
+            [
+              1,
+              6,
+              2,
+              24
+            ]
+          ]
+        },
+        {
+          "id": 99,
+          "content": 1,
+          "det_primitive": 27556,
+          "primitive_parity": "even",
+          "level_even_form": 166,
+          "gram": [
+            [
+              8,
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              12,
+              3,
+              -3
+            ],
+            [
+              3,
+              3,
+              16,
+              4
+            ],
+            [
+              3,
+              -3,
+              4,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 51,
+      "key": "R50",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        100,
+        101
+      ],
+      "det_primitive": 29584,
+      "square_det": true,
+      "det_square_root": 172,
+      "parity": "even",
+      "level_even_form": 172,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "level-4 Psi relation with Frobenius interchange at 43, all coefficients (Fable523 R83). Theorem G does not apply",
+      "witness": "fable523/r83/psi_mechanism/CERT_43_r2.json + verify_psi_cert.py",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (self-contained literal quaternion switching certificate CERT_43_r2.json V1-V5 replayed in exact stdlib arithmetic; scale 1 + unimodular transfer to native ids 100, 101; note R81/R83 prose hand notes remain unread, not needed for literal certificate equality)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 100,
+          "content": 1,
+          "det_primitive": 29584,
+          "primitive_parity": "even",
+          "level_even_form": 172,
+          "gram": [
+            [
+              12,
+              1,
+              4,
+              2
+            ],
+            [
+              1,
+              14,
+              6,
+              -4
+            ],
+            [
+              4,
+              6,
+              16,
+              0
+            ],
+            [
+              2,
+              -4,
+              0,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 101,
+          "content": 1,
+          "det_primitive": 29584,
+          "primitive_parity": "even",
+          "level_even_form": 172,
+          "gram": [
+            [
+              12,
+              5,
+              2,
+              1
+            ],
+            [
+              5,
+              14,
+              -3,
+              4
+            ],
+            [
+              2,
+              -3,
+              16,
+              -7
+            ],
+            [
+              1,
+              4,
+              -7,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "key": "R51",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        102,
+        103
+      ],
+      "det_primitive": 30625,
+      "square_det": true,
+      "det_square_root": 175,
+      "parity": "even",
+      "level_even_form": 175,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed CS frames, two trace-free directions (R148 P2)",
+      "witness": "bot_work/round148/astra/PRINTED_FRAMES.json (id=51); CS Theorem 1 weights (1, 7, 25, 175) (scale 1/12)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed (144-coset bijection); exact weights (1, 7, 25, 175) (scale 1/12) and composed unimodular transfer to native ids 102, 103 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 102,
+          "content": 1,
+          "det_primitive": 30625,
+          "primitive_parity": "even",
+          "level_even_form": 175,
+          "gram": [
+            [
+              12,
+              4,
+              2,
+              3
+            ],
+            [
+              4,
+              12,
+              -3,
+              -2
+            ],
+            [
+              2,
+              -3,
+              18,
+              7
+            ],
+            [
+              3,
+              -2,
+              7,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 103,
+          "content": 1,
+          "det_primitive": 30625,
+          "primitive_parity": "even",
+          "level_even_form": 175,
+          "gram": [
+            [
+              12,
+              4,
+              2,
+              3
+            ],
+            [
+              4,
+              12,
+              -3,
+              4
+            ],
+            [
+              2,
+              -3,
+              18,
+              -6
+            ],
+            [
+              3,
+              4,
+              -6,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 53,
+      "key": "R52",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        104,
+        105
+      ],
+      "det_primitive": 31684,
+      "square_det": true,
+      "det_square_root": 178,
+      "parity": "even",
+      "level_even_form": 178,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "(2,11) / sqrt22 pencil placement (R148 native pencil maps)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (2-11 st=[55, 2], content=198); RANK4-PENCIL-2-11-PROOF.md",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: Astra-reviewed (2,11) pencil placement st=[55, 2] (scale 1/198) composed directly to native ids 104, 105; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 104,
+          "content": 1,
+          "det_primitive": 31684,
+          "primitive_parity": "even",
+          "level_even_form": 178,
+          "gram": [
+            [
+              10,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              14,
+              4,
+              -1
+            ],
+            [
+              1,
+              4,
+              14,
+              1
+            ],
+            [
+              0,
+              -1,
+              1,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 105,
+          "content": 1,
+          "det_primitive": 31684,
+          "primitive_parity": "even",
+          "level_even_form": 178,
+          "gram": [
+            [
+              10,
+              3,
+              2,
+              5
+            ],
+            [
+              3,
+              14,
+              1,
+              4
+            ],
+            [
+              2,
+              1,
+              14,
+              -3
+            ],
+            [
+              5,
+              4,
+              -3,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 54,
+      "key": "R53",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        106,
+        107
+      ],
+      "det_primitive": 32761,
+      "square_det": true,
+      "det_square_root": 181,
+      "parity": "even",
+      "level_even_form": 181,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "prime level 181: R126 tie not one-relation; rigid (R110); isolated (R148)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 106,
+          "content": 1,
+          "det_primitive": 32761,
+          "primitive_parity": "even",
+          "level_even_form": 181,
+          "gram": [
+            [
+              8,
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              12,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              16,
+              -1
+            ],
+            [
+              2,
+              3,
+              -1,
+              24
+            ]
+          ]
+        },
+        {
+          "id": 107,
+          "content": 1,
+          "det_primitive": 32761,
+          "primitive_parity": "even",
+          "level_even_form": 181,
+          "gram": [
+            [
+              8,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              12,
+              5,
+              2
+            ],
+            [
+              2,
+              5,
+              18,
+              -3
+            ],
+            [
+              1,
+              2,
+              -3,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 55,
+      "key": "R54",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        108,
+        109
+      ],
+      "det_primitive": 32805,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 405,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Q(sqrt61) index-three pencil; dual = register pair 236 (outside window)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (61 st=[1, 0], content=1); bot_work/round113/astra/field/PROOF.md + verify_norm.py",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: sqrt(61) finite-shell proof (verify_norm.py, 6,561 mod-9 states + G,R,sigma identities) AND R148 transport st=[1, 0] (scale 1) replayed directly to native ids 108, 109; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 108,
+          "content": 1,
+          "det_primitive": 32805,
+          "primitive_parity": "even",
+          "level_even_form": 405,
+          "gram": [
+            [
+              10,
+              4,
+              3,
+              2
+            ],
+            [
+              4,
+              14,
+              -3,
+              1
+            ],
+            [
+              3,
+              -3,
+              18,
+              -6
+            ],
+            [
+              2,
+              1,
+              -6,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 109,
+          "content": 1,
+          "det_primitive": 32805,
+          "primitive_parity": "even",
+          "level_even_form": 405,
+          "gram": [
+            [
+              10,
+              1,
+              4,
+              -1
+            ],
+            [
+              1,
+              14,
+              -2,
+              1
+            ],
+            [
+              4,
+              -2,
+              16,
+              -7
+            ],
+            [
+              -1,
+              1,
+              -7,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "key": "R55",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        110,
+        111
+      ],
+      "det_primitive": 32805,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 405,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Q(sqrt61) pencil (least primitive even sqrt61 pair); dual = register pair 237 (outside window)",
+      "witness": "bot_work/round148/astra/PENCIL_MAPS.json (61 st=[0, 1], content=1); bot_work/round113/astra/field/PROOF.md + verify_norm.py",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: sqrt(61) finite-shell proof (verify_norm.py, 6,561 mod-9 states + G,R,sigma identities) AND R148 transport st=[0, 1] (scale 1) replayed directly to native ids 110, 111; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 110,
+          "content": 1,
+          "det_primitive": 32805,
+          "primitive_parity": "even",
+          "level_even_form": 405,
+          "gram": [
+            [
+              6,
+              -1,
+              3,
+              0
+            ],
+            [
+              -1,
+              12,
+              -3,
+              2
+            ],
+            [
+              3,
+              -3,
+              18,
+              3
+            ],
+            [
+              0,
+              2,
+              3,
+              30
+            ]
+          ]
+        },
+        {
+          "id": 111,
+          "content": 1,
+          "det_primitive": 32805,
+          "primitive_parity": "even",
+          "level_even_form": 405,
+          "gram": [
+            [
+              6,
+              0,
+              -1,
+              -2
+            ],
+            [
+              0,
+              12,
+              -1,
+              1
+            ],
+            [
+              -1,
+              -1,
+              16,
+              -2
+            ],
+            [
+              -2,
+              1,
+              -2,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 57,
+      "key": "R56",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        112,
+        113
+      ],
+      "det_primitive": 34969,
+      "square_det": true,
+      "det_square_root": 187,
+      "parity": "even",
+      "level_even_form": 187,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "level 187 = 11*17: R126 tie (p=17, M=11) not one-relation; rigid (R110); isolated (R148); THETA16 pair",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 Grok Build; second implementation L-Claude)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 112,
+          "content": 1,
+          "det_primitive": 34969,
+          "primitive_parity": "even",
+          "level_even_form": 187,
+          "gram": [
+            [
+              12,
+              1,
+              5,
+              5
+            ],
+            [
+              1,
+              14,
+              3,
+              6
+            ],
+            [
+              5,
+              3,
+              16,
+              2
+            ],
+            [
+              5,
+              6,
+              2,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 113,
+          "content": 1,
+          "det_primitive": 34969,
+          "primitive_parity": "even",
+          "level_even_form": 187,
+          "gram": [
+            [
+              12,
+              2,
+              4,
+              1
+            ],
+            [
+              2,
+              14,
+              -3,
+              -5
+            ],
+            [
+              4,
+              -3,
+              16,
+              4
+            ],
+            [
+              1,
+              -5,
+              4,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 58,
+      "key": "K7.637",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        923,
+        924
+      ],
+      "det_primitive": 31213,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "odd",
+      "level_even_form": 2548,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "K7.637: index-seven children of parent G(t) at t=9 (det 637); printed CS weights (7,12t-17,49,1)/12 transported along the fixed inclusions, all real t>17/12; global fibre 2 classes (Astra R156)",
+      "witness": "bot_work/round156/astra/SEVEN_LINE.json + FINAL_LINES.json; CS Theorem 1 weights (7,91,49,1)/12",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed from first principles (144-coset profile bijection); exact weights (7,91,49,1)/12 and unimodular transfer to native ids 923, 924 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 923,
+          "content": 1,
+          "det_primitive": 31213,
+          "primitive_parity": "odd",
+          "level_even_form": 2548,
+          "gram": [
+            [
+              12,
+              3,
+              -1,
+              5
+            ],
+            [
+              3,
+              13,
+              5,
+              3
+            ],
+            [
+              -1,
+              5,
+              17,
+              6
+            ],
+            [
+              5,
+              3,
+              6,
+              19
+            ]
+          ]
+        },
+        {
+          "id": 924,
+          "content": 1,
+          "det_primitive": 31213,
+          "primitive_parity": "odd",
+          "level_even_form": 2548,
+          "gram": [
+            [
+              12,
+              3,
+              -5,
+              -1
+            ],
+            [
+              3,
+              13,
+              4,
+              -2
+            ],
+            [
+              -5,
+              4,
+              19,
+              -6
+            ],
+            [
+              -1,
+              -2,
+              -6,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 59,
+      "key": "D2.R41.14.15",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1301,
+        1302
+      ],
+      "det_primitive": 5929,
+      "square_det": true,
+      "det_square_root": 77,
+      "parity": "odd",
+      "level_even_form": 308,
+      "kind": "DERIVED",
+      "parent": "R41",
+      "parent_out_of_window_det": null,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R41: equality inherited in every degree; parent forcing proof (R154). Complete fibre 2 classes (R158)",
+      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json; parent R41 (register ids [82, 83])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (inherited from parent R41: exact index-2 even sublattice binding to native R41, elementary D_2, and R158 unique-shadow theorem (r=1 mark per side) all verified in pure stdlib; overall certainty bounded by parent R41's missing standalone quaternion ideal-basis certificate)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1301,
+          "content": 1,
+          "det_primitive": 5929,
+          "primitive_parity": "odd",
+          "level_even_form": 308,
+          "gram": [
+            [
+              8,
+              0,
+              -4,
+              1
+            ],
+            [
+              0,
+              9,
+              -2,
+              -1
+            ],
+            [
+              -4,
+              -2,
+              11,
+              4
+            ],
+            [
+              1,
+              -1,
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "id": 1302,
+          "content": 1,
+          "det_primitive": 5929,
+          "primitive_parity": "odd",
+          "level_even_form": 308,
+          "gram": [
+            [
+              8,
+              3,
+              3,
+              1
+            ],
+            [
+              3,
+              9,
+              2,
+              3
+            ],
+            [
+              3,
+              2,
+              11,
+              -3
+            ],
+            [
+              1,
+              3,
+              -3,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "key": "ODD.R44.1.1",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1303,
+        1304
+      ],
+      "det_primitive": 6241,
+      "square_det": true,
+      "det_square_root": 79,
+      "parity": "odd",
+      "level_even_form": 316,
+      "kind": "DERIVED",
+      "parent": "R44",
+      "parent_out_of_window_det": null,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R44: equality inherited in every degree; parent on principal CS90; the key itself lies on the CS90 sqrt10 pencil. Complete fibre 2 classes (R158)",
+      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (direct CS90 st=[13, -1], scale 1); parent R44 (register ids [88, 89])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[13, -1] with exact scale 1 and unimodular transfer to native ids 1303, 1304; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R44)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1303,
+          "content": 1,
+          "det_primitive": 6241,
+          "primitive_parity": "odd",
+          "level_even_form": 316,
+          "gram": [
+            [
+              7,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              8,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              11,
+              -1
+            ],
+            [
+              0,
+              2,
+              -1,
+              12
+            ]
+          ]
+        },
+        {
+          "id": 1304,
+          "content": 1,
+          "det_primitive": 6241,
+          "primitive_parity": "odd",
+          "level_even_form": 316,
+          "gram": [
+            [
+              7,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              8,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              12,
+              -2
+            ],
+            [
+              2,
+              2,
+              -2,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 61,
+      "key": "D2.R49.13.15",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1305,
+        1306
+      ],
+      "det_primitive": 6889,
+      "square_det": true,
+      "det_square_root": 83,
+      "parity": "odd",
+      "level_even_form": 332,
+      "kind": "DERIVED",
+      "parent": "R49",
+      "parent_out_of_window_det": null,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R49: equality inherited in every degree; parent Proposition E83. Complete fibre 2 classes (R158)",
+      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + TWO_LINKS.json; parent R49 (register ids [98, 99])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "PARTIAL",
+      "review_verdict": "PARTIAL (inherited from parent R49: exact index-2 even sublattice binding to native R49, elementary D_2, and R158 unique-shadow theorem (r=1 mark per side) all verified in pure stdlib; overall certainty bounded by parent R49's missing standalone quaternion ideal-basis certificate)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1305,
+          "content": 1,
+          "det_primitive": 6889,
+          "primitive_parity": "odd",
+          "level_even_form": 332,
+          "gram": [
+            [
+              8,
+              -2,
+              2,
+              1
+            ],
+            [
+              -2,
+              9,
+              2,
+              -3
+            ],
+            [
+              2,
+              2,
+              11,
+              -3
+            ],
+            [
+              1,
+              -3,
+              -3,
+              12
+            ]
+          ]
+        },
+        {
+          "id": 1306,
+          "content": 1,
+          "det_primitive": 6889,
+          "primitive_parity": "odd",
+          "level_even_form": 332,
+          "gram": [
+            [
+              8,
+              -3,
+              -2,
+              0
+            ],
+            [
+              -3,
+              9,
+              -2,
+              -3
+            ],
+            [
+              -2,
+              -2,
+              12,
+              5
+            ],
+            [
+              0,
+              -3,
+              5,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 62,
+      "key": "D2.R78.8.10",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1307,
+        1308
+      ],
+      "det_primitive": 14161,
+      "square_det": true,
+      "det_square_root": 119,
+      "parity": "odd",
+      "level_even_form": 476,
+      "kind": "DERIVED",
+      "parent": "R78",
+      "parent_out_of_window_det": 56644,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R78: equality inherited in every degree; parent R78 (det 56,644, outside window) has only a Sturm certificate (R126 d=238 not one-relation). Complete fibre 2 classes (R158)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 L-Claude items 1-2)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1307,
+          "content": 1,
+          "det_primitive": 14161,
+          "primitive_parity": "odd",
+          "level_even_form": 476,
+          "gram": [
+            [
+              7,
+              -2,
+              3,
+              -2
+            ],
+            [
+              -2,
+              12,
+              3,
+              6
+            ],
+            [
+              3,
+              3,
+              13,
+              -2
+            ],
+            [
+              -2,
+              6,
+              -2,
+              21
+            ]
+          ]
+        },
+        {
+          "id": 1308,
+          "content": 1,
+          "det_primitive": 14161,
+          "primitive_parity": "odd",
+          "level_even_form": 476,
+          "gram": [
+            [
+              7,
+              3,
+              3,
+              -2
+            ],
+            [
+              3,
+              12,
+              -4,
+              3
+            ],
+            [
+              3,
+              -4,
+              15,
+              2
+            ],
+            [
+              -2,
+              3,
+              2,
+              21
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 63,
+      "key": "ODD.R93.1.1",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1309,
+        1310
+      ],
+      "det_primitive": 18225,
+      "square_det": true,
+      "det_square_root": 135,
+      "parity": "odd",
+      "level_even_form": 540,
+      "kind": "DERIVED",
+      "parent": "R93",
+      "parent_out_of_window_det": null,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R93: equality inherited in every degree; parent R93 (det 72,900) on principal CS90 (R113); key on CS90. Complete fibre 2 classes (R158)",
+      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (direct CS90 st=[15, -1], scale 1); parent R93 (register ids [186, 187])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[15, -1] with exact scale 1 and unimodular transfer to native ids 1309, 1310; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R93)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1309,
+          "content": 1,
+          "det_primitive": 18225,
+          "primitive_parity": "odd",
+          "level_even_form": 540,
+          "gram": [
+            [
+              9,
+              1,
+              2,
+              -2
+            ],
+            [
+              1,
+              12,
+              4,
+              2
+            ],
+            [
+              2,
+              4,
+              13,
+              -1
+            ],
+            [
+              -2,
+              2,
+              -1,
+              16
+            ]
+          ]
+        },
+        {
+          "id": 1310,
+          "content": 1,
+          "det_primitive": 18225,
+          "primitive_parity": "odd",
+          "level_even_form": 540,
+          "gram": [
+            [
+              9,
+              4,
+              4,
+              2
+            ],
+            [
+              4,
+              12,
+              5,
+              4
+            ],
+            [
+              4,
+              5,
+              16,
+              -4
+            ],
+            [
+              2,
+              4,
+              -4,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "key": "ODD.R107.1.1",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1311,
+        1312
+      ],
+      "det_primitive": 22801,
+      "square_det": true,
+      "det_square_root": 151,
+      "parity": "odd",
+      "level_even_form": 604,
+      "kind": "DERIVED",
+      "parent": "R107",
+      "parent_out_of_window_det": null,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R107: equality inherited in every degree; parent R107 (det 91,204) on principal CS90 / Theorem G; key on CS90. Complete fibre 2 classes (R158)",
+      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (direct CS90 st=[31, -3], scale 1); parent R107 (register ids [214, 215])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (double-proved in pure stdlib: (i) direct placement into Astra-reviewed CS90 pencil at st=[31, -3] with exact scale 1 and unimodular transfer to native ids 1311, 1312; (ii) exact R158 unique-shadow (r=1) index-2 odd extension from parent R107)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1311,
+          "content": 1,
+          "det_primitive": 22801,
+          "primitive_parity": "odd",
+          "level_even_form": 604,
+          "gram": [
+            [
+              8,
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              13,
+              6,
+              2
+            ],
+            [
+              2,
+              6,
+              15,
+              -2
+            ],
+            [
+              1,
+              2,
+              -2,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 1312,
+          "content": 1,
+          "det_primitive": 22801,
+          "primitive_parity": "odd",
+          "level_even_form": 604,
+          "gram": [
+            [
+              8,
+              -3,
+              2,
+              -3
+            ],
+            [
+              -3,
+              13,
+              5,
+              -4
+            ],
+            [
+              2,
+              5,
+              16,
+              -8
+            ],
+            [
+              -3,
+              -4,
+              -8,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 65,
+      "key": "D2.R112.8.10",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1313,
+        1314
+      ],
+      "det_primitive": 25921,
+      "square_det": true,
+      "det_square_root": 161,
+      "parity": "odd",
+      "level_even_form": 644,
+      "kind": "DERIVED",
+      "parent": "R112",
+      "parent_out_of_window_det": 103684,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R112: equality inherited in every degree; parent R112 (det 103,684) Sturm only (R126 d=322 not one-relation). Complete fibre 2 classes (R158)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 L-Claude items 1-2)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1313,
+          "content": 1,
+          "det_primitive": 25921,
+          "primitive_parity": "odd",
+          "level_even_form": 644,
+          "gram": [
+            [
+              9,
+              -3,
+              -4,
+              -4
+            ],
+            [
+              -3,
+              12,
+              -4,
+              -3
+            ],
+            [
+              -4,
+              -4,
+              19,
+              -1
+            ],
+            [
+              -4,
+              -3,
+              -1,
+              23
+            ]
+          ]
+        },
+        {
+          "id": 1314,
+          "content": 1,
+          "det_primitive": 25921,
+          "primitive_parity": "odd",
+          "level_even_form": 644,
+          "gram": [
+            [
+              9,
+              -1,
+              3,
+              -2
+            ],
+            [
+              -1,
+              12,
+              2,
+              -4
+            ],
+            [
+              3,
+              2,
+              15,
+              -3
+            ],
+            [
+              -2,
+              -4,
+              -3,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 66,
+      "key": "ODD.R120.1.1",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1315,
+        1316
+      ],
+      "det_primitive": 29929,
+      "square_det": true,
+      "det_square_root": 173,
+      "parity": "odd",
+      "level_even_form": 692,
+      "kind": "DERIVED",
+      "parent": "R120",
+      "parent_out_of_window_det": null,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of R120: equality inherited in every degree; parent R120 (det 119,716) on printed CS90; key on principal CS90. Complete fibre 2 classes (R158)",
+      "witness": "bot_work/round158/astra/ODD_EXTENSIONS.md + PENCIL_EXCHANGE.json (CS90p st=[35, -6]); parent R120 in Astra-reviewed CS90 (R148 PENCIL_MAPS st=[34, -3], register ids [240, 241])",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED (exact R158 unique-shadow (r=1, elementary D_2) index-2 odd extension from Astra-reviewed CS90 parent R120 (out-of-window det 119716, verified in register & PENCIL_MAPS), plus direct CS90p placement at st=[35, -6] scale 1/15)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1315,
+          "content": 1,
+          "det_primitive": 29929,
+          "primitive_parity": "odd",
+          "level_even_form": 692,
+          "gram": [
+            [
+              7,
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              13,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              14,
+              -4
+            ],
+            [
+              1,
+              0,
+              -4,
+              26
+            ]
+          ]
+        },
+        {
+          "id": 1316,
+          "content": 1,
+          "det_primitive": 29929,
+          "primitive_parity": "odd",
+          "level_even_form": 692,
+          "gram": [
+            [
+              7,
+              3,
+              1,
+              -2
+            ],
+            [
+              3,
+              13,
+              4,
+              -1
+            ],
+            [
+              1,
+              4,
+              16,
+              6
+            ],
+            [
+              -2,
+              -1,
+              6,
+              28
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 67,
+      "key": "ODD.B3.98.1.1.1",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        1415,
+        1416
+      ],
+      "det_primitive": 21609,
+      "square_det": true,
+      "det_square_root": 147,
+      "parity": "odd",
+      "level_even_form": 588,
+      "kind": "DERIVED",
+      "parent": "B3.98.1",
+      "parent_out_of_window_det": 86436,
+      "mechanism": "odd index-two extension with one choice per side (unique shadow) of B3.98.1: equality inherited in every degree; parent B3.98.1 (det 86,436) realized only as connecting-ideal products in Eichler order (3,98); isolated. Complete fibre 2 classes (R158)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R169_TEAM_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "TEAM-ACCEPTED (R169 L-Claude items 1-2)",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 1415,
+          "content": 1,
+          "det_primitive": 21609,
+          "primitive_parity": "odd",
+          "level_even_form": 588,
+          "gram": [
+            [
+              7,
+              1,
+              -1,
+              -2
+            ],
+            [
+              1,
+              11,
+              -2,
+              1
+            ],
+            [
+              -1,
+              -2,
+              14,
+              2
+            ],
+            [
+              -2,
+              1,
+              2,
+              22
+            ]
+          ]
+        },
+        {
+          "id": 1416,
+          "content": 1,
+          "det_primitive": 21609,
+          "primitive_parity": "odd",
+          "level_even_form": 588,
+          "gram": [
+            [
+              7,
+              2,
+              1,
+              -1
+            ],
+            [
+              2,
+              11,
+              -4,
+              -3
+            ],
+            [
+              1,
+              -4,
+              16,
+              5
+            ],
+            [
+              -1,
+              -3,
+              5,
+              23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 68,
+      "key": "CS166.0",
+      "origin": "R169 ledger (68 registered spectra)",
+      "register_ids": [
+        3594,
+        3595
+      ],
+      "det_primitive": 24057,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 891,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "CS166.0: printed CS double of the R166 fixed-level panel 2^j 3^k 11 (680 printed doubles), square class 33",
+      "witness": "bot_work/round166/astra/LEVEL_INPUTS.json[5] + printed.py + fibres/i0005.json; CS Theorem 1 weights x=[18,54,162,198] (ratio 1:3:9:11)",
+      "binding": null,
+      "review_tier": "R178_AUDITED_INHERITED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: CS Theorem 1 replayed from first principles; exact weights x=[18,54,162,198] (scale 1/72 -> primitive) and unimodular transfer to native ids 3594, 3595 verified; non-isometry verified.",
+      "r178_note": null,
+      "fibre_evidence": "68 named spectra through determinant 35,000, each a complete fibre of exactly two classes (R159 and R166 fibre determinations; unchanged)",
+      "members": [
+        {
+          "id": 3594,
+          "content": 1,
+          "det_primitive": 24057,
+          "primitive_parity": "even",
+          "level_even_form": 891,
+          "gram": [
+            [
+              8,
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              12,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              16,
+              -4
+            ],
+            [
+              1,
+              3,
+              -4,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 3595,
+          "content": 1,
+          "det_primitive": 24057,
+          "primitive_parity": "even",
+          "level_even_form": 891,
+          "gram": [
+            [
+              8,
+              2,
+              -2,
+              1
+            ],
+            [
+              2,
+              12,
+              3,
+              2
+            ],
+            [
+              -2,
+              3,
+              18,
+              -5
+            ],
+            [
+              1,
+              2,
+              -5,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 69,
+      "key": "N174.24037.4927_4928",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        4927,
+        4928
+      ],
+      "det_primitive": 24037,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 559,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "Q(sqrt13) index-three pencil (\"thirteen\" chart 0, weights (1,2))",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R174_LEAD_CHECKED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 4927,
+          "content": 1,
+          "det_primitive": 24037,
+          "primitive_parity": "even",
+          "level_even_form": 559,
+          "gram": [
+            [
+              8,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              14,
+              -6,
+              1
+            ],
+            [
+              -1,
+              -6,
+              16,
+              4
+            ],
+            [
+              -1,
+              1,
+              4,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 4928,
+          "content": 1,
+          "det_primitive": 24037,
+          "primitive_parity": "even",
+          "level_even_form": 559,
+          "gram": [
+            [
+              8,
+              3,
+              -3,
+              0
+            ],
+            [
+              3,
+              14,
+              -7,
+              -6
+            ],
+            [
+              -3,
+              -7,
+              18,
+              9
+            ],
+            [
+              0,
+              -6,
+              9,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "key": "N174.25205.4929_4930",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        4929,
+        4930
+      ],
+      "det_primitive": 25205,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 355,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "cyclotomic-eleven family (\"eleven\" chart 0, weights (1,2))",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R174_LEAD_CHECKED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 4929,
+          "content": 1,
+          "det_primitive": 25205,
+          "primitive_parity": "even",
+          "level_even_form": 355,
+          "gram": [
+            [
+              10,
+              -5,
+              2,
+              -4
+            ],
+            [
+              -5,
+              14,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              16,
+              3
+            ],
+            [
+              -4,
+              0,
+              3,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 4930,
+          "content": 1,
+          "det_primitive": 25205,
+          "primitive_parity": "even",
+          "level_even_form": 355,
+          "gram": [
+            [
+              10,
+              4,
+              -1,
+              2
+            ],
+            [
+              4,
+              14,
+              1,
+              -5
+            ],
+            [
+              -1,
+              1,
+              14,
+              -2
+            ],
+            [
+              2,
+              -5,
+              -2,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "key": "N174.31185.4971_4972",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        4971,
+        4972
+      ],
+      "det_primitive": 31185,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 3465,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed Conway-Sloane weights (1,5,7,11), content 4",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R174_LEAD_CHECKED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 4971,
+          "content": 1,
+          "det_primitive": 31185,
+          "primitive_parity": "even",
+          "level_even_form": 3465,
+          "gram": [
+            [
+              8,
+              -4,
+              3,
+              0
+            ],
+            [
+              -4,
+              16,
+              4,
+              -1
+            ],
+            [
+              3,
+              4,
+              20,
+              7
+            ],
+            [
+              0,
+              -1,
+              7,
+              20
+            ]
+          ]
+        },
+        {
+          "id": 4972,
+          "content": 1,
+          "det_primitive": 31185,
+          "primitive_parity": "even",
+          "level_even_form": 3465,
+          "gram": [
+            [
+              8,
+              -2,
+              -2,
+              -1
+            ],
+            [
+              -2,
+              16,
+              3,
+              6
+            ],
+            [
+              -2,
+              3,
+              16,
+              8
+            ],
+            [
+              -1,
+              6,
+              8,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 72,
+      "key": "N174.32805.5165_5166",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        5165,
+        5166
+      ],
+      "det_primitive": 32805,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "odd",
+      "level_even_form": 1620,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed Conway-Sloane weights (1,3,9,15), content 4",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R174_LEAD_CHECKED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 5165,
+          "content": 1,
+          "det_primitive": 32805,
+          "primitive_parity": "odd",
+          "level_even_form": 1620,
+          "gram": [
+            [
+              9,
+              -3,
+              3,
+              3
+            ],
+            [
+              -3,
+              13,
+              2,
+              -4
+            ],
+            [
+              3,
+              2,
+              19,
+              7
+            ],
+            [
+              3,
+              -4,
+              7,
+              22
+            ]
+          ]
+        },
+        {
+          "id": 5166,
+          "content": 1,
+          "det_primitive": 32805,
+          "primitive_parity": "odd",
+          "level_even_form": 1620,
+          "gram": [
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              -1,
+              -2
+            ],
+            [
+              0,
+              -1,
+              16,
+              -4
+            ],
+            [
+              0,
+              -2,
+              -4,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "key": "N174.34048.4973_4974",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        4973,
+        4974
+      ],
+      "det_primitive": 34048,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 2128,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed Conway-Sloane weights (1,4,7,76), content 6",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R174_LEAD_CHECKED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 4973,
+          "content": 1,
+          "det_primitive": 34048,
+          "primitive_parity": "even",
+          "level_even_form": 2128,
+          "gram": [
+            [
+              10,
+              -2,
+              -1,
+              -2
+            ],
+            [
+              -2,
+              16,
+              6,
+              -2
+            ],
+            [
+              -1,
+              6,
+              16,
+              -5
+            ],
+            [
+              -2,
+              -2,
+              -5,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 4974,
+          "content": 1,
+          "det_primitive": 34048,
+          "primitive_parity": "even",
+          "level_even_form": 2128,
+          "gram": [
+            [
+              10,
+              -3,
+              -2,
+              2
+            ],
+            [
+              -3,
+              16,
+              -4,
+              3
+            ],
+            [
+              -2,
+              -4,
+              16,
+              2
+            ],
+            [
+              2,
+              3,
+              2,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 74,
+      "key": "N174.34048.4975_4976",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        4975,
+        4976
+      ],
+      "det_primitive": 34048,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 2128,
+      "kind": "FAMILY",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "printed Conway-Sloane weights (1,4,19,28), content 6",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R174_LEAD_CHECKED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R174 family placement checked ACCEPT (REFEREE_R174.md).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 4975,
+          "content": 1,
+          "det_primitive": 34048,
+          "primitive_parity": "even",
+          "level_even_form": 2128,
+          "gram": [
+            [
+              10,
+              0,
+              -3,
+              1
+            ],
+            [
+              0,
+              14,
+              3,
+              1
+            ],
+            [
+              -3,
+              3,
+              18,
+              7
+            ],
+            [
+              1,
+              1,
+              7,
+              18
+            ]
+          ]
+        },
+        {
+          "id": 4976,
+          "content": 1,
+          "det_primitive": 34048,
+          "primitive_parity": "even",
+          "level_even_form": 2128,
+          "gram": [
+            [
+              10,
+              3,
+              2,
+              4
+            ],
+            [
+              3,
+              14,
+              1,
+              -3
+            ],
+            [
+              2,
+              1,
+              18,
+              -8
+            ],
+            [
+              4,
+              -3,
+              -8,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "row": 75,
+      "key": "N174.33813.4931_4932",
+      "origin": "R174 addition (register CATALOGUE174)",
+      "register_ids": [
+        4931,
+        4932
+      ],
+      "det_primitive": 33813,
+      "square_det": false,
+      "det_square_root": null,
+      "parity": "even",
+      "level_even_form": 663,
+      "kind": "PAIR-PROOF",
+      "parent": null,
+      "parent_out_of_window_det": null,
+      "mechanism": "neighbour operators and classical spaces (R175 ARITHMETIC.md, isolated nonsquare pair)",
+      "witness": null,
+      "binding": null,
+      "review_tier": "R175_REF_ACCEPTED",
+      "verdict_code": "VERIFIED",
+      "review_verdict": "VERIFIED: R175 all-degree proof by Astra, independent referee ACCEPT (R175 A1-A6).",
+      "r178_note": null,
+      "fibre_evidence": "complete fibre of exactly two classes: R174 lead traversal (fibre 2, both members True, agrees with Astra True)",
+      "members": [
+        {
+          "id": 4931,
+          "content": 1,
+          "det_primitive": 33813,
+          "primitive_parity": "even",
+          "level_even_form": 663,
+          "gram": [
+            [
+              8,
+              3,
+              -3,
+              -3
+            ],
+            [
+              3,
+              14,
+              4,
+              0
+            ],
+            [
+              -3,
+              4,
+              20,
+              9
+            ],
+            [
+              -3,
+              0,
+              9,
+              24
+            ]
+          ]
+        },
+        {
+          "id": 4932,
+          "content": 1,
+          "det_primitive": 33813,
+          "primitive_parity": "even",
+          "level_even_form": 663,
+          "gram": [
+            [
+              8,
+              1,
+              -1,
+              -2
+            ],
+            [
+              1,
+              14,
+              -2,
+              2
+            ],
+            [
+              -1,
+              -2,
+              16,
+              5
+            ],
+            [
+              -2,
+              2,
+              5,
+              22
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -13,13 +13,16 @@ identifiers:
     value: "10.5281/zenodo.25074424"
     description: "Concept DOI (all versions)"
   - type: doi
+    value: "10.5281/zenodo.25095734"
+    description: "This version: edition of 11 December 2026"
+  - type: doi
     value: "10.5281/zenodo.25074425"
     description: "Previous version, 10 December 2026"
 repository-code: "https://github.com/bigjokker/rank4-isospectral-census"
 license:
   - MIT
   - CC-BY-4.0
-abstract: "The fixed register contains 855 distinct nonsquare primitive determinant spectra. Each has precisely two Euclidean isometry classes and a neighborhood free of triples up to scale. These spectra overlap 21 of the 75 exact fibres in the preceding edition, for a total of 909 named exact two-class fibres. All-lattice completeness extends through determinant 2000. The package supplies source data and offline standard-library Python verifiers. The work used computer-assisted AI and has received internal computational and mathematical review."
+abstract: "The fixed register contains 855 distinct nonsquare primitive determinant spectra. Each has precisely two Euclidean isometry classes and a neighborhood free of triples up to scale. These spectra overlap 21 of the 75 exact fibres in the preceding edition, for a total of 909 named exact two-class fibres. All-lattice completeness extends through determinant 2000. The package supplies source data and offline standard-library Python verifiers. The work used computer-assisted AI and has received internal computational and mathematical review. Independent human review is pending."
 keywords:
   - "isospectral lattices"
   - "theta series"

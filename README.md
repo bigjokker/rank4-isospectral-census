@@ -1,5 +1,7 @@
 # Rank-four isospectral census
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074424.svg)](https://doi.org/10.5281/zenodo.25074424)
+
 Exactly two Euclidean lattice isometry classes have each of the 855 registered rank-four theta series of nonsquare primitive determinant. Around each of those spectra there is a neighborhood, up to common scale, free of spectra with three or more classes. The radii are unknown.
 
 **2026-12-11 edition** · **bigjokker** · [Proof and scope](SCOPE_855.md) · [855-spectrum register](REGISTER_855.md) · [Data dictionary](DATA_DICTIONARY.md) · [Citation](CITATION.cff)
@@ -22,6 +24,8 @@ The first command checks the original census and its 75 named fibres. The second
 ## Citation
 
 Cite the dataset under **bigjokker**, version **2026-12-11**. The concept DOI identifies the project across editions. [CITATION.cff](CITATION.cff) · [Zenodo concept record](https://doi.org/10.5281/zenodo.25074424)
+
+Cite as: bigjokker (2026). *Rank-four isospectral census: exact two-class fibres for 909 named spectra*. Dataset, edition of 11 December 2026. Zenodo. [doi:10.5281/zenodo.25095734](https://doi.org/10.5281/zenodo.25095734) (this edition); all versions: [10.5281/zenodo.25074424](https://doi.org/10.5281/zenodo.25074424). The archived files are the GitHub release [v2026-12-11](https://github.com/bigjokker/rank4-isospectral-census/releases/tag/v2026-12-11).
 
 ## Contributions and AI assistance
 

@@ -2,7 +2,7 @@
 
 Conventions are those of `METHODS_AND_SCOPE.md`. G is a positive definite integral 4 × 4 Gram matrix, Q(x) = xᵀGx,
 H = G when G is even and H = 2G otherwise. A spectrum is the ordinary theta series ∑ q^{Q(x)}. Its fibre is the set of
-isometry classes of positive definite lattices in R⁴ with that theta series.
+isometry classes of positive definite lattices in R⁴ (not necessarily integral) with that theta series.
 
 ## 1. The targets
 
@@ -24,7 +24,8 @@ b₁,…,b_k (k ≤ 3) be a basis of a saturated sublattice, and let m be the le
 norm m extends it to a basis of a larger saturated sublattice. Take x with Q(x) = m and write x = d·y + ∑ aᵢbᵢ with y
 primitive modulo the sublattice and d ≥ 1. If d ≥ 2, round each aᵢ/d up or down independently, with mean aᵢ/d. The
 vector y + ∑ nᵢbᵢ is primitive modulo the sublattice. Its expected norm is at most m/d² + ∑Q(bᵢ)/4 ≤ m/4 + 3m/4 = m,
-equality included (k = 3, d = 2). Every outcome has norm at least m, so some outcome has norm exactly m. By induction,
+equality included (k = 3, d = 2). Every outcome lies outside the span of the sublattice, so its norm is at least m;
+as the expectation is at most m, every outcome has norm exactly m. By induction,
 every competitor has a basis of successive shortest extensions.
 
 **Necessary conditions used by the generators.** In such a basis Q(b₁) ≤ … ≤ Q(b₄). The norm m of the next vector is
@@ -46,7 +47,10 @@ where the anchor has 4 vectors of norm 70 and the leaf has 2.
 | R181 fresh (`FRESH_R181.json`, recomputed by the full mode) | published `verify_fibres.py` engine | lower id | 4,496 | 1,411 | 6 | 3,079 |
 
 In every traversal, each spectrum's withheld member is recovered as a leaf. No leaf survives as a third class. Leaf
-counts depend on the generator's pruning, not on the fibre.
+counts depend on the generator's pruning, not on the fibre. The recovery of the unseen member from one anchor, in all
+855 rows, is the completeness control: the referee's deliberately over-restricted generators lost members in 826, 243
+and 162 of the 855 pair runs (Opus, Round 181, report section 5). The referee's chain census (3,092 chains, no filter
+violation) is the second completeness control.
 
 ## 3. Lower bound: two classes with equal series
 
@@ -60,7 +64,10 @@ isometry between the two members of any pair, by a complete search over the vect
 `qfisom` agrees.
 
 **Distinctness.** Different determinants give different theta series. For the 13,308 pairs of spectra that share a
-determinant, `DISTINCT.json` records a separating coefficient, recounted by the verifier.
+determinant, `DISTINCT.json` records a separating coefficient, recounted by the verifier. These witnesses separate
+registered spectra only. The theorem concerns the 855 named theta series and says nothing about other spectra at the same
+137 determinants. Distinctness also follows from the traversals: a member of another component with the same series
+would have remained an undecided leaf.
 
 ## 4. Controls (run by default)
 
@@ -73,15 +80,24 @@ determinant, `DISTINCT.json` records a separating coefficient, recounted by the 
 | A Sturm bound two below the required bound, stored or live | `STURM_BOUND` |
 | The square triple at determinant 88,209 (ids 208, 209, 750), every member as anchor and each other member withheld | The withheld class appears as an extra leaf, isometric to the withheld member, in all six runs; with nothing withheld, all three are identified |
 
+The 88,209 runs show a survivor surfacing; they are a positive control only. That triple gives few leaves, and the
+referee found that it does not detect two of three deliberate over-restrictions of the generator. Completeness rests on
+the mate recovery in all 855 rows (section 2).
+
 ## 5. The local statement X2
 
 Fix a member G and finitely many of its shells. Near G, every original shell stays in its own interval. Equal theta
 series then give equal shell sums. A shell sum is linear in the ten entries of a symmetric Gram. At 1,704 of the 1,710
 members, ten shell sums are linearly independent, so a nearby isospectral Gram equals G. At ids 3618, 3625, 3629, 3630,
-5106 and 5166, an integral involution of trace ±2 fixes G. There, seven independent sums fix the invariant part. Five
+5106 and 5166, Aut(G) = {±1, ±U} for an integral involution U; one of ±U is a reflection, and the recorded trace 2 or
+−2 reflects which of the two was stored, not a kind of lattice. Seven independent sums fix the U-invariant part. Five
 further shells each consist of two antipodal lines exchanged by the involution, and every three of their five difference
-rows are independent. This determines the rest up to one global sign, and the involution realizes that sign. Mahler
-compactness and continuity of theta then give a neighbourhood with no triple. The verifier recomputes every shell, sum,
+rows are independent. This determines the rest up to one global sign, and the involution realizes that sign. Spectra
+are compared after covolume normalization, with uniform convergence of theta on compact subsets of (0, ∞). If triples
+approached the spectrum, Mahler compactness and continuity of theta would give limits in its fibre; by X1 two of them
+agree up to isometry, and local rigidity at that member would force the two lattices of the triple converging to it to
+be isometric. Fibre size two over all real lattices (X1) is an essential input: at 88,209 all three classes have local
+rank 10, yet that spectrum carries a triple. The verifier recomputes every shell, sum,
 rank, involution and difference row (`LOCAL_RANK.json`, `PHASE.json`). The argument is Lattice Astra's; its referee
 status is in section 7.
 
@@ -95,7 +111,17 @@ PARI 2.17.3 under WSL Ubuntu.
 
 ## 7. Review status
 
-* X1: Lattice Astra's derivation; the lead's live verification (this verifier: Windows and Linux clean clones, see the
-  release receipt). Independent referee (Opus): PENDING.
-* X2: Lattice Astra's derivation and certificates; independent referee (Opus): PENDING.
+Independent referee: Opus, Round 181 (seal `DONE_OPUS_R181.json`, SHA-256 c249f9f8…; own standard-library code, no
+PARI or Sage). Rulings as sealed:
+
+| Claim | Ruling | Repairs (applied above) |
+| --- | --- | --- |
+| X1, 855 fibre theorem | PASS | "not necessarily integral"; the 855 named theta series only; every rounding outcome has norm exactly m |
+| The six exceptions | PASS | the recorded trace 2 or −2 reflects the choice of U or −U and does not classify the six |
+| X2, neighbourhood step | PASS (existential, no radius) with repairs | topology on spectra; "the two lattices of the triple"; fibre size two over real lattices is an essential input |
+| Withheld control (88,209) | PASS as a positive control; WEAK as a completeness control | completeness controls are the mate recovery in all 855 rows and the chain census |
+
+* X1: Lattice Astra's derivation; the lead's live verification (this verifier, Windows and Linux clean clones);
+  Opus's independent traversals from either member (1,710, no survivor) and Sturm equalities.
+* X2: Lattice Astra's derivation and certificates; Opus's independent derivation and checks.
 * No independent human review has been completed.

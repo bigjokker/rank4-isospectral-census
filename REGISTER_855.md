@@ -6,7 +6,8 @@
 ## Claims
 
 * **X1 (fibre theorem).** The ten register deltas of this edition contain exactly 855 distinct theta series of nonsquare
-  primitive determinant. Each has exactly two isometry classes of positive definite lattices in R⁴. These spectra lie at
+  primitive determinant. Each has exactly two isometry classes of positive definite lattices in R⁴ (not necessarily
+  integral). These spectra lie at
   137 determinants, from 1,729 to 891,054,727,244,352.
 * **X2 (local statement, separate).** Each of these spectra has a neighbourhood, up to scale, with no three pairwise
   nonisometric lattices of equal theta series. The radius is not computed. The verifier checks only its finite
@@ -53,5 +54,5 @@ Lattice Astra derived the result: the register-wide inverse traversal, the six l
 public engine, the PARI lower bounds, the same-determinant witnesses and the local certificates. The rank-four
 shortest-extension lemma that both generators use is Astra's (first stated for the scalar reader in Round 136; printed in
 `METHODS_AND_SCOPE.md` of this edition). The published traversal engine in `verify_fibres.py` was written by Neon and
-Claude. Claude prepared this extension, its verifier, the fresh traversal and the controls. Opus is the independent
-referee; see `SCOPE_855.md`, section 7. Independent human review is pending.
+Claude. Claude prepared this extension, its verifier, the fresh traversal and the controls. Opus refereed it
+independently (X1 PASS; X2 PASS, existential; `SCOPE_855.md`, section 7). Independent human review is pending.

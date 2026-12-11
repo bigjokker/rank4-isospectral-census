@@ -19,6 +19,12 @@ pair the complete set of lattices with its theta series, with exact verifiers in
 * **Why the series agree.** Every row names its mechanism. 72 rows are VERIFIED; R16, R23 and R34 keep a provenance
   note (see the data dictionary, section 4). R41 and R49 come with native quaternion certificates.
 
+## Prepared extension (local, not published)
+
+This checkout also carries a prepared extension: all 855 nonsquare spectra of the register (834 beyond the 75) have
+fibres of exactly two classes. It is not part of the published edition. See [REGISTER_855.md](REGISTER_855.md) and run
+`python -I -S -B verify_855.py`.
+
 ## Check it
 
 Python 3.10 or later, standard library only, from this directory, offline:

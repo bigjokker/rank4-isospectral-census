@@ -240,3 +240,21 @@ Machine-readable versions: `data/census75.json` and `data/census75.csv` (and 58-
 | 10 | `data/register_deltas/10_r174.json` | `round174/CATALOGUE174.json` | `4927..5188` | 262 | `b9385d0a69f9f8ef8174ad1a0475e28d96ab2365869b6001ac8c23e76b1f5254` |
 
 All 59 upstream source raw-byte SHA-256 digests are recorded in `data/source_manifest.json`, and every file in this portable edition is checksummed in `CHECKSUMS.sha256`.
+
+## 9. Prepared extension: `register855` (local, not part of the published edition)
+
+| Path | Content |
+|---|---|
+| `REGISTER_855.md`, `SCOPE_855.md` | Front door and proof of claims X1 (fibre size two for 855 spectra) and X2 (local certificates). |
+| `verify_855.py` | Single entry point; `--mode full` (default, LIVE) or `--mode quick` (STORED comparisons). |
+| `data/register855.json` | `counts`, `overlap_published_75` (21 rows: `census_key`, `register_ids`, `det_primitive`) and `rows`: `key` (`<id>_<id>`), `census75_key` (or null), `register_ids`, `det_primitive`, `scale` (1, or 2 for odd primitive Grams), `labels` (edge labels of the delta chain), `grams` (primitive). |
+| `evidence/register855/REGISTER_INPUT.json` | Astra's frozen targets: `input_pins` (delta SHA-256), `rows` (`det`, `ids`, `grams`, `labels`), the 88,209 `control`. |
+| `evidence/register855/REGISTER_FULL.json` | Forward traversal per spectrum: `scale`, `anchor_map`, `changes` (reduction of each member), `window`, `nodes`, `leaves`, `witnesses` (`gap` = [norm, anchor count, leaf count] with full counts, or `member` + `map` with mapᵀ·member·map = leaf), `exceptions` (six leaves). |
+| `evidence/register855/RESIDUAL_GAPS.json` | The six late decisions: `ids`, `gram`, `common_raw_bound`, `gap`. |
+| `evidence/register855/REVERSE_REGISTER.json` | Three 88,209 controls, then the reverse traversal per spectrum from the higher id (`register_id` + `map`, or `gap`). |
+| `evidence/register855/STURM_FULL.json` | PARI lower bounds: `levels`, `raw_sturm` (norm bound), `nonisometric_pairs`, `half_coefficients_sha256` (SHA-256 of little-endian uint32 counts of antipodal pairs at norms 1..raw_sturm), `half_vectors`. |
+| `evidence/register855/DISTINCT.json` | Rows [id, id, norm, count, count]: a separating coefficient for each pair of spectra at one determinant (13,308). |
+| `evidence/register855/LOCAL_RANK.json`, `PHASE.json` | X2 certificates: ten shell sums per member and their rank; the six involution certificates. |
+| `evidence/register855/READBACK.json` | Astra's readback totals. |
+| `evidence/register855/FRESH_R181.json` | The R181 fresh traversal (published engine, lower id); the full mode must reproduce it exactly. |
+| `evidence/register855/PROVENANCE.json`, `producers/` | Sources, digests, runs and the producing scripts as run (not runnable from the edition). |

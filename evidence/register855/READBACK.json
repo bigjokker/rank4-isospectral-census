@@ -1,0 +1,42 @@
+{
+  "spectra": 855,
+  "determinants": 137,
+  "members": 1710,
+  "smallest_det": 1729,
+  "largest_det": 891054727244352,
+  "overlap_public_75": 21,
+  "beyond_public_75": 834,
+  "union_with_public_75": 909,
+  "forward_leaves": 3751,
+  "reverse_leaves": 4492,
+  "terminals": {
+    "forward_gap": 666,
+    "forward_maps": 3079,
+    "reverse_gap": 1413,
+    "reverse_maps": 3079,
+    "resolved_gaps": 6
+  },
+  "distinct_same_determinant_witnesses": 13308,
+  "linear_ranks": {
+    "10": 1704,
+    "7": 6
+  },
+  "exceptional_ids": [
+    3618,
+    3625,
+    3629,
+    3630,
+    5106,
+    5166
+  ],
+  "all_coefficient_and_map_witnesses_recomputed": true,
+  "levels_recomputed": 855,
+  "max_raw_sturm": 419904,
+  "max_level": 577368,
+  "half_vectors": 917486051,
+  "source_pins": 10,
+  "prime_for_independent_rank_test": 1000033,
+  "control_withheld_orders": 3,
+  "manuscript_sha256": "f2ac8f45efabf1812ac1a441ccf1269c4f5a3cd52c6049468840db75de248ae2",
+  "manuscript_commit": "f67168f64c2e6ba075afc2476be13cde64ea1b09"
+}

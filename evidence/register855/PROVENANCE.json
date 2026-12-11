@@ -1,0 +1,271 @@
+{
+ "record": "Provenance of the 855-spectrum evidence (prepared by the lead, Round 181). Copies are byte-identical to the sources named.",
+ "producer_note": "Computations by Lattice Astra on 2026-12-11 UTC on the project PC under the round-83 resource guard. Native runs: CPython 3.11 (Windows). STURM_FULL: SageMath Python with cypari2, PARI 2.17.3 (WSL Ubuntu). The producer scripts import a workspace copy of this edition (fable/r180/nonsquare_fibres/census_clone) and are not runnable from the edition; verify_855.py is the runnable reader.",
+ "public_input": {
+  "tag": "v2026-12-10",
+  "commit": "618dd0296c59688ed4799694823bccf83ce29b78",
+  "register_deltas": {
+   "data/register_deltas/01_r161_base.json": "8e0b2361c04b21dc02be2ec2ef45e44792dda02980e9ba96676e201c59876778",
+   "data/register_deltas/02_r161_centres.json": "14cd1892f1dac6640a31311c97e373fa1d516a557f1db8b87f9f595ae13c2adf",
+   "data/register_deltas/03_r162_final.json": "d6f341eae7cd0b4c7d67bd479f9fa3e7d533e26c63b81117d0eda29f7a3a17d8",
+   "data/register_deltas/04_r163.json": "02b52e410cf35516ab09ea043186ea59543cde702a19046fdc6bf6c2fb781049",
+   "data/register_deltas/05_r164.json": "b8d949304b0a737522af5198b2098356edd69a516ec7e4d660e54269300e085f",
+   "data/register_deltas/06_r165.json": "a1afd1c91e6d5bbfc70f31d5880488c802dfe18e032e99ebe099493200e2b448",
+   "data/register_deltas/07_r166.json": "add26e065e05438acee96ba94f0f0c1b6d57c5d68c8223672ccf5ca2da5a72cd",
+   "data/register_deltas/08_r168.json": "9d9d630af4180c1ae3c2f6c99db6eca8cf7cc938dcaa0e0c35329ea5f3d37f70",
+   "data/register_deltas/09_r173.json": "1a446800761c91dfefc3c5ba8205e12f87ba655a019bf1157f213d47e1c53be6",
+   "data/register_deltas/10_r174.json": "2b8cec7974b0e07d6e148039df6c74bcdaecc6fcc3ed7ffb7b2cfeced7a882ad"
+  }
+ },
+ "evidence": {
+  "evidence/register855/REGISTER_INPUT.json": {
+   "source": "bot_work/round181/astra/REGISTER_INPUT.json",
+   "sha256": "7f312f4f1bd0a0a0ca35c32493b628c7b70244164a6302f769e3f94bd6e0c615",
+   "bytes": 173729,
+   "producer": "evidence/register855/producers/register_bound.py",
+   "producer_sha256": "39c8c1b88e2f290ab0b3dd239d4686bd549297b3ebd4b8ac672f5bb317de890a",
+   "runs": [
+    {
+     "tag": "ast181regstock",
+     "mode": "native",
+     "arguments": [
+      "freeze"
+     ],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:33:13.918700+00:00",
+     "finished_utc": "2026-12-11T00:33:14.380396+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181regstock_launch.json",
+     "launch_receipt_sha256": "850eb87aa46e0579673dc80c5b46c9668c6a0d011f9d535dd6d8732fad83f5ef",
+     "code_sha256_at_launch": "39c8c1b88e2f290ab0b3dd239d4686bd549297b3ebd4b8ac672f5bb317de890a",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/REGISTER_FULL.json": {
+   "source": "bot_work/round181/astra/REGISTER_FULL.json",
+   "sha256": "bdbec3d10529feae481a9cc5b999ffebcb7556a45a4474dea899e7d180c33ac2",
+   "bytes": 755056,
+   "producer": "evidence/register855/producers/register_bound.py",
+   "producer_sha256": "39c8c1b88e2f290ab0b3dd239d4686bd549297b3ebd4b8ac672f5bb317de890a",
+   "runs": [
+    {
+     "tag": "ast181regall",
+     "mode": "native",
+     "arguments": [
+      "full",
+      "6"
+     ],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:33:40.086697+00:00",
+     "finished_utc": "2026-12-11T00:33:42.424421+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181regall_launch.json",
+     "launch_receipt_sha256": "f862d6990f63c2aba7f9e5fd8cf5d86df8d6ad4d55241cc037158c57db0f10f9",
+     "code_sha256_at_launch": "39c8c1b88e2f290ab0b3dd239d4686bd549297b3ebd4b8ac672f5bb317de890a",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/RESIDUAL_GAPS.json": {
+   "source": "bot_work/round181/astra/RESIDUAL_GAPS.json",
+   "sha256": "e6d9e0214960675e7726eae0f3065ab00070c4736b187ca766055a26df974db0",
+   "bytes": 662,
+   "producer": "evidence/register855/producers/resolve_gaps.py",
+   "producer_sha256": "af6dd7e6ad25481ebaf2d5cbf2b529be0d5a25177f6ed0ca060bc0c4a9cebd0f",
+   "runs": [
+    {
+     "tag": "ast181gaps",
+     "mode": "native",
+     "arguments": [],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:36:03.971836+00:00",
+     "finished_utc": "2026-12-11T00:36:05.433515+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181gaps_launch.json",
+     "launch_receipt_sha256": "18866f85467e259f2b88ddb74fb40bf6736f94be9176363128d76282c0f408ef",
+     "code_sha256_at_launch": "af6dd7e6ad25481ebaf2d5cbf2b529be0d5a25177f6ed0ca060bc0c4a9cebd0f",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/REVERSE_REGISTER.json": {
+   "source": "bot_work/round181/astra/REVERSE_REGISTER.json",
+   "sha256": "0d30f11ccf4948a2b729926e39061abcad08c4bb2a6e278e0ec4b7d49b1041a9",
+   "bytes": 661331,
+   "producer": "evidence/register855/producers/reverse_cover.py",
+   "producer_sha256": "22c91155e04594813d3a1be74c9e64a18d136b47576a9dff76db8047a02f0c9f",
+   "runs": [
+    {
+     "tag": "ast181reverse2",
+     "mode": "native",
+     "arguments": [
+      "5"
+     ],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:36:55.909994+00:00",
+     "finished_utc": "2026-12-11T00:36:58.330796+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181reverse2_launch.json",
+     "launch_receipt_sha256": "a1dd7004bc28532ebe7cb814f18edb6110cc09601368130517da386e9a46feb2",
+     "code_sha256_at_launch": "22c91155e04594813d3a1be74c9e64a18d136b47576a9dff76db8047a02f0c9f",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/STURM_FULL.json": {
+   "source": "bot_work/round181/astra/STURM_FULL.json",
+   "sha256": "2f62246d6641905e8fe79aa800b2e697936408f8d805a0722c277cd1dabbc03b",
+   "bytes": 216727,
+   "producer": "evidence/register855/producers/register_lower.py",
+   "producer_sha256": "aac5bda35dfc43642e00d4211ba5923f748323db14d3be8927de648a8ad6f768",
+   "runs": [
+    {
+     "tag": "ast181sturmfull",
+     "mode": "sage",
+     "arguments": [
+      "full",
+      "6"
+     ],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:36:48.755766+00:00",
+     "finished_utc": "2026-12-11T00:36:51.906082+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181sturmfull_launch.json",
+     "launch_receipt_sha256": "444a9df76bdb9b9e42f1c64965ce0a0ba6c3b6c64591e6be0cf722bdb796f721",
+     "code_sha256_at_launch": "aac5bda35dfc43642e00d4211ba5923f748323db14d3be8927de648a8ad6f768",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/DISTINCT.json": {
+   "source": "bot_work/round181/astra/DISTINCT.json",
+   "sha256": "df0f24e0aa8208acb15f991d71f33e002bd4a4557108dc4a03fdb1781c1eda50",
+   "bytes": 259384,
+   "producer": "evidence/register855/producers/local_and_scope.py",
+   "producer_sha256": "661578efb6b457183fe2b0f1c5b486fa3310dd394b2069e89a0d8fa3ce02d152",
+   "runs": [
+    {
+     "tag": "ast181local",
+     "mode": "native",
+     "arguments": [
+      "6"
+     ],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:39:49.037712+00:00",
+     "finished_utc": "2026-12-11T00:40:03.757107+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181local_launch.json",
+     "launch_receipt_sha256": "84c59a9356067cb847b0dbac3a68e93c8ac027fcb3d7b7d677188aeec08d8f1c",
+     "code_sha256_at_launch": "661578efb6b457183fe2b0f1c5b486fa3310dd394b2069e89a0d8fa3ce02d152",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/LOCAL_RANK.json": {
+   "source": "bot_work/round181/astra/LOCAL_RANK.json",
+   "sha256": "a6f9425edabb79d97d555547eb6eece999ce840ac7cbef81ecbe594b29c69e9f",
+   "bytes": 780847,
+   "producer": "evidence/register855/producers/local_and_scope.py",
+   "producer_sha256": "661578efb6b457183fe2b0f1c5b486fa3310dd394b2069e89a0d8fa3ce02d152",
+   "runs": [
+    {
+     "tag": "ast181local",
+     "mode": "native",
+     "arguments": [
+      "6"
+     ],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:39:49.037712+00:00",
+     "finished_utc": "2026-12-11T00:40:03.757107+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181local_launch.json",
+     "launch_receipt_sha256": "84c59a9356067cb847b0dbac3a68e93c8ac027fcb3d7b7d677188aeec08d8f1c",
+     "code_sha256_at_launch": "661578efb6b457183fe2b0f1c5b486fa3310dd394b2069e89a0d8fa3ce02d152",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/PHASE.json": {
+   "source": "bot_work/round181/astra/PHASE.json",
+   "sha256": "a5501337628ff2d80cd411c36aedbd033aac5c286a2024e620f3de68be89881f",
+   "bytes": 2690,
+   "producer": "evidence/register855/producers/exceptional_local.py",
+   "producer_sha256": "c490df5fe46c82e97d0dfa0bce3692a2c4c55f2a10f36df181d0e692684564d2",
+   "runs": [
+    {
+     "tag": "ast181phase",
+     "mode": "native",
+     "arguments": [],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:41:03.408196+00:00",
+     "finished_utc": "2026-12-11T00:41:03.614353+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181phase_launch.json",
+     "launch_receipt_sha256": "5fbd857ef32824305126ae0d58e1808c421d10060a1e8ee5857280c95df6ebcb",
+     "code_sha256_at_launch": "c490df5fe46c82e97d0dfa0bce3692a2c4c55f2a10f36df181d0e692684564d2",
+     "equals_current_script": true
+    }
+   ]
+  },
+  "evidence/register855/READBACK.json": {
+   "source": "bot_work/round181/astra/READBACK.json",
+   "sha256": "73380c7cf8d42e934cc33642c3762f5e2d58232744581b25a97b6f852e38926b",
+   "bytes": 1011,
+   "producer": "evidence/register855/producers/readback.py",
+   "producer_sha256": "aec0e8252974072af3fbf19ff117dd12bf40462fda0b7ec1eb9e7ac47776651f",
+   "runs": [
+    {
+     "tag": "ast181join",
+     "mode": "native",
+     "arguments": [],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T01:00:25.252827+00:00",
+     "finished_utc": "2026-12-11T01:00:26.599104+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181join_launch.json",
+     "launch_receipt_sha256": "1bf9074bd9de79447276a2cb0168154f6dd215853f3f88ea8810adc717338bc8",
+     "code_sha256_at_launch": "aec0e8252974072af3fbf19ff117dd12bf40462fda0b7ec1eb9e7ac47776651f",
+     "equals_current_script": true
+    },
+    {
+     "tag": "ast181readback",
+     "mode": "native",
+     "arguments": [],
+     "exit_code": 0,
+     "launched_utc": "2026-12-11T00:53:26.771123+00:00",
+     "finished_utc": "2026-12-11T00:53:28.116174+00:00",
+     "launch_receipt": "bot_work/round181/logs/ast181readback_launch.json",
+     "launch_receipt_sha256": "5038ffd863eb41419027cc9676f2018e0c87f4d7f8142c890621366d54a8048e",
+     "code_sha256_at_launch": "f5ade4c425e2f563359d27dcc100fb958d2d8815960ea5d561edcebad12267a0",
+     "equals_current_script": false
+    }
+   ]
+  }
+ },
+ "producers": {
+  "evidence/register855/producers/fibres.py": {
+   "source": "bot_work/round181/astra/fibres.py",
+   "sha256": "c4c533368039ba411f6600475fc37c4aa09b8d74a1566e813ffdebddc1abd004"
+  },
+  "evidence/register855/producers/register_bound.py": {
+   "source": "bot_work/round181/astra/register_bound.py",
+   "sha256": "39c8c1b88e2f290ab0b3dd239d4686bd549297b3ebd4b8ac672f5bb317de890a"
+  },
+  "evidence/register855/producers/resolve_gaps.py": {
+   "source": "bot_work/round181/astra/resolve_gaps.py",
+   "sha256": "af6dd7e6ad25481ebaf2d5cbf2b529be0d5a25177f6ed0ca060bc0c4a9cebd0f"
+  },
+  "evidence/register855/producers/reverse_cover.py": {
+   "source": "bot_work/round181/astra/reverse_cover.py",
+   "sha256": "22c91155e04594813d3a1be74c9e64a18d136b47576a9dff76db8047a02f0c9f"
+  },
+  "evidence/register855/producers/register_lower.py": {
+   "source": "bot_work/round181/astra/register_lower.py",
+   "sha256": "aac5bda35dfc43642e00d4211ba5923f748323db14d3be8927de648a8ad6f768"
+  },
+  "evidence/register855/producers/local_and_scope.py": {
+   "source": "bot_work/round181/astra/local_and_scope.py",
+   "sha256": "661578efb6b457183fe2b0f1c5b486fa3310dd394b2069e89a0d8fa3ce02d152"
+  },
+  "evidence/register855/producers/exceptional_local.py": {
+   "source": "bot_work/round181/astra/exceptional_local.py",
+   "sha256": "c490df5fe46c82e97d0dfa0bce3692a2c4c55f2a10f36df181d0e692684564d2"
+  },
+  "evidence/register855/producers/readback.py": {
+   "source": "bot_work/round181/astra/readback.py",
+   "sha256": "aec0e8252974072af3fbf19ff117dd12bf40462fda0b7ec1eb9e7ac47776651f"
+  }
+ }
+}

@@ -88,7 +88,7 @@ the mate recovery in all 855 rows (section 2).
 
 Fix a member G and finitely many of its shells. Near G, every original shell stays in its own interval. Equal theta
 series then give equal shell sums. A shell sum is linear in the ten entries of a symmetric Gram. At 1,704 of the 1,710
-members, ten shell sums are linearly independent, so a nearby isospectral Gram equals G. At ids 3618, 3625, 3629, 3630,
+members, ten shell sums are linearly independent, so two nearby Grams with the same theta series agree in these local coordinates. At ids 3618, 3625, 3629, 3630,
 5106 and 5166, Aut(G) = {±1, ±U} for an integral involution U; one of ±U is a reflection, and the recorded trace 2 or
 −2 reflects which of the two was stored, not a kind of lattice. Seven independent sums fix the U-invariant part. Five
 further shells each consist of two antipodal lines exchanged by the involution, and every three of their five difference
@@ -124,4 +124,5 @@ PARI or Sage). Rulings as sealed:
 * X1: Lattice Astra's derivation; the lead's live verification (this verifier, Windows and Linux clean clones);
   Opus's independent traversals from either member (1,710, no survivor) and Sturm equalities.
 * X2: Lattice Astra's derivation and certificates; Opus's independent derivation and checks.
-* No independent human review has been completed.
+* The separate relaxed-filter test on 46 prespecified rows generated 1,214 leaves, contained all 203 fully filtered leaves and led to the same two classes in every row. [Referee addendum](REGISTER_855.md#contributions)
+* Independent human review is pending.

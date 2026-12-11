@@ -1,14 +1,13 @@
 # Changes
 
-## Prepared extension (Round 181, local, not published)
+## Edition 2026-12-11
 
 - **855 exact fibres.** `REGISTER_855.md`, `SCOPE_855.md` and `verify_855.py` prove fibre size two for every nonsquare
   spectrum of the register: 855 spectra at 137 determinants, 21 of them already among the published 75.
 - **Evidence.** `data/register855.json` (targets rebuilt from the deltas) and `evidence/register855/` (Lattice Astra's
   traversals, PARI digests, same-determinant witnesses and local certificates, byte-identical, with `PROVENANCE.json`;
   the R181 fresh traversal `FRESH_R181.json`).
-- The published files, the tag `v2026-12-10` and the seven R174 records in `evidence/r174_fibres/` are unchanged.
-  `README.md`, `CHANGES.md`, `DATA_DICTIONARY.md` and `CHECKSUMS.sha256` gain entries for the extension.
+- The seven historical R174 records retain their original bytes. The new reader checks both 855-spectrum claims. The previous Git tag identifies the 10 December edition.
 
 ## Edition of 10 December 2026 (Round 179)
 

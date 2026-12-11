@@ -1,7 +1,6 @@
 # Extension: exact fibres of the 855 nonsquare register spectra
 
-**Status: local preparation for a possible later edition. Not part of the published edition of 10 December 2026**
-(tag `v2026-12-10`, commit `618dd029`, DOI 10.5281/zenodo.25074425), which is unchanged. The owner decides any publication.
+Included in the 2026-12-11 edition. [Previous edition](https://doi.org/10.5281/zenodo.25074425) · [All versions](https://doi.org/10.5281/zenodo.25074424)
 
 ## Claims
 
@@ -55,4 +54,4 @@ public engine, the PARI lower bounds, the same-determinant witnesses and the loc
 shortest-extension lemma that both generators use is Astra's (first stated for the scalar reader in Round 136; printed in
 `METHODS_AND_SCOPE.md` of this edition). The published traversal engine in `verify_fibres.py` was written by Neon and
 Claude. Claude prepared this extension, its verifier, the fresh traversal and the controls. Opus refereed it
-independently (X1 PASS; X2 PASS, existential; `SCOPE_855.md`, section 7). Independent human review is pending.
+independently. The 46-row addendum tested the effect of removing two filters and recovered both members in each row. The full tests and their scope are given in [the proof, section 7](SCOPE_855.md#7-review-status). Independent human review is pending.

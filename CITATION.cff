@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite the edition you used."
-title: "Rank-four isospectral census: 75 primitive quaternary theta spectra with exact fibres of size two"
+title: "Rank-four isospectral census: exact two-class fibres for 909 named spectra"
 type: dataset
 authors:
   - name: "bigjokker"
     email: "wwwtim222@proton.me"
-version: "2026-12-10"
-date-released: "2026-12-10"
+version: "2026-12-11"
+date-released: "2026-12-11"
 doi: "10.5281/zenodo.25074424"
 identifiers:
   - type: doi
@@ -14,12 +14,12 @@ identifiers:
     description: "Concept DOI (all versions)"
   - type: doi
     value: "10.5281/zenodo.25074425"
-    description: "This version: edition of 10 December 2026"
+    description: "Previous version, 10 December 2026"
 repository-code: "https://github.com/bigjokker/rank4-isospectral-census"
 license:
   - MIT
   - CC-BY-4.0
-abstract: "A dated register of positive definite primitive integral quaternary lattices with equal ordinary theta series, with a standard-library Python reader and exact verifiers. The register holds 5,189 classes in 2,356 recorded spectra. Seventy-five named primitive spectra of determinant at most 35,000 are each a complete isometry fibre of exactly two classes; for each pair the reader proves theta equality through the Sturm bound of its level and nonisometry by exhaustive basis-image search. Exhaustive all-lattice completeness is claimed only through determinant 2,000. Native quaternion certificates are included for two pairs (Eichler orders of level 22 at discriminant 7 and of level 2 at discriminant 83) and for their two odd children. MIT covers the programs; CC BY 4.0 covers the documentation and project-generated data."
+abstract: "The fixed register contains 855 distinct nonsquare primitive determinant spectra. Each has precisely two Euclidean isometry classes and a neighborhood free of triples up to scale. These spectra overlap 21 of the 75 exact fibres in the preceding edition, for a total of 909 named exact two-class fibres. All-lattice completeness extends through determinant 2000. The package supplies source data and offline standard-library Python verifiers. The work used computer-assisted AI and has received internal computational and mathematical review."
 keywords:
   - "isospectral lattices"
   - "theta series"

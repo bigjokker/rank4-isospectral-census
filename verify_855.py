@@ -228,7 +228,7 @@ def lower_bound(item):
     levels = [pub.level_even(g) for g in native]
     level, bound = pub.sturm_raw(*native)
     required = bound
-    use = item.get("bound_override") or bound
+    use = item.get("bound_override", bound)
     need(use >= required, "STURM_BOUND", f"{item['key']} compared through {use} < required {required}")
     hs = [pub.half_histogram(pub.lll_reduce_gram(g)[0], use) for g in native]
     n = first_difference(*hs)
@@ -259,6 +259,8 @@ def join_stored(base: Path, rows: list, astra_input: dict, fw: list, rv: list, l
     tally = Counter()
     # Astra's frozen target table must equal ours (independent reconstruction).
     need(len(astra_input["rows"]) == len(rows), "INPUT_JOIN", "row count")
+    need(sorted(tuple(a["ids"]) for a in astra_input["rows"]) == sorted(tuple(r["register_ids"]) for r in rows),
+         "INPUT_JOIN", "frozen input ids differ from the register")
     for a in astra_input["rows"]:
         r = by_key.get(f"{a['ids'][0]}_{a['ids'][1]}")
         need(r is not None and r["det_primitive"] == a["det"] and r["grams"] == a["grams"] and r["labels"] == a["labels"],
@@ -305,13 +307,16 @@ def join_stored(base: Path, rows: list, astra_input: dict, fw: list, rv: list, l
     # Reverse pass: the public engine from the other member; first three rows are the 88,209 withheld controls.
     ctrl = astra_input["control"]
     need(ctrl["ids"] == CONTROL_IDS and [x["ids"] for x in rv[:3]] == [CONTROL_IDS] * 3, "CONTROL_JOIN", "control rows")
+    withheld_ids = set()
     for x in rv[:3]:
         named = {w.get("register_id") for w in x["witnesses"] if "map" in w}
         withheld = [i for i in CONTROL_IDS if i not in named]
         need(len(withheld) == 1 and x["additional"], "CONTROL_STORED", "no withheld member")
+        withheld_ids.add(withheld[0])
         g = ctrl["grams"][CONTROL_IDS.index(withheld[0])]
         need(all(pub.find_isometry(g, q) is not None for q in x["additional"]), "CONTROL_STORED", "extra leaf not the withheld class")
         tally["control_withheld_recovered"] += 1
+    need(withheld_ids == set(CONTROL_IDS), "CONTROL_STORED", "withheld members must cover all three ids")
     seen = set()
     for x in rv[3:]:
         k = f"{x['ids'][0]}_{x['ids'][1]}"
@@ -395,7 +400,7 @@ def moment(x):
 def check_local(rows, local, phase):
     byid = {i: g for r in rows for i, g in zip(r["register_ids"], r["grams"])}
     ph = {x["id"]: x for x in phase}
-    need(sorted(ph) == EXCEPTIONAL and sorted(x["id"] for x in local) == sorted(byid), "LOCAL_JOIN", "ids")
+    need(len(phase) == len(ph) and sorted(ph) == EXCEPTIONAL and sorted(x["id"] for x in local) == sorted(byid), "LOCAL_JOIN", "ids")
     ranks = Counter()
     for x in local:
         i, g, u = x["id"], x["gram"], x["basis_map"]
@@ -415,6 +420,8 @@ def check_local(rows, local, phase):
             need(pub.mat_mul(t, t) == pub.eye(4) and abs(sum(t[a][a] for a in range(4))) == 2 and pub.congr(g, t) == g,
                  "LOCAL_INVOLUTION", str(i))
             diffs = []
+            need(len(e["norms"]) == len(e["shells"]) == len(e["rows"]) == 5 and len(set(e["norms"])) == 5,
+                 "LOCAL_SHELL", f"{i} requires five distinct complete shells")
             for n, (p, q), row in zip(e["norms"], e["shells"], e["rows"]):
                 need(sorted([tuple(p), tuple(q)]) == half[n], "LOCAL_SHELL", f"{i} norm {n}")
                 tp = [sum(a * b for a, b in zip(rr, p)) for rr in t]
@@ -448,6 +455,13 @@ def compare_fresh(live, recorded):
 def run_controls(base, stored, live_rows, census75, astra_input, fw, rv, late, distinct, sturm, comps, workers, fresh=None):
     import copy
     out = {}
+    duplicate = dict(astra_input, rows=[astra_input["rows"][0], *astra_input["rows"][:-1]])
+    out["duplicate_frozen_input"] = expect_fail("INPUT_JOIN", join_stored, base, live_rows, duplicate, fw, rv, late, distinct, sturm)
+    repeated = [rv[0], rv[0], rv[2], *rv[3:]]
+    out["repeated_withheld_control"] = expect_fail("CONTROL_STORED", join_stored, base, live_rows, astra_input, fw, repeated, late, distinct, sturm)
+    phase = load(base, f"{EV}/PHASE.json")
+    local = load(base, f"{EV}/LOCAL_RANK.json")
+    out["duplicate_phase_member"] = expect_fail("LOCAL_JOIN", check_local, live_rows, local, phase + phase[:1])
     f0 = copy.deepcopy(fw)
     del f0[400]
     out["missing_component_evidence"] = expect_fail("FORWARD_JOIN", join_stored, base, live_rows, astra_input, f0, rv, late, distinct, sturm)
@@ -480,6 +494,7 @@ def run_controls(base, stored, live_rows, census75, astra_input, fw, rv, late, d
     r = live_rows[0]
     item = dict(key=r["key"], grams=r["grams"], scale=r["scale"], bound_override=pub.sturm_raw(*[scaled(g, r["scale"]) for g in r["grams"]])[1] - 2)
     out["truncated_bound_live"] = expect_fail("STURM_BOUND", lower_bound, item)
+    out["zero_bound_live"] = expect_fail("STURM_BOUND", lower_bound, dict(item, bound_override=0))
     # The square control at 88,209: every member as anchor, each other member withheld from identification.
     c = next(x for x in comps if x["ids"] == CONTROL_IDS)
     scale = 2 if any(c["grams"][0][i][i] % 2 for i in range(4)) else 1

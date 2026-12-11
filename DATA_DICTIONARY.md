@@ -241,7 +241,7 @@ Machine-readable versions: `data/census75.json` and `data/census75.csv` (and 58-
 
 All 59 upstream source raw-byte SHA-256 digests are recorded in `data/source_manifest.json`, and every file in this portable edition is checksummed in `CHECKSUMS.sha256`.
 
-## 9. Prepared extension: `register855` (local, not part of the published edition)
+## 9. Exact fibres for the 855 nonsquare spectra
 
 | Path | Content |
 |---|---|

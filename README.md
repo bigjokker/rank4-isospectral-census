@@ -1,54 +1,27 @@
 # Rank-four isospectral census
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074424.svg)](https://doi.org/10.5281/zenodo.25074424)
+Exactly two Euclidean lattice isometry classes have each of the 855 registered rank-four theta series of nonsquare primitive determinant. Around each of those spectra there is a neighborhood, up to common scale, free of spectra with three or more classes. The radii are unknown.
 
-Seventy-five pairs of positive definite primitive integral quaternary lattices whose ordinary theta series agree, each
-pair the complete set of lattices with its theta series, with exact verifiers in standard-library Python.
+**2026-12-11 edition** · **bigjokker** · [Proof and scope](SCOPE_855.md) · [855-spectrum register](REGISTER_855.md) · [Data dictionary](DATA_DICTIONARY.md) · [Citation](CITATION.cff)
 
-**Edition of 10 December 2026** · author **bigjokker** · [Methods and scope](METHODS_AND_SCOPE.md) ·
-[Data dictionary](DATA_DICTIONARY.md) · [Changes](CHANGES.md) · [Licences](LICENSE.md) · [Citation](CITATION.cff)
+## Coverage
 
-Cite as: bigjokker (2026). *Rank-four isospectral census: 75 primitive quaternary theta spectra with exact fibres of size two*. Dataset, edition of 10 December 2026. Zenodo. [doi:10.5281/zenodo.25074425](https://doi.org/10.5281/zenodo.25074425) (this edition); all versions: [10.5281/zenodo.25074424](https://doi.org/10.5281/zenodo.25074424). The archived files are the GitHub release [v2026-12-10](https://github.com/bigjokker/rank4-isospectral-census/releases/tag/v2026-12-10).
+The ten register files contain 5,189 classes in 2,356 recorded spectra. The earlier 75 named spectra through determinant 35,000 include 21 of the 855. Together the two results prove exact fibre size two for **909 distinct spectra**. The all-lattice enumeration is exhaustive through determinant **2,000**, with pairs at 961 and 1,729. Additional spectra can occur above 2,000. [Earlier 75-spectrum result and methods](METHODS_AND_SCOPE.md) · [Previous version](https://doi.org/10.5281/zenodo.25074425)
 
-## What this edition claims
+The 855 spectra have 137 distinct primitive determinants. The first is 1,729 and the last is 891,054,727,244,352. Every possible positive-definite real rank-four competitor for those named spectra is included. The original 75-row table also records the mechanisms and the native quaternion certificates. [Data dictionary](DATA_DICTIONARY.md)
 
-* **75 named spectra.** The register contains exactly 75 theta spectra of primitive determinant at most 35,000
-  (54 with square and 21 with nonsquare determinant). For each one, exactly two integral isometry classes of positive
-  definite lattices have that theta series. Both determinant-34,048 spectra are listed separately.
-* **Completeness only through determinant 2,000.** No other pair or larger fibre exists at determinant at most 2,000
-  (the two examples there are R0 at 961 and R1 at 1,729). Above 2,000 the register records what was found; it is not an
-  exhaustive census.
-* **The register.** 5,189 classes in 2,356 recorded spectra (1,879 doubles and 477 triples), rebuilt from ten dated
-  deltas. The 477 triples include the two rigid triples at determinants 886² and 682².
-* **Why the series agree.** Every row names its mechanism. 72 rows are VERIFIED; R16, R23 and R34 keep a provenance
-  note (see the data dictionary, section 4). R41 and R49 come with native quaternion certificates.
+## Check the results
 
-## Prepared extension (local, not published)
+Both commands run offline on Python 3.10 or later, using the standard library. Run them from the edition directory.
 
-This checkout also carries a prepared extension: all 855 nonsquare spectra of the register (834 beyond the 75) have
-fibres of exactly two classes. It is not part of the published edition. See [REGISTER_855.md](REGISTER_855.md) and run
-`python -I -S -B verify_855.py`.
+    python -I -S -B verify_all.py
+    python -I -S -B verify_855.py
 
-## Check it
+The first command checks the original census and its 75 named fibres. The second regenerates the new inverse search, recomputes the full common-level Sturm tables, verifies the local shell certificates and runs damaged-input controls. Six processes took about a minute on the preparation machine. The default selects up to four. Use the option --workers 1 to limit the second command to one process. The optional --mode quick uses stored inverse lists and coefficient tables. [Exact operations and runtimes](REGISTER_855.md) · [Version history](CHANGES.md)
 
-Python 3.10 or later, standard library only, from this directory, offline:
+## Citation
 
-```
-python -I -S -B verify_all.py
-```
-
-This runs the register, theta, quaternion and fibre checks on the bundled data. It also checks the historical all-class ledger through
-determinant 2,000. The optional C++ replay regenerates any determinant in that interval. Run Python with assertions enabled. Each verifier can also be run on its own:
-
-| Command | Claim it checks |
-| --- | --- |
-| `python -I -S -B reader.py` | R1: every file's SHA-256, the register, the 75-row window, separations, the two triples and the 58 inherited transfers |
-| `python -I -S -B verify_theta.py data/census75.json theta-results.json --reference evidence/CENSUS_STURM.json` | T1: theta equality through the Sturm bound and nonisometry for all 75 pairs; ten same-determinant separations |
-| `python -I -S -B verify_quaternion.py` | Q1–Q4: the R41 and R49 quaternion certificates and the two odd children |
-| `python -I -S -B verify_fibres.py` | F1: fibre size exactly two for all 75 spectra, by a complete search from one member with its mate withheld |
-
-Controls: `python -I -S -B reader.py --control damaged` and `--control swapped` must fail; `--control basis-change`
-must pass. `verify_all.py --allow-basis-change` accepts the census members presented in any other integral basis.
+Cite the dataset under **bigjokker**, version **2026-12-11**. The concept DOI identifies the project across editions. [CITATION.cff](CITATION.cff) · [Zenodo concept record](https://doi.org/10.5281/zenodo.25074424)
 
 ## Contributions and AI assistance
 
@@ -64,5 +37,4 @@ See [LICENSE.md](LICENSE.md) and [THIRD_PARTY.md](THIRD_PARTY.md).
 ## History
 
 The R178 intake (`README_INTAKE_R178.md` and the `r178_import_*` fields) is kept unchanged as a dated record. This
-edition adds the current table, the fibre and quaternion evidence that closed the four rows marked PARTIAL there, and
-the portable verifiers.
+edition extends the double-fibre theorem to every nonsquare spectrum recorded in the ten register files.

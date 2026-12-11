@@ -7,6 +7,15 @@ authors:
     email: "wwwtim222@proton.me"
 version: "2026-12-10"
 date-released: "2026-12-10"
+doi: "10.5281/zenodo.25074424"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25074424"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25074425"
+    description: "This version: edition of 10 December 2026"
+repository-code: "https://github.com/bigjokker/rank4-isospectral-census"
 license:
   - MIT
   - CC-BY-4.0
